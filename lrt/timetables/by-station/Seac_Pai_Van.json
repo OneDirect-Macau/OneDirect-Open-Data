@@ -1,0 +1,4708 @@
+{
+  "stationId": "Seac_Pai_Van",
+  "nameZh": "石排灣",
+  "nameEn": "Seac Pai Van",
+  "edition": "2026-09",
+  "serviceTypes": [
+    "mon_thu",
+    "friday",
+    "sat_sun"
+  ],
+  "timeConvention": "departureSeconds counts from the start of the service day; values at or above 86400 use an extended clock such as 24:15",
+  "lineIds": [
+    "seac_pai_van"
+  ],
+  "rowCount": 469,
+  "rows": [
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 23760,
+      "departureTime": "06:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 23760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 24120,
+      "departureTime": "06:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 24480,
+      "departureTime": "06:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 24840,
+      "departureTime": "06:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 25560,
+      "departureTime": "07:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 25920,
+      "departureTime": "07:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 26280,
+      "departureTime": "07:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 26640,
+      "departureTime": "07:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 27000,
+      "departureTime": "07:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 27360,
+      "departureTime": "07:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 27720,
+      "departureTime": "07:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 28080,
+      "departureTime": "07:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 28440,
+      "departureTime": "07:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29160,
+      "departureTime": "08:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29520,
+      "departureTime": "08:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29880,
+      "departureTime": "08:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 30180,
+      "departureTime": "08:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 30540,
+      "departureTime": "08:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 30900,
+      "departureTime": "08:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30900
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 31260,
+      "departureTime": "08:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 31620,
+      "departureTime": "08:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 31980,
+      "departureTime": "08:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 32760,
+      "departureTime": "09:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 33120,
+      "departureTime": "09:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 33480,
+      "departureTime": "09:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 33840,
+      "departureTime": "09:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34200,
+      "departureTime": "09:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34200
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34560,
+      "departureTime": "09:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34920,
+      "departureTime": "09:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 35280,
+      "departureTime": "09:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 35640,
+      "departureTime": "09:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 36360,
+      "departureTime": "10:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 36720,
+      "departureTime": "10:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 37080,
+      "departureTime": "10:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 37440,
+      "departureTime": "10:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 37800,
+      "departureTime": "10:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37800
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 38160,
+      "departureTime": "10:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 38520,
+      "departureTime": "10:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 38880,
+      "departureTime": "10:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 39240,
+      "departureTime": "10:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 39960,
+      "departureTime": "11:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 40320,
+      "departureTime": "11:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 40680,
+      "departureTime": "11:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 41040,
+      "departureTime": "11:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 41400,
+      "departureTime": "11:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41400
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 41760,
+      "departureTime": "11:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 42120,
+      "departureTime": "11:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 42480,
+      "departureTime": "11:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 42840,
+      "departureTime": "11:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 43560,
+      "departureTime": "12:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 43920,
+      "departureTime": "12:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 44280,
+      "departureTime": "12:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 44640,
+      "departureTime": "12:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 45000,
+      "departureTime": "12:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 45360,
+      "departureTime": "12:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 45720,
+      "departureTime": "12:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 46080,
+      "departureTime": "12:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 46440,
+      "departureTime": "12:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 47160,
+      "departureTime": "13:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 47520,
+      "departureTime": "13:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 47880,
+      "departureTime": "13:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 48240,
+      "departureTime": "13:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 48600,
+      "departureTime": "13:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 48960,
+      "departureTime": "13:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 49320,
+      "departureTime": "13:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 49680,
+      "departureTime": "13:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 50040,
+      "departureTime": "13:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 50760,
+      "departureTime": "14:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 51120,
+      "departureTime": "14:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 51480,
+      "departureTime": "14:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 51840,
+      "departureTime": "14:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 52200,
+      "departureTime": "14:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52200
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 52560,
+      "departureTime": "14:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 52920,
+      "departureTime": "14:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 53280,
+      "departureTime": "14:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 53640,
+      "departureTime": "14:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 54360,
+      "departureTime": "15:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 54720,
+      "departureTime": "15:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 55080,
+      "departureTime": "15:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 55440,
+      "departureTime": "15:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 55800,
+      "departureTime": "15:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55800
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56160,
+      "departureTime": "15:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56520,
+      "departureTime": "15:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56880,
+      "departureTime": "15:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 57240,
+      "departureTime": "15:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 57960,
+      "departureTime": "16:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 58320,
+      "departureTime": "16:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 58680,
+      "departureTime": "16:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59040,
+      "departureTime": "16:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59400,
+      "departureTime": "16:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59400
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59760,
+      "departureTime": "16:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 60120,
+      "departureTime": "16:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 60480,
+      "departureTime": "16:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 60840,
+      "departureTime": "16:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 61560,
+      "departureTime": "17:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 61920,
+      "departureTime": "17:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 62280,
+      "departureTime": "17:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 62640,
+      "departureTime": "17:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 63000,
+      "departureTime": "17:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 63360,
+      "departureTime": "17:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 63720,
+      "departureTime": "17:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 64080,
+      "departureTime": "17:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 64440,
+      "departureTime": "17:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65160,
+      "departureTime": "18:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65520,
+      "departureTime": "18:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65880,
+      "departureTime": "18:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 66240,
+      "departureTime": "18:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 66600,
+      "departureTime": "18:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 66840,
+      "departureTime": "18:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 67140,
+      "departureTime": "18:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 67440,
+      "departureTime": "18:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 67740,
+      "departureTime": "18:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 68040,
+      "departureTime": "18:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 68340,
+      "departureTime": "18:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 69060,
+      "departureTime": "19:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69060
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 69420,
+      "departureTime": "19:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69420
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 69780,
+      "departureTime": "19:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69780
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 70140,
+      "departureTime": "19:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 70500,
+      "departureTime": "19:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70500
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 70860,
+      "departureTime": "19:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70860
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71220,
+      "departureTime": "19:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71220
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71580,
+      "departureTime": "19:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71580
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71940,
+      "departureTime": "19:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71940
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 72660,
+      "departureTime": "20:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72660
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 73020,
+      "departureTime": "20:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73020
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 73380,
+      "departureTime": "20:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73380
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 73740,
+      "departureTime": "20:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 74100,
+      "departureTime": "20:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74100
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 74460,
+      "departureTime": "20:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74460
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 74820,
+      "departureTime": "20:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74820
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 75180,
+      "departureTime": "20:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 75540,
+      "departureTime": "20:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 76260,
+      "departureTime": "21:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 76620,
+      "departureTime": "21:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 76980,
+      "departureTime": "21:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 77340,
+      "departureTime": "21:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 77700,
+      "departureTime": "21:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77700
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 78060,
+      "departureTime": "21:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78060
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 78420,
+      "departureTime": "21:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78420
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 78780,
+      "departureTime": "21:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78780
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 79140,
+      "departureTime": "21:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 79860,
+      "departureTime": "22:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79860
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 80220,
+      "departureTime": "22:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80220
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 80580,
+      "departureTime": "22:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80580
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 80940,
+      "departureTime": "22:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80940
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 81300,
+      "departureTime": "22:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81300
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 81660,
+      "departureTime": "22:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81660
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 82020,
+      "departureTime": "22:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82020
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 82380,
+      "departureTime": "22:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82380
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 82740,
+      "departureTime": "22:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 83460,
+      "departureTime": "23:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83460
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 83820,
+      "departureTime": "23:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83820
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 84180,
+      "departureTime": "23:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 84540,
+      "departureTime": "23:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 84900,
+      "departureTime": "23:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84900
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 85260,
+      "departureTime": "23:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 85620,
+      "departureTime": "23:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 85980,
+      "departureTime": "23:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 86340,
+      "departureTime": "23:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 86340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 23760,
+      "departureTime": "06:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 23760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 24120,
+      "departureTime": "06:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 24480,
+      "departureTime": "06:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 24840,
+      "departureTime": "06:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 25560,
+      "departureTime": "07:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 25920,
+      "departureTime": "07:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 26280,
+      "departureTime": "07:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 26640,
+      "departureTime": "07:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 27000,
+      "departureTime": "07:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 27360,
+      "departureTime": "07:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 27720,
+      "departureTime": "07:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 28080,
+      "departureTime": "07:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 28440,
+      "departureTime": "07:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29160,
+      "departureTime": "08:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29520,
+      "departureTime": "08:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29880,
+      "departureTime": "08:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 30180,
+      "departureTime": "08:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 30540,
+      "departureTime": "08:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 30900,
+      "departureTime": "08:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30900
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 31260,
+      "departureTime": "08:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 31620,
+      "departureTime": "08:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 31980,
+      "departureTime": "08:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 32760,
+      "departureTime": "09:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 33120,
+      "departureTime": "09:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 33480,
+      "departureTime": "09:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 33840,
+      "departureTime": "09:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34200,
+      "departureTime": "09:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34200
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34560,
+      "departureTime": "09:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34920,
+      "departureTime": "09:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 35280,
+      "departureTime": "09:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 35640,
+      "departureTime": "09:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 36360,
+      "departureTime": "10:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 36720,
+      "departureTime": "10:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 37080,
+      "departureTime": "10:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 37440,
+      "departureTime": "10:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 37800,
+      "departureTime": "10:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37800
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 38160,
+      "departureTime": "10:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 38520,
+      "departureTime": "10:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 38880,
+      "departureTime": "10:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 39240,
+      "departureTime": "10:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 39960,
+      "departureTime": "11:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 40320,
+      "departureTime": "11:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 40680,
+      "departureTime": "11:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 41040,
+      "departureTime": "11:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 41400,
+      "departureTime": "11:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41400
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 41760,
+      "departureTime": "11:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 42120,
+      "departureTime": "11:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 42480,
+      "departureTime": "11:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 42840,
+      "departureTime": "11:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 43560,
+      "departureTime": "12:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 43920,
+      "departureTime": "12:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 44280,
+      "departureTime": "12:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 44640,
+      "departureTime": "12:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 45000,
+      "departureTime": "12:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 45360,
+      "departureTime": "12:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 45720,
+      "departureTime": "12:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 46080,
+      "departureTime": "12:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 46440,
+      "departureTime": "12:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 47160,
+      "departureTime": "13:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 47520,
+      "departureTime": "13:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 47880,
+      "departureTime": "13:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 48240,
+      "departureTime": "13:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 48600,
+      "departureTime": "13:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 48960,
+      "departureTime": "13:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 49320,
+      "departureTime": "13:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 49680,
+      "departureTime": "13:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 50040,
+      "departureTime": "13:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 50760,
+      "departureTime": "14:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 51120,
+      "departureTime": "14:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 51480,
+      "departureTime": "14:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 51840,
+      "departureTime": "14:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 52200,
+      "departureTime": "14:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52200
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 52560,
+      "departureTime": "14:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 52920,
+      "departureTime": "14:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 53280,
+      "departureTime": "14:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 53640,
+      "departureTime": "14:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 54360,
+      "departureTime": "15:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 54720,
+      "departureTime": "15:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 55080,
+      "departureTime": "15:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 55440,
+      "departureTime": "15:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 55800,
+      "departureTime": "15:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55800
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56160,
+      "departureTime": "15:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56520,
+      "departureTime": "15:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56880,
+      "departureTime": "15:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 57240,
+      "departureTime": "15:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 57960,
+      "departureTime": "16:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 58320,
+      "departureTime": "16:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 58680,
+      "departureTime": "16:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59040,
+      "departureTime": "16:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59400,
+      "departureTime": "16:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59400
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59760,
+      "departureTime": "16:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 60120,
+      "departureTime": "16:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 60480,
+      "departureTime": "16:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 60840,
+      "departureTime": "16:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 61560,
+      "departureTime": "17:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 61920,
+      "departureTime": "17:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 62280,
+      "departureTime": "17:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 62640,
+      "departureTime": "17:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 63000,
+      "departureTime": "17:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 63360,
+      "departureTime": "17:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 63720,
+      "departureTime": "17:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 64080,
+      "departureTime": "17:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 64440,
+      "departureTime": "17:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65160,
+      "departureTime": "18:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65520,
+      "departureTime": "18:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65880,
+      "departureTime": "18:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 66240,
+      "departureTime": "18:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 66600,
+      "departureTime": "18:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 66840,
+      "departureTime": "18:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 67140,
+      "departureTime": "18:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 67500,
+      "departureTime": "18:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67500
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 67860,
+      "departureTime": "18:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67860
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 68220,
+      "departureTime": "18:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68220
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 68940,
+      "departureTime": "19:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68940
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 69300,
+      "departureTime": "19:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69300
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 69660,
+      "departureTime": "19:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69660
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 70020,
+      "departureTime": "19:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70020
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 70380,
+      "departureTime": "19:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70380
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 70740,
+      "departureTime": "19:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71100,
+      "departureTime": "19:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71100
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71460,
+      "departureTime": "19:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71460
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71820,
+      "departureTime": "19:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71820
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 72540,
+      "departureTime": "20:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 72900,
+      "departureTime": "20:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72900
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 73260,
+      "departureTime": "20:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 73620,
+      "departureTime": "20:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 73980,
+      "departureTime": "20:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 74340,
+      "departureTime": "20:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 74700,
+      "departureTime": "20:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74700
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 75060,
+      "departureTime": "20:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75060
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 75420,
+      "departureTime": "20:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75420
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 76140,
+      "departureTime": "21:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 76500,
+      "departureTime": "21:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76500
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 76860,
+      "departureTime": "21:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76860
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 77220,
+      "departureTime": "21:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77220
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 77580,
+      "departureTime": "21:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77580
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 77940,
+      "departureTime": "21:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77940
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 78300,
+      "departureTime": "21:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78300
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 78660,
+      "departureTime": "21:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78660
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 79020,
+      "departureTime": "21:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79020
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 79740,
+      "departureTime": "22:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 80100,
+      "departureTime": "22:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80100
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 80460,
+      "departureTime": "22:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80460
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 80820,
+      "departureTime": "22:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80820
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 81180,
+      "departureTime": "22:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 81540,
+      "departureTime": "22:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 81900,
+      "departureTime": "22:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81900
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 82260,
+      "departureTime": "22:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 82620,
+      "departureTime": "22:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 83340,
+      "departureTime": "23:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 83700,
+      "departureTime": "23:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83700
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 23760,
+      "departureTime": "06:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 23760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 24120,
+      "departureTime": "06:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 24480,
+      "departureTime": "06:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 24840,
+      "departureTime": "06:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 25560,
+      "departureTime": "07:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 25920,
+      "departureTime": "07:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 26280,
+      "departureTime": "07:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 26640,
+      "departureTime": "07:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 27000,
+      "departureTime": "07:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 27360,
+      "departureTime": "07:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 27720,
+      "departureTime": "07:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 28080,
+      "departureTime": "07:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 28440,
+      "departureTime": "07:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 29160,
+      "departureTime": "08:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 29520,
+      "departureTime": "08:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 29880,
+      "departureTime": "08:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 30240,
+      "departureTime": "08:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 30600,
+      "departureTime": "08:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 30960,
+      "departureTime": "08:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 31320,
+      "departureTime": "08:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 31680,
+      "departureTime": "08:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 32040,
+      "departureTime": "08:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 32760,
+      "departureTime": "09:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 33120,
+      "departureTime": "09:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 33480,
+      "departureTime": "09:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 33840,
+      "departureTime": "09:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 34200,
+      "departureTime": "09:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34200
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 34560,
+      "departureTime": "09:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 34920,
+      "departureTime": "09:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 35280,
+      "departureTime": "09:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 35640,
+      "departureTime": "09:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 36360,
+      "departureTime": "10:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 36720,
+      "departureTime": "10:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 37080,
+      "departureTime": "10:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 37440,
+      "departureTime": "10:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 37800,
+      "departureTime": "10:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37800
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 38160,
+      "departureTime": "10:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 38520,
+      "departureTime": "10:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 38880,
+      "departureTime": "10:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 39240,
+      "departureTime": "10:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 39960,
+      "departureTime": "11:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 40320,
+      "departureTime": "11:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 40680,
+      "departureTime": "11:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 41040,
+      "departureTime": "11:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 41400,
+      "departureTime": "11:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41400
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 41760,
+      "departureTime": "11:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 42120,
+      "departureTime": "11:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 42480,
+      "departureTime": "11:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 42840,
+      "departureTime": "11:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 43560,
+      "departureTime": "12:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 43920,
+      "departureTime": "12:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 44280,
+      "departureTime": "12:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 44640,
+      "departureTime": "12:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 45000,
+      "departureTime": "12:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 45360,
+      "departureTime": "12:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 45720,
+      "departureTime": "12:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 46080,
+      "departureTime": "12:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 46440,
+      "departureTime": "12:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 47160,
+      "departureTime": "13:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 47520,
+      "departureTime": "13:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 47880,
+      "departureTime": "13:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 48240,
+      "departureTime": "13:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 48600,
+      "departureTime": "13:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 48960,
+      "departureTime": "13:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 49320,
+      "departureTime": "13:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 49680,
+      "departureTime": "13:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 50040,
+      "departureTime": "13:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 50760,
+      "departureTime": "14:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 51120,
+      "departureTime": "14:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 51480,
+      "departureTime": "14:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 51840,
+      "departureTime": "14:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 52200,
+      "departureTime": "14:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52200
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 52560,
+      "departureTime": "14:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 52920,
+      "departureTime": "14:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 53280,
+      "departureTime": "14:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 53640,
+      "departureTime": "14:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 54360,
+      "departureTime": "15:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 54720,
+      "departureTime": "15:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 55080,
+      "departureTime": "15:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 55440,
+      "departureTime": "15:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 55800,
+      "departureTime": "15:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55800
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 56160,
+      "departureTime": "15:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 56520,
+      "departureTime": "15:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 56880,
+      "departureTime": "15:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 57240,
+      "departureTime": "15:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 57960,
+      "departureTime": "16:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57960
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 58320,
+      "departureTime": "16:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58320
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 58680,
+      "departureTime": "16:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58680
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 59040,
+      "departureTime": "16:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 59400,
+      "departureTime": "16:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59400
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 59760,
+      "departureTime": "16:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59760
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 60120,
+      "departureTime": "16:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60120
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 60480,
+      "departureTime": "16:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60480
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 60840,
+      "departureTime": "16:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 61560,
+      "departureTime": "17:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61560
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 61920,
+      "departureTime": "17:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61920
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 62280,
+      "departureTime": "17:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62280
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 62640,
+      "departureTime": "17:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62640
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 63000,
+      "departureTime": "17:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63000
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 63360,
+      "departureTime": "17:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63360
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 63720,
+      "departureTime": "17:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63720
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 64080,
+      "departureTime": "17:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64080
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 64440,
+      "departureTime": "17:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 65160,
+      "departureTime": "18:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65160
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 65520,
+      "departureTime": "18:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65520
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 65880,
+      "departureTime": "18:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65880
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 66240,
+      "departureTime": "18:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66240
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 66600,
+      "departureTime": "18:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66600
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 66840,
+      "departureTime": "18:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66840
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67140,
+      "departureTime": "18:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67440,
+      "departureTime": "18:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67440
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67740,
+      "departureTime": "18:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 68040,
+      "departureTime": "18:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68040
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 68340,
+      "departureTime": "18:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 69060,
+      "departureTime": "19:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69060
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 69420,
+      "departureTime": "19:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69420
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 69780,
+      "departureTime": "19:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69780
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70140,
+      "departureTime": "19:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70500,
+      "departureTime": "19:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70500
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70860,
+      "departureTime": "19:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70860
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 71220,
+      "departureTime": "19:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71220
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 71580,
+      "departureTime": "19:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71580
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 71940,
+      "departureTime": "19:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71940
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 72660,
+      "departureTime": "20:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72660
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73020,
+      "departureTime": "20:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73020
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73380,
+      "departureTime": "20:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73380
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73740,
+      "departureTime": "20:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 74100,
+      "departureTime": "20:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74100
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 74460,
+      "departureTime": "20:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74460
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 74820,
+      "departureTime": "20:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74820
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 75180,
+      "departureTime": "20:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 75540,
+      "departureTime": "20:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 76260,
+      "departureTime": "21:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 76620,
+      "departureTime": "21:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 76980,
+      "departureTime": "21:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 77340,
+      "departureTime": "21:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77340
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 77700,
+      "departureTime": "21:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77700
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 78060,
+      "departureTime": "21:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78060
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 78420,
+      "departureTime": "21:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78420
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 78780,
+      "departureTime": "21:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78780
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 79140,
+      "departureTime": "21:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79140
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 79860,
+      "departureTime": "22:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79860
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 80220,
+      "departureTime": "22:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80220
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 80580,
+      "departureTime": "22:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80580
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 80940,
+      "departureTime": "22:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80940
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 81300,
+      "departureTime": "22:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81300
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 81660,
+      "departureTime": "22:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81660
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 82020,
+      "departureTime": "22:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82020
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 82380,
+      "departureTime": "22:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82380
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 82740,
+      "departureTime": "22:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82740
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 83460,
+      "departureTime": "23:11",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83460
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 83820,
+      "departureTime": "23:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83820
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 84180,
+      "departureTime": "23:23",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84180
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 84540,
+      "departureTime": "23:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84540
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 84900,
+      "departureTime": "23:35",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84900
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 85260,
+      "departureTime": "23:41",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85260
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 85620,
+      "departureTime": "23:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85620
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 85980,
+      "departureTime": "23:53",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85980
+    },
+    {
+      "lineId": "seac_pai_van",
+      "stationId": "Seac_Pai_Van",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 86340,
+      "departureTime": "23:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 86340
+    }
+  ]
+}

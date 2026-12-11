@@ -1,0 +1,5388 @@
+{
+  "stationId": "Barra",
+  "nameZh": "媽閣",
+  "nameEn": "Barra",
+  "edition": "2026-09",
+  "serviceTypes": [
+    "mon_thu",
+    "friday",
+    "sat_sun"
+  ],
+  "timeConvention": "departureSeconds counts from the start of the service day; values at or above 86400 use an extended clock such as 24:15",
+  "lineIds": [
+    "taipa"
+  ],
+  "rowCount": 537,
+  "rows": [
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 23400,
+      "departureTime": "06:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 23400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 24000,
+      "departureTime": "06:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 24600,
+      "departureTime": "06:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 25200,
+      "departureTime": "07:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 25560,
+      "departureTime": "07:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 25920,
+      "departureTime": "07:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 26280,
+      "departureTime": "07:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 26640,
+      "departureTime": "07:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 27000,
+      "departureTime": "07:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 27360,
+      "departureTime": "07:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 27720,
+      "departureTime": "07:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 28080,
+      "departureTime": "07:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 28440,
+      "departureTime": "07:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 28800,
+      "departureTime": "08:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 28980,
+      "departureTime": "08:03",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28980
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29160,
+      "departureTime": "08:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29340,
+      "departureTime": "08:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29520,
+      "departureTime": "08:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29700,
+      "departureTime": "08:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29700
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 29880,
+      "departureTime": "08:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 30780,
+      "departureTime": "08:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30780
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 31140,
+      "departureTime": "08:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 31320,
+      "departureTime": "08:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 31680,
+      "departureTime": "08:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 32040,
+      "departureTime": "08:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 32400,
+      "departureTime": "09:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 32760,
+      "departureTime": "09:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 33180,
+      "departureTime": "09:13",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33180
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 33660,
+      "departureTime": "09:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33660
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34080,
+      "departureTime": "09:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34560,
+      "departureTime": "09:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34740,
+      "departureTime": "09:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 34980,
+      "departureTime": "09:43",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34980
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 35220,
+      "departureTime": "09:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 35460,
+      "departureTime": "09:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35460
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 35880,
+      "departureTime": "09:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 36360,
+      "departureTime": "10:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 36780,
+      "departureTime": "10:13",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36780
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 37260,
+      "departureTime": "10:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37260
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 37680,
+      "departureTime": "10:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 38160,
+      "departureTime": "10:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 38580,
+      "departureTime": "10:43",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38580
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 39060,
+      "departureTime": "10:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39060
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 39480,
+      "departureTime": "10:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 39960,
+      "departureTime": "11:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 40380,
+      "departureTime": "11:13",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40380
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 40860,
+      "departureTime": "11:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40860
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 41280,
+      "departureTime": "11:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 41640,
+      "departureTime": "11:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 42000,
+      "departureTime": "11:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 42360,
+      "departureTime": "11:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 42720,
+      "departureTime": "11:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 43080,
+      "departureTime": "11:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 43440,
+      "departureTime": "12:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 43800,
+      "departureTime": "12:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 44160,
+      "departureTime": "12:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 44520,
+      "departureTime": "12:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 44880,
+      "departureTime": "12:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 45240,
+      "departureTime": "12:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 45600,
+      "departureTime": "12:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 45960,
+      "departureTime": "12:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 46320,
+      "departureTime": "12:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 46680,
+      "departureTime": "12:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 47040,
+      "departureTime": "13:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 47400,
+      "departureTime": "13:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 47760,
+      "departureTime": "13:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 48120,
+      "departureTime": "13:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 48480,
+      "departureTime": "13:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 48840,
+      "departureTime": "13:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 49200,
+      "departureTime": "13:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 49560,
+      "departureTime": "13:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 49920,
+      "departureTime": "13:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 50280,
+      "departureTime": "13:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 50640,
+      "departureTime": "14:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 51000,
+      "departureTime": "14:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 51360,
+      "departureTime": "14:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 51720,
+      "departureTime": "14:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 52080,
+      "departureTime": "14:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 52440,
+      "departureTime": "14:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 52740,
+      "departureTime": "14:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 53040,
+      "departureTime": "14:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 53340,
+      "departureTime": "14:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 53640,
+      "departureTime": "14:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 53940,
+      "departureTime": "14:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 54240,
+      "departureTime": "15:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 54540,
+      "departureTime": "15:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 54840,
+      "departureTime": "15:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 55140,
+      "departureTime": "15:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 55440,
+      "departureTime": "15:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 55740,
+      "departureTime": "15:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56040,
+      "departureTime": "15:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56340,
+      "departureTime": "15:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56640,
+      "departureTime": "15:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 56940,
+      "departureTime": "15:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 57240,
+      "departureTime": "15:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 57540,
+      "departureTime": "15:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 57840,
+      "departureTime": "16:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 58140,
+      "departureTime": "16:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 58440,
+      "departureTime": "16:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 58740,
+      "departureTime": "16:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59040,
+      "departureTime": "16:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59340,
+      "departureTime": "16:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59640,
+      "departureTime": "16:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 59940,
+      "departureTime": "16:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 60240,
+      "departureTime": "16:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 60540,
+      "departureTime": "16:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 60840,
+      "departureTime": "16:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 61140,
+      "departureTime": "16:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 61440,
+      "departureTime": "17:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 61740,
+      "departureTime": "17:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 62040,
+      "departureTime": "17:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 62340,
+      "departureTime": "17:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 62640,
+      "departureTime": "17:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 62940,
+      "departureTime": "17:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 63240,
+      "departureTime": "17:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 63540,
+      "departureTime": "17:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 63840,
+      "departureTime": "17:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 64140,
+      "departureTime": "17:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 64440,
+      "departureTime": "17:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 64740,
+      "departureTime": "17:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65040,
+      "departureTime": "18:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65340,
+      "departureTime": "18:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65640,
+      "departureTime": "18:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 65940,
+      "departureTime": "18:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 66240,
+      "departureTime": "18:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 66540,
+      "departureTime": "18:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 66840,
+      "departureTime": "18:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 67140,
+      "departureTime": "18:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 67440,
+      "departureTime": "18:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 67740,
+      "departureTime": "18:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 68040,
+      "departureTime": "18:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 68340,
+      "departureTime": "18:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 68640,
+      "departureTime": "19:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 68940,
+      "departureTime": "19:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 69240,
+      "departureTime": "19:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 69540,
+      "departureTime": "19:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 69840,
+      "departureTime": "19:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 70140,
+      "departureTime": "19:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 70440,
+      "departureTime": "19:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 70740,
+      "departureTime": "19:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71040,
+      "departureTime": "19:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71340,
+      "departureTime": "19:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71640,
+      "departureTime": "19:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 71940,
+      "departureTime": "19:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 72240,
+      "departureTime": "20:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 72540,
+      "departureTime": "20:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 72840,
+      "departureTime": "20:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 73140,
+      "departureTime": "20:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 73440,
+      "departureTime": "20:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 73740,
+      "departureTime": "20:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 74040,
+      "departureTime": "20:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 74340,
+      "departureTime": "20:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 74640,
+      "departureTime": "20:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 75000,
+      "departureTime": "20:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 75360,
+      "departureTime": "20:56",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 75720,
+      "departureTime": "21:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 76080,
+      "departureTime": "21:08",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 76440,
+      "departureTime": "21:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 76800,
+      "departureTime": "21:20",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 77160,
+      "departureTime": "21:26",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 77520,
+      "departureTime": "21:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 77880,
+      "departureTime": "21:38",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 78240,
+      "departureTime": "21:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 78600,
+      "departureTime": "21:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 78960,
+      "departureTime": "21:56",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 79320,
+      "departureTime": "22:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 79740,
+      "departureTime": "22:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 80100,
+      "departureTime": "22:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80100
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 80460,
+      "departureTime": "22:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80460
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 80820,
+      "departureTime": "22:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 81180,
+      "departureTime": "22:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81180
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 81540,
+      "departureTime": "22:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 81900,
+      "departureTime": "22:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81900
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 82260,
+      "departureTime": "22:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82260
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 82620,
+      "departureTime": "22:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 82980,
+      "departureTime": "23:03",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82980
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 83400,
+      "departureTime": "23:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 83760,
+      "departureTime": "23:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 84120,
+      "departureTime": "23:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 84480,
+      "departureTime": "23:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 84840,
+      "departureTime": "23:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 85200,
+      "departureTime": "23:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 85560,
+      "departureTime": "23:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 85920,
+      "departureTime": "23:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "friday",
+      "departureSeconds": 86340,
+      "departureTime": "23:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 86340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 23400,
+      "departureTime": "06:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 23400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 24000,
+      "departureTime": "06:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 24600,
+      "departureTime": "06:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 25200,
+      "departureTime": "07:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 25560,
+      "departureTime": "07:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 25920,
+      "departureTime": "07:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 26280,
+      "departureTime": "07:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 26640,
+      "departureTime": "07:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 27000,
+      "departureTime": "07:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 27360,
+      "departureTime": "07:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 27720,
+      "departureTime": "07:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 28080,
+      "departureTime": "07:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 28440,
+      "departureTime": "07:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 28800,
+      "departureTime": "08:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 28980,
+      "departureTime": "08:03",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28980
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29160,
+      "departureTime": "08:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29340,
+      "departureTime": "08:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29520,
+      "departureTime": "08:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29700,
+      "departureTime": "08:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29700
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 29880,
+      "departureTime": "08:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 30060,
+      "departureTime": "08:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30060
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 30240,
+      "departureTime": "08:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 30780,
+      "departureTime": "08:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30780
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 31140,
+      "departureTime": "08:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 31320,
+      "departureTime": "08:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 31680,
+      "departureTime": "08:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 32040,
+      "departureTime": "08:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 32400,
+      "departureTime": "09:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 32760,
+      "departureTime": "09:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 33180,
+      "departureTime": "09:13",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33180
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 33660,
+      "departureTime": "09:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33660
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34080,
+      "departureTime": "09:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34560,
+      "departureTime": "09:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34740,
+      "departureTime": "09:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 34980,
+      "departureTime": "09:43",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34980
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 35220,
+      "departureTime": "09:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 35460,
+      "departureTime": "09:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35460
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 35880,
+      "departureTime": "09:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 36360,
+      "departureTime": "10:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 36780,
+      "departureTime": "10:13",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36780
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 37260,
+      "departureTime": "10:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37260
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 37680,
+      "departureTime": "10:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 38160,
+      "departureTime": "10:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 38580,
+      "departureTime": "10:43",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38580
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 39060,
+      "departureTime": "10:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39060
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 39480,
+      "departureTime": "10:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 39960,
+      "departureTime": "11:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 40380,
+      "departureTime": "11:13",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40380
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 40860,
+      "departureTime": "11:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40860
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 41280,
+      "departureTime": "11:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 41640,
+      "departureTime": "11:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 42000,
+      "departureTime": "11:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 42360,
+      "departureTime": "11:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 42720,
+      "departureTime": "11:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 43080,
+      "departureTime": "11:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 43440,
+      "departureTime": "12:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 43800,
+      "departureTime": "12:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 44160,
+      "departureTime": "12:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 44520,
+      "departureTime": "12:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 44880,
+      "departureTime": "12:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 45240,
+      "departureTime": "12:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 45600,
+      "departureTime": "12:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 45960,
+      "departureTime": "12:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 46320,
+      "departureTime": "12:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 46680,
+      "departureTime": "12:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 47040,
+      "departureTime": "13:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 47400,
+      "departureTime": "13:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 47760,
+      "departureTime": "13:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 48120,
+      "departureTime": "13:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 48480,
+      "departureTime": "13:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 48840,
+      "departureTime": "13:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 49200,
+      "departureTime": "13:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 49560,
+      "departureTime": "13:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 49920,
+      "departureTime": "13:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 50280,
+      "departureTime": "13:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 50640,
+      "departureTime": "14:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 51000,
+      "departureTime": "14:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 51360,
+      "departureTime": "14:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 51720,
+      "departureTime": "14:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 52080,
+      "departureTime": "14:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 52440,
+      "departureTime": "14:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 52740,
+      "departureTime": "14:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 53040,
+      "departureTime": "14:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 53340,
+      "departureTime": "14:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 53640,
+      "departureTime": "14:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 53940,
+      "departureTime": "14:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 54240,
+      "departureTime": "15:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 54540,
+      "departureTime": "15:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 54840,
+      "departureTime": "15:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 55140,
+      "departureTime": "15:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 55440,
+      "departureTime": "15:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 55740,
+      "departureTime": "15:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56040,
+      "departureTime": "15:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56340,
+      "departureTime": "15:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56640,
+      "departureTime": "15:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 56940,
+      "departureTime": "15:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 57240,
+      "departureTime": "15:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 57540,
+      "departureTime": "15:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 57840,
+      "departureTime": "16:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 58140,
+      "departureTime": "16:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 58440,
+      "departureTime": "16:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 58740,
+      "departureTime": "16:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59040,
+      "departureTime": "16:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59340,
+      "departureTime": "16:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59640,
+      "departureTime": "16:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 59940,
+      "departureTime": "16:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 60240,
+      "departureTime": "16:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 60540,
+      "departureTime": "16:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 60840,
+      "departureTime": "16:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 61140,
+      "departureTime": "16:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 61440,
+      "departureTime": "17:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 61740,
+      "departureTime": "17:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 62040,
+      "departureTime": "17:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 62340,
+      "departureTime": "17:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 62640,
+      "departureTime": "17:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 62940,
+      "departureTime": "17:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 63240,
+      "departureTime": "17:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 63540,
+      "departureTime": "17:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 63840,
+      "departureTime": "17:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 64140,
+      "departureTime": "17:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 64440,
+      "departureTime": "17:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 64740,
+      "departureTime": "17:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65040,
+      "departureTime": "18:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65340,
+      "departureTime": "18:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65640,
+      "departureTime": "18:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 65940,
+      "departureTime": "18:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 66240,
+      "departureTime": "18:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 66540,
+      "departureTime": "18:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 66840,
+      "departureTime": "18:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 67140,
+      "departureTime": "18:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 67440,
+      "departureTime": "18:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 67740,
+      "departureTime": "18:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 68040,
+      "departureTime": "18:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 68340,
+      "departureTime": "18:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 68640,
+      "departureTime": "19:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 68940,
+      "departureTime": "19:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 69240,
+      "departureTime": "19:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 69540,
+      "departureTime": "19:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 69840,
+      "departureTime": "19:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 70140,
+      "departureTime": "19:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 70440,
+      "departureTime": "19:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 70740,
+      "departureTime": "19:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71040,
+      "departureTime": "19:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71340,
+      "departureTime": "19:49",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71640,
+      "departureTime": "19:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 71940,
+      "departureTime": "19:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 72240,
+      "departureTime": "20:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 72540,
+      "departureTime": "20:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72540
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 72840,
+      "departureTime": "20:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 73140,
+      "departureTime": "20:19",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 73440,
+      "departureTime": "20:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 73740,
+      "departureTime": "20:29",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 74040,
+      "departureTime": "20:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 74340,
+      "departureTime": "20:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74340
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 74640,
+      "departureTime": "20:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 75000,
+      "departureTime": "20:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 75360,
+      "departureTime": "20:56",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 75720,
+      "departureTime": "21:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 76080,
+      "departureTime": "21:08",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 76440,
+      "departureTime": "21:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 76800,
+      "departureTime": "21:20",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 77160,
+      "departureTime": "21:26",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 77520,
+      "departureTime": "21:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 77880,
+      "departureTime": "21:38",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 78240,
+      "departureTime": "21:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 78600,
+      "departureTime": "21:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 78960,
+      "departureTime": "21:56",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 79320,
+      "departureTime": "22:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 79680,
+      "departureTime": "22:08",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 80040,
+      "departureTime": "22:14",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 80400,
+      "departureTime": "22:20",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 80760,
+      "departureTime": "22:26",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 81120,
+      "departureTime": "22:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 81480,
+      "departureTime": "22:38",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 81840,
+      "departureTime": "22:44",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 82200,
+      "departureTime": "22:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 82560,
+      "departureTime": "22:56",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 82920,
+      "departureTime": "23:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 83280,
+      "departureTime": "23:08",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "mon_thu",
+      "departureSeconds": 83700,
+      "departureTime": "23:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83700
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 23400,
+      "departureTime": "06:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 23400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 24000,
+      "departureTime": "06:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 24600,
+      "departureTime": "06:50",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 24600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 25200,
+      "departureTime": "07:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 25560,
+      "departureTime": "07:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 25920,
+      "departureTime": "07:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 25920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 26280,
+      "departureTime": "07:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26280
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 26640,
+      "departureTime": "07:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 26640
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 27000,
+      "departureTime": "07:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 27360,
+      "departureTime": "07:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27360
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 27720,
+      "departureTime": "07:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 27720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 28080,
+      "departureTime": "07:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28080
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 28440,
+      "departureTime": "07:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28440
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 28800,
+      "departureTime": "08:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 28800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 29160,
+      "departureTime": "08:06",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29160
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 29520,
+      "departureTime": "08:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 29880,
+      "departureTime": "08:18",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 29880
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 30240,
+      "departureTime": "08:24",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30240
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 30600,
+      "departureTime": "08:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 30960,
+      "departureTime": "08:36",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 30960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 31320,
+      "departureTime": "08:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 31680,
+      "departureTime": "08:48",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 31680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 32040,
+      "departureTime": "08:54",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 32400,
+      "departureTime": "09:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 32820,
+      "departureTime": "09:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 32820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 33300,
+      "departureTime": "09:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33300
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 33720,
+      "departureTime": "09:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 33720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 34200,
+      "departureTime": "09:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 34620,
+      "departureTime": "09:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 34620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 35100,
+      "departureTime": "09:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35100
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 35520,
+      "departureTime": "09:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 35520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 36000,
+      "departureTime": "10:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 36420,
+      "departureTime": "10:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 36900,
+      "departureTime": "10:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 36900
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 37320,
+      "departureTime": "10:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 37800,
+      "departureTime": "10:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 37800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 38220,
+      "departureTime": "10:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 38700,
+      "departureTime": "10:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 38700
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 39120,
+      "departureTime": "10:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 39600,
+      "departureTime": "11:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 39600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 40020,
+      "departureTime": "11:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 40500,
+      "departureTime": "11:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40500
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 40920,
+      "departureTime": "11:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 40920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 41400,
+      "departureTime": "11:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 41820,
+      "departureTime": "11:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 41820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 42300,
+      "departureTime": "11:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42300
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 42720,
+      "departureTime": "11:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 42720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 43200,
+      "departureTime": "12:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 43620,
+      "departureTime": "12:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 43620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 44100,
+      "departureTime": "12:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44100
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 44520,
+      "departureTime": "12:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 44520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 45000,
+      "departureTime": "12:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 45420,
+      "departureTime": "12:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 45900,
+      "departureTime": "12:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 45900
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 46320,
+      "departureTime": "12:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 46800,
+      "departureTime": "13:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 46800
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 47220,
+      "departureTime": "13:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 47700,
+      "departureTime": "13:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 47700
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 48120,
+      "departureTime": "13:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 48600,
+      "departureTime": "13:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 48600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 49020,
+      "departureTime": "13:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 49500,
+      "departureTime": "13:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49500
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 49920,
+      "departureTime": "13:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 49920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 50400,
+      "departureTime": "14:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 50820,
+      "departureTime": "14:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 50820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 51300,
+      "departureTime": "14:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51300
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 51720,
+      "departureTime": "14:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 51720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 52200,
+      "departureTime": "14:30",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 52620,
+      "departureTime": "14:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 52620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 53100,
+      "departureTime": "14:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53100
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 53520,
+      "departureTime": "14:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 53520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 54000,
+      "departureTime": "15:00",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54000
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 54420,
+      "departureTime": "15:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 54900,
+      "departureTime": "15:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 54900
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 55320,
+      "departureTime": "15:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 55620,
+      "departureTime": "15:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 55920,
+      "departureTime": "15:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 55920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 56220,
+      "departureTime": "15:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 56520,
+      "departureTime": "15:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 56820,
+      "departureTime": "15:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 56820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 57120,
+      "departureTime": "15:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 57420,
+      "departureTime": "15:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 57720,
+      "departureTime": "16:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 57720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 58020,
+      "departureTime": "16:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 58320,
+      "departureTime": "16:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 58620,
+      "departureTime": "16:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 58920,
+      "departureTime": "16:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 58920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 59220,
+      "departureTime": "16:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 59520,
+      "departureTime": "16:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 59820,
+      "departureTime": "16:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 59820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 60120,
+      "departureTime": "16:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 60420,
+      "departureTime": "16:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 60720,
+      "departureTime": "16:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 60720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 61020,
+      "departureTime": "16:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 61320,
+      "departureTime": "17:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 61620,
+      "departureTime": "17:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 61920,
+      "departureTime": "17:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 61920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 62220,
+      "departureTime": "17:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 62520,
+      "departureTime": "17:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 62820,
+      "departureTime": "17:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 62820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 63120,
+      "departureTime": "17:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 63420,
+      "departureTime": "17:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 63720,
+      "departureTime": "17:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 63720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 64020,
+      "departureTime": "17:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 64320,
+      "departureTime": "17:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 64620,
+      "departureTime": "17:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 64920,
+      "departureTime": "18:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 64920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 65220,
+      "departureTime": "18:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 65520,
+      "departureTime": "18:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 65820,
+      "departureTime": "18:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 65820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 66120,
+      "departureTime": "18:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 66420,
+      "departureTime": "18:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 66720,
+      "departureTime": "18:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 66720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67020,
+      "departureTime": "18:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67320,
+      "departureTime": "18:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67620,
+      "departureTime": "18:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 67920,
+      "departureTime": "18:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 67920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 68220,
+      "departureTime": "18:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 68520,
+      "departureTime": "19:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 68820,
+      "departureTime": "19:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 68820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 69120,
+      "departureTime": "19:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 69420,
+      "departureTime": "19:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 69720,
+      "departureTime": "19:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 69720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70020,
+      "departureTime": "19:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70320,
+      "departureTime": "19:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70620,
+      "departureTime": "19:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 70920,
+      "departureTime": "19:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 70920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 71220,
+      "departureTime": "19:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 71520,
+      "departureTime": "19:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 71820,
+      "departureTime": "19:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 71820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 72120,
+      "departureTime": "20:02",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 72420,
+      "departureTime": "20:07",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 72720,
+      "departureTime": "20:12",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 72720
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73020,
+      "departureTime": "20:17",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73320,
+      "departureTime": "20:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73620,
+      "departureTime": "20:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73620
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 73920,
+      "departureTime": "20:32",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 73920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 74220,
+      "departureTime": "20:37",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 74520,
+      "departureTime": "20:42",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74520
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 74820,
+      "departureTime": "20:47",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 74820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 75120,
+      "departureTime": "20:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 75420,
+      "departureTime": "20:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75420
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 75780,
+      "departureTime": "21:03",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 75780
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 76140,
+      "departureTime": "21:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76140
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 76500,
+      "departureTime": "21:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76500
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 76860,
+      "departureTime": "21:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 76860
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 77220,
+      "departureTime": "21:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77220
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 77580,
+      "departureTime": "21:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77580
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 77940,
+      "departureTime": "21:39",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 77940
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 78300,
+      "departureTime": "21:45",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78300
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 78660,
+      "departureTime": "21:51",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 78660
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 79020,
+      "departureTime": "21:57",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79020
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 79380,
+      "departureTime": "22:03",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79380
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 79740,
+      "departureTime": "22:09",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 79740
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 80100,
+      "departureTime": "22:15",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80100
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 80460,
+      "departureTime": "22:21",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80460
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 80820,
+      "departureTime": "22:27",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 80820
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 81180,
+      "departureTime": "22:33",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81180
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 81600,
+      "departureTime": "22:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81600
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 81960,
+      "departureTime": "22:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 81960
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 82320,
+      "departureTime": "22:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82320
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 82680,
+      "departureTime": "22:58",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 82680
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 83040,
+      "departureTime": "23:04",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83040
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 83400,
+      "departureTime": "23:10",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83400
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 83760,
+      "departureTime": "23:16",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 83760
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 84120,
+      "departureTime": "23:22",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84120
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 84480,
+      "departureTime": "23:28",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84480
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 84840,
+      "departureTime": "23:34",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 84840
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 85200,
+      "departureTime": "23:40",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85200
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 85560,
+      "departureTime": "23:46",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85560
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 85920,
+      "departureTime": "23:52",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 85920
+    },
+    {
+      "lineId": "taipa",
+      "stationId": "Barra",
+      "directionIndex": 0,
+      "serviceType": "sat_sun",
+      "departureSeconds": 86340,
+      "departureTime": "23:59",
+      "serviceDayOffset": 0,
+      "secondsAfterMidnight": 86340
+    }
+  ]
+}

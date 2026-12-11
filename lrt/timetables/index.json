@@ -1,0 +1,165 @@
+{
+  "edition": "2026-09",
+  "serviceTypes": [
+    "mon_thu",
+    "friday",
+    "sat_sun"
+  ],
+  "timeConvention": "departureSeconds counts from the start of the service day; values at or above 86400 use an extended clock such as 24:15",
+  "stationCount": 15,
+  "rowCount": 14220,
+  "stations": [
+    {
+      "stationId": "Airport",
+      "nameZh": "機場",
+      "nameEn": "Airport",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 994,
+      "file": "by-station/Airport.json"
+    },
+    {
+      "stationId": "Barra",
+      "nameZh": "媽閣",
+      "nameEn": "Barra",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 537,
+      "file": "by-station/Barra.json"
+    },
+    {
+      "stationId": "Cotai_East",
+      "nameZh": "路氹東",
+      "nameEn": "Cotai East",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1024,
+      "file": "by-station/Cotai_East.json"
+    },
+    {
+      "stationId": "Cotai_West",
+      "nameZh": "路氹西",
+      "nameEn": "Cotai West",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1024,
+      "file": "by-station/Cotai_West.json"
+    },
+    {
+      "stationId": "East_Asian_Games",
+      "nameZh": "東亞運",
+      "nameEn": "East Asian Games",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1013,
+      "file": "by-station/East_Asian_Games.json"
+    },
+    {
+      "stationId": "Hengqin",
+      "nameZh": "橫琴",
+      "nameEn": "Hengqin",
+      "lineIds": [
+        "hengqin"
+      ],
+      "rowCount": 502,
+      "file": "by-station/Hengqin.json"
+    },
+    {
+      "stationId": "Jockey_Club",
+      "nameZh": "馬會",
+      "nameEn": "Jockey Club",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1027,
+      "file": "by-station/Jockey_Club.json"
+    },
+    {
+      "stationId": "Lotus",
+      "nameZh": "蓮花",
+      "nameEn": "Lotus",
+      "lineIds": [
+        "hengqin",
+        "taipa"
+      ],
+      "rowCount": 1512,
+      "file": "by-station/Lotus.json"
+    },
+    {
+      "stationId": "MUST",
+      "nameZh": "科大",
+      "nameEn": "MUST",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 999,
+      "file": "by-station/MUST.json"
+    },
+    {
+      "stationId": "Ocean",
+      "nameZh": "海洋",
+      "nameEn": "Ocean",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1031,
+      "file": "by-station/Ocean.json"
+    },
+    {
+      "stationId": "Pai_Kok",
+      "nameZh": "排角",
+      "nameEn": "Pai Kok",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1028,
+      "file": "by-station/Pai_Kok.json"
+    },
+    {
+      "stationId": "Seac_Pai_Van",
+      "nameZh": "石排灣",
+      "nameEn": "Seac Pai Van",
+      "lineIds": [
+        "seac_pai_van"
+      ],
+      "rowCount": 469,
+      "file": "by-station/Seac_Pai_Van.json"
+    },
+    {
+      "stationId": "Stadium",
+      "nameZh": "運動場",
+      "nameEn": "Stadium",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 1028,
+      "file": "by-station/Stadium.json"
+    },
+    {
+      "stationId": "Taipa_Ferry_Terminal",
+      "nameZh": "氹仔碼頭",
+      "nameEn": "Taipa Ferry Terminal",
+      "lineIds": [
+        "taipa"
+      ],
+      "rowCount": 517,
+      "file": "by-station/Taipa_Ferry_Terminal.json"
+    },
+    {
+      "stationId": "Union_Hospital",
+      "nameZh": "協和醫院",
+      "nameEn": "Union Hospital",
+      "lineIds": [
+        "seac_pai_van",
+        "taipa"
+      ],
+      "rowCount": 1515,
+      "file": "by-station/Union_Hospital.json"
+    }
+  ]
+}

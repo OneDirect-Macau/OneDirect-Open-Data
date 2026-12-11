@@ -1,0 +1,9910 @@
+[
+  {
+    "stopId": "C650",
+    "parentStopId": "C650",
+    "nameZh": "石排灣馬路／擎天匯",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.131322,
+      "longitude": 113.560254
+    },
+    "routeIds": [
+      "52",
+      "55"
+    ]
+  },
+  {
+    "stopId": "C651",
+    "parentStopId": "C651",
+    "nameZh": "路環小型賽車場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.131539,
+      "longitude": 113.561208
+    },
+    "routeIds": [
+      "52",
+      "55"
+    ]
+  },
+  {
+    "stopId": "C652",
+    "parentStopId": "C652",
+    "nameZh": "安順大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128217,
+      "longitude": 113.558752
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C653",
+    "parentStopId": "C653",
+    "nameZh": "金峰南岸／金譽峰",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128197,
+      "longitude": 113.558511
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C654/1",
+    "parentStopId": "C654",
+    "nameZh": "聯生圓形地總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.125613,
+      "longitude": 113.554946
+    },
+    "routeIds": [
+      "59"
+    ]
+  },
+  {
+    "stopId": "C654/2",
+    "parentStopId": "C654",
+    "nameZh": "聯生圓形地總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.125713,
+      "longitude": 113.554894
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C654/3",
+    "parentStopId": "C654",
+    "nameZh": "聯生圓形地總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.125889,
+      "longitude": 113.554947
+    },
+    "routeIds": [
+      "25",
+      "26"
+    ]
+  },
+  {
+    "stopId": "C655",
+    "parentStopId": "C655",
+    "nameZh": "石排灣郊野公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.125357,
+      "longitude": 113.55535
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C656",
+    "parentStopId": "C656",
+    "nameZh": "路環警察訓練營-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.120503,
+      "longitude": 113.553338
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C657",
+    "parentStopId": "C657",
+    "nameZh": "路環警察訓練營-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.120422,
+      "longitude": 113.55354
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C658",
+    "parentStopId": "C658",
+    "nameZh": "九澳七苦聖母小堂",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.131863,
+      "longitude": 113.588676
+    },
+    "routeIds": [
+      "15",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C659",
+    "parentStopId": "C659",
+    "nameZh": "路環市區／打纜街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.117954,
+      "longitude": 113.552672
+    },
+    "routeIds": [
+      "21A",
+      "26A"
+    ]
+  },
+  {
+    "stopId": "C660",
+    "parentStopId": "C660",
+    "nameZh": "路環居民大會堂",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.11806,
+      "longitude": 113.552733
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C661",
+    "parentStopId": "C661",
+    "nameZh": "少年感化院-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.117953,
+      "longitude": 113.55517
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C662",
+    "parentStopId": "C662",
+    "nameZh": "少年感化院-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.118037,
+      "longitude": 113.555182
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C663",
+    "parentStopId": "C663",
+    "nameZh": "竹灣泳池-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.114506,
+      "longitude": 113.557901
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C664",
+    "parentStopId": "C664",
+    "nameZh": "竹灣泳池-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.114805,
+      "longitude": 113.557774
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C665",
+    "parentStopId": "C665",
+    "nameZh": "竹灣馬路-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.114281,
+      "longitude": 113.560544
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C666",
+    "parentStopId": "C666",
+    "nameZh": "竹灣馬路-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.114202,
+      "longitude": 113.56011
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C667",
+    "parentStopId": "C667",
+    "nameZh": "竹灣海灘-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.11293,
+      "longitude": 113.563462
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C668",
+    "parentStopId": "C668",
+    "nameZh": "竹灣海灘-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.112752,
+      "longitude": 113.563401
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C669/1",
+    "parentStopId": "C669",
+    "nameZh": "黑沙海灘",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.118354,
+      "longitude": 113.569273
+    },
+    "routeIds": [
+      "15T",
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C669/2",
+    "parentStopId": "C669",
+    "nameZh": "黑沙海灘",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.118354,
+      "longitude": 113.569273
+    },
+    "routeIds": [
+      "15T",
+      "21A",
+      "26A"
+    ]
+  },
+  {
+    "stopId": "C670",
+    "parentStopId": "C670",
+    "nameZh": "鷺環海天酒店-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.126665,
+      "longitude": 113.575855
+    },
+    "routeIds": [
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C671",
+    "parentStopId": "C671",
+    "nameZh": "鷺環海天酒店-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.127024,
+      "longitude": 113.576051
+    },
+    "routeIds": [
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C672",
+    "parentStopId": "C672",
+    "nameZh": "九澳村",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.132049,
+      "longitude": 113.581561
+    },
+    "routeIds": [
+      "15"
+    ]
+  },
+  {
+    "stopId": "C673",
+    "parentStopId": "C673",
+    "nameZh": "九澳聖若瑟學校",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.13354,
+      "longitude": 113.582349
+    },
+    "routeIds": [
+      "15",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C674",
+    "parentStopId": "C674",
+    "nameZh": "九澳油庫",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.133451,
+      "longitude": 113.58938
+    },
+    "routeIds": [
+      "15",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C675",
+    "parentStopId": "C675",
+    "nameZh": "竹灣豪園-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.113113,
+      "longitude": 113.566654
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C676",
+    "parentStopId": "C676",
+    "nameZh": "竹灣豪園-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.113329,
+      "longitude": 113.566277
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C677",
+    "parentStopId": "C677",
+    "nameZh": "竹灣燒烤公園-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.114388,
+      "longitude": 113.562628
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C678",
+    "parentStopId": "C678",
+    "nameZh": "竹灣燒烤公園-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.113618,
+      "longitude": 113.562587
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C679",
+    "parentStopId": "C679",
+    "nameZh": "黑沙水庫-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.123909,
+      "longitude": 113.571844
+    },
+    "routeIds": [
+      "15T",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C680",
+    "parentStopId": "C680",
+    "nameZh": "海蘭花園／蘭苑",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.116385,
+      "longitude": 113.569473
+    },
+    "routeIds": [
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C681",
+    "parentStopId": "C681",
+    "nameZh": "黑沙水庫-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.123886,
+      "longitude": 113.570716
+    },
+    "routeIds": [
+      "15T",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C682",
+    "parentStopId": "C682",
+    "nameZh": "和諧圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.131846,
+      "longitude": 113.558276
+    },
+    "routeIds": [
+      "55"
+    ]
+  },
+  {
+    "stopId": "C683",
+    "parentStopId": "C683",
+    "nameZh": "重型車輛駕考中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.131645,
+      "longitude": 113.557988
+    },
+    "routeIds": [
+      "55"
+    ]
+  },
+  {
+    "stopId": "C685",
+    "parentStopId": "C685",
+    "nameZh": "聖路濟亞中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.130826,
+      "longitude": 113.587781
+    },
+    "routeIds": [
+      "15",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C686",
+    "parentStopId": "C686",
+    "nameZh": "路環市區／衛生站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.118148,
+      "longitude": 113.551754
+    },
+    "routeIds": [
+      "25",
+      "26",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C687",
+    "parentStopId": "C687",
+    "nameZh": "海蘭花園／黑沙",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.11698,
+      "longitude": 113.568282
+    },
+    "routeIds": [
+      "15T",
+      "21A",
+      "26A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C688/1",
+    "parentStopId": "C688",
+    "nameZh": "和諧廣場／業興大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129794,
+      "longitude": 113.563057
+    },
+    "routeIds": [
+      "15",
+      "15T",
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C688/2",
+    "parentStopId": "C688",
+    "nameZh": "和諧廣場／業興大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129608,
+      "longitude": 113.563063
+    },
+    "routeIds": [
+      "51",
+      "51A",
+      "51B",
+      "52",
+      "55",
+      "56",
+      "H3",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "C689/1",
+    "parentStopId": "C689",
+    "nameZh": "和諧廣場／樂群樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129627,
+      "longitude": 113.562833
+    },
+    "routeIds": [
+      "15",
+      "15T",
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C689/2",
+    "parentStopId": "C689",
+    "nameZh": "和諧廣場／樂群樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129835,
+      "longitude": 113.562823
+    },
+    "routeIds": [
+      "25AX",
+      "51",
+      "51A",
+      "51B",
+      "52",
+      "55",
+      "56",
+      "59",
+      "H3",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "C690/1",
+    "parentStopId": "C690",
+    "nameZh": "蝴蝶谷大馬路總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128543,
+      "longitude": 113.562295
+    },
+    "routeIds": [
+      "51A"
+    ]
+  },
+  {
+    "stopId": "C690/2",
+    "parentStopId": "C690",
+    "nameZh": "蝴蝶谷大馬路總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.1288,
+      "longitude": 113.562313
+    },
+    "routeIds": [
+      "25AX",
+      "51B",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "C690/3",
+    "parentStopId": "C690",
+    "nameZh": "蝴蝶谷大馬路總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128798,
+      "longitude": 113.562495
+    },
+    "routeIds": [
+      "15T",
+      "51"
+    ]
+  },
+  {
+    "stopId": "C690/4",
+    "parentStopId": "C690",
+    "nameZh": "蝴蝶谷大馬路總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128706,
+      "longitude": 113.562156
+    },
+    "routeIds": [
+      "55"
+    ]
+  },
+  {
+    "stopId": "C690/5",
+    "parentStopId": "C690",
+    "nameZh": "蝴蝶谷大馬路總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128706,
+      "longitude": 113.562316
+    },
+    "routeIds": [
+      "52"
+    ]
+  },
+  {
+    "stopId": "C690/6",
+    "parentStopId": "C690",
+    "nameZh": "蝴蝶谷大馬路總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128705,
+      "longitude": 113.562491
+    },
+    "routeIds": [
+      "56",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "C691",
+    "parentStopId": "C691",
+    "nameZh": "樂居大馬路／居雅大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129372,
+      "longitude": 113.560933
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C692",
+    "parentStopId": "C692",
+    "nameZh": "樂居大馬路／樂群樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129327,
+      "longitude": 113.561113
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "C693",
+    "parentStopId": "C693",
+    "nameZh": "黑沙村-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.117987,
+      "longitude": 113.566244
+    },
+    "routeIds": [
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C694",
+    "parentStopId": "C694",
+    "nameZh": "黑沙村-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.117514,
+      "longitude": 113.5666
+    },
+    "routeIds": [
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C695",
+    "parentStopId": "C695",
+    "nameZh": "九澳水庫郊野公園／懲教管理局-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.13392,
+      "longitude": 113.578347
+    },
+    "routeIds": [
+      "15",
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C696",
+    "parentStopId": "C696",
+    "nameZh": "九澳水庫郊野公園／懲教管理局-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.133831,
+      "longitude": 113.578522
+    },
+    "routeIds": [
+      "21A"
+    ]
+  },
+  {
+    "stopId": "C697",
+    "parentStopId": "C697",
+    "nameZh": "九澳高頂燒烤公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129405,
+      "longitude": 113.575151
+    },
+    "routeIds": [
+      "15",
+      "15T"
+    ]
+  },
+  {
+    "stopId": "C698",
+    "parentStopId": "C698",
+    "nameZh": "九澳高頂馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129284,
+      "longitude": 113.575613
+    },
+    "routeIds": [
+      "15",
+      "15T"
+    ]
+  },
+  {
+    "stopId": "C700",
+    "parentStopId": "C700",
+    "nameZh": "澳門鏡湖護理學院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.136405,
+      "longitude": 113.56855
+    },
+    "routeIds": [
+      "25B"
+    ]
+  },
+  {
+    "stopId": "C701",
+    "parentStopId": "C701",
+    "nameZh": "澳門協和醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.137014,
+      "longitude": 113.564604
+    },
+    "routeIds": [
+      "35",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "C702",
+    "parentStopId": "C702",
+    "nameZh": "澳門協和醫院／綜合服務大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.135424,
+      "longitude": 113.56602
+    },
+    "routeIds": [
+      "35",
+      "50",
+      "H3",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "C703",
+    "parentStopId": "C703",
+    "nameZh": "榕樹街／金峰南岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129602,
+      "longitude": 113.557671
+    },
+    "routeIds": [
+      "52"
+    ]
+  },
+  {
+    "stopId": "C704",
+    "parentStopId": "C704",
+    "nameZh": "榕樹街／石排灣馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.129971,
+      "longitude": 113.557981
+    },
+    "routeIds": [
+      "52"
+    ]
+  },
+  {
+    "stopId": "M1/11",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215179,
+      "longitude": 113.548953
+    },
+    "routeIds": [
+      "61",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M1/13",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.214773,
+      "longitude": 113.548875
+    },
+    "routeIds": [
+      "25"
+    ]
+  },
+  {
+    "stopId": "M1/14",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215178,
+      "longitude": 113.548814
+    },
+    "routeIds": [
+      "30",
+      "34"
+    ]
+  },
+  {
+    "stopId": "M1/16",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.214814,
+      "longitude": 113.548746
+    },
+    "routeIds": [
+      "25B"
+    ]
+  },
+  {
+    "stopId": "M1/17",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215059,
+      "longitude": 113.548653
+    },
+    "routeIds": [
+      "51A"
+    ]
+  },
+  {
+    "stopId": "M1/18",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.214952,
+      "longitude": 113.54863
+    },
+    "routeIds": [
+      "17S",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M1/2",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215022,
+      "longitude": 113.549293
+    },
+    "routeIds": [
+      "10"
+    ]
+  },
+  {
+    "stopId": "M1/3",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.214796,
+      "longitude": 113.549119
+    },
+    "routeIds": [
+      "27"
+    ]
+  },
+  {
+    "stopId": "M1/4",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.214936,
+      "longitude": 113.549281
+    },
+    "routeIds": [
+      "3A"
+    ]
+  },
+  {
+    "stopId": "M1/5",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215201,
+      "longitude": 113.549194
+    },
+    "routeIds": [
+      "1"
+    ]
+  },
+  {
+    "stopId": "M1/6",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.214828,
+      "longitude": 113.548982
+    },
+    "routeIds": [
+      "17"
+    ]
+  },
+  {
+    "stopId": "M1/9",
+    "parentStopId": "M1",
+    "nameZh": "關閘總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215477,
+      "longitude": 113.549105
+    },
+    "routeIds": [
+      "3",
+      "3X"
+    ]
+  },
+  {
+    "stopId": "M10",
+    "parentStopId": "M10",
+    "nameZh": "台山街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.21048,
+      "longitude": 113.546172
+    },
+    "routeIds": [
+      "1",
+      "101",
+      "1A",
+      "26",
+      "26A",
+      "28B",
+      "32",
+      "33",
+      "4",
+      "7",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H2",
+      "N1A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M100",
+    "parentStopId": "M100",
+    "nameZh": "水坑尾／高可寧大宅",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.19435,
+      "longitude": 113.543613
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M101",
+    "parentStopId": "M101",
+    "nameZh": "幸運閣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204143,
+      "longitude": 113.547621
+    },
+    "routeIds": [
+      "17",
+      "4",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M102",
+    "parentStopId": "M102",
+    "nameZh": "船澳街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206919,
+      "longitude": 113.540347
+    },
+    "routeIds": [
+      "101",
+      "61",
+      "71S",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M103",
+    "parentStopId": "M103",
+    "nameZh": "聖方濟各老人院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204146,
+      "longitude": 113.548223
+    },
+    "routeIds": [
+      "19",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M104",
+    "parentStopId": "M104",
+    "nameZh": "觀音堂",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204253,
+      "longitude": 113.549748
+    },
+    "routeIds": [
+      "12",
+      "17",
+      "18",
+      "18B",
+      "23",
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M105",
+    "parentStopId": "M105",
+    "nameZh": "望廈炮台",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205719,
+      "longitude": 113.547965
+    },
+    "routeIds": [
+      "17",
+      "23",
+      "25",
+      "25B",
+      "5X"
+    ]
+  },
+  {
+    "stopId": "M106",
+    "parentStopId": "M106",
+    "nameZh": "雅廉訪／聖心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205317,
+      "longitude": 113.545966
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "65",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M107",
+    "parentStopId": "M107",
+    "nameZh": "聖心學校",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205912,
+      "longitude": 113.546766
+    },
+    "routeIds": [
+      "17",
+      "18B",
+      "19"
+    ]
+  },
+  {
+    "stopId": "M108/1",
+    "parentStopId": "M108",
+    "nameZh": "俾若翰街／綠楊花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20746,
+      "longitude": 113.540587
+    },
+    "routeIds": [
+      "101",
+      "1A",
+      "32",
+      "3X",
+      "51A",
+      "5X",
+      "MT4",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M108/2",
+    "parentStopId": "M108",
+    "nameZh": "俾若翰街／綠楊花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207692,
+      "longitude": 113.541444
+    },
+    "routeIds": [
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M109",
+    "parentStopId": "M109",
+    "nameZh": "提督／高士德",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204982,
+      "longitude": 113.543935
+    },
+    "routeIds": [
+      "26",
+      "26A",
+      "33"
+    ]
+  },
+  {
+    "stopId": "M11",
+    "parentStopId": "M11",
+    "nameZh": "拱形馬路／蓮峰廟",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210134,
+      "longitude": 113.548058
+    },
+    "routeIds": [
+      "1A",
+      "27",
+      "28B",
+      "8",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M110",
+    "parentStopId": "M110",
+    "nameZh": "渡船街／婦聯",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202302,
+      "longitude": 113.544028
+    },
+    "routeIds": [
+      "18A",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M111",
+    "parentStopId": "M111",
+    "nameZh": "昌明花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204403,
+      "longitude": 113.543204
+    },
+    "routeIds": [
+      "1",
+      "16",
+      "16S",
+      "3",
+      "3X",
+      "6A",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M112",
+    "parentStopId": "M112",
+    "nameZh": "沙梨頭／華寶工業大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202596,
+      "longitude": 113.538636
+    },
+    "routeIds": [
+      "1",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "6A",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M113",
+    "parentStopId": "M113",
+    "nameZh": "提督／紅街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20478,
+      "longitude": 113.543308
+    },
+    "routeIds": [
+      "1",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "6A",
+      "8A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M114",
+    "parentStopId": "M114",
+    "nameZh": "沙梨頭海邊街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203186,
+      "longitude": 113.540301
+    },
+    "routeIds": [
+      "1",
+      "26A",
+      "3",
+      "33",
+      "6A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M116",
+    "parentStopId": "M116",
+    "nameZh": "亞利鴉架街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202281,
+      "longitude": 113.545638
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M117",
+    "parentStopId": "M117",
+    "nameZh": "羅理基／馬六甲街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.19622,
+      "longitude": 113.552786
+    },
+    "routeIds": [
+      "23",
+      "28C",
+      "56",
+      "5X",
+      "65",
+      "H3",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M118",
+    "parentStopId": "M118",
+    "nameZh": "高美士／馬六甲街停車場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195757,
+      "longitude": 113.553703
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ]
+  },
+  {
+    "stopId": "M119",
+    "parentStopId": "M119",
+    "nameZh": "永樂戲院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201704,
+      "longitude": 113.542946
+    },
+    "routeIds": [
+      "18A",
+      "26",
+      "8",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M12",
+    "parentStopId": "M12",
+    "nameZh": "北區警司處",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.21033,
+      "longitude": 113.546206
+    },
+    "routeIds": [
+      "1",
+      "101",
+      "1A",
+      "26A",
+      "27",
+      "28B",
+      "33",
+      "8",
+      "H2",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M120/2",
+    "parentStopId": "M120",
+    "nameZh": "筷子基街／廣大中學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205933,
+      "longitude": 113.539145
+    },
+    "routeIds": [
+      "1A"
+    ]
+  },
+  {
+    "stopId": "M121",
+    "parentStopId": "M121",
+    "nameZh": "連勝／鏡湖醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199764,
+      "longitude": 113.542407
+    },
+    "routeIds": [
+      "17",
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "26",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M122",
+    "parentStopId": "M122",
+    "nameZh": "新勝街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198506,
+      "longitude": 113.542156
+    },
+    "routeIds": [
+      "17"
+    ]
+  },
+  {
+    "stopId": "M123",
+    "parentStopId": "M123",
+    "nameZh": "東南小學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198526,
+      "longitude": 113.543968
+    },
+    "routeIds": [
+      "17"
+    ]
+  },
+  {
+    "stopId": "M124",
+    "parentStopId": "M124",
+    "nameZh": "白鴿巢總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199235,
+      "longitude": 113.539422
+    },
+    "routeIds": [
+      "17"
+    ]
+  },
+  {
+    "stopId": "M125",
+    "parentStopId": "M125",
+    "nameZh": "栢港停車場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197621,
+      "longitude": 113.536752
+    },
+    "routeIds": [
+      "1",
+      "101",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "61",
+      "6A",
+      "MT4",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M126",
+    "parentStopId": "M126",
+    "nameZh": "林茂／信譽灣畔",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204388,
+      "longitude": 113.539537
+    },
+    "routeIds": [
+      "101",
+      "71S",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M127",
+    "parentStopId": "M127",
+    "nameZh": "海邊新街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20057,
+      "longitude": 113.537473
+    },
+    "routeIds": [
+      "1",
+      "101",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "6A",
+      "71S",
+      "MT4",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M128",
+    "parentStopId": "M128",
+    "nameZh": "林茂／澳門遊艇會",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204453,
+      "longitude": 113.538978
+    },
+    "routeIds": [
+      "101",
+      "3X",
+      "4",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M129",
+    "parentStopId": "M129",
+    "nameZh": "沙梨頭街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20124,
+      "longitude": 113.537528
+    },
+    "routeIds": [
+      "1",
+      "101",
+      "26A",
+      "3",
+      "33",
+      "4",
+      "6A",
+      "71S",
+      "MT4",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M13",
+    "parentStopId": "M13",
+    "nameZh": "李寶椿街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212241,
+      "longitude": 113.54623
+    },
+    "routeIds": [
+      "27",
+      "30",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M130",
+    "parentStopId": "M130",
+    "nameZh": "林茂／運順新邨",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205267,
+      "longitude": 113.542304
+    },
+    "routeIds": [
+      "4"
+    ]
+  },
+  {
+    "stopId": "M131",
+    "parentStopId": "M131",
+    "nameZh": "十月初五街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197931,
+      "longitude": 113.537759
+    },
+    "routeIds": [
+      "18"
+    ]
+  },
+  {
+    "stopId": "M132/1",
+    "parentStopId": "M132",
+    "nameZh": "十六浦",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197419,
+      "longitude": 113.536515
+    },
+    "routeIds": [
+      "101",
+      "18B",
+      "26",
+      "26A",
+      "33",
+      "4",
+      "8A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M132/2",
+    "parentStopId": "M132",
+    "nameZh": "十六浦",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197419,
+      "longitude": 113.536515
+    },
+    "routeIds": [
+      "1",
+      "18A",
+      "19",
+      "3",
+      "3X",
+      "61",
+      "6A",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M133",
+    "parentStopId": "M133",
+    "nameZh": "草堆街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196261,
+      "longitude": 113.539078
+    },
+    "routeIds": [
+      "18"
+    ]
+  },
+  {
+    "stopId": "M134",
+    "parentStopId": "M134",
+    "nameZh": "新馬路／華僑",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193901,
+      "longitude": 113.539096
+    },
+    "routeIds": [
+      "101",
+      "18A",
+      "19",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "4",
+      "6A",
+      "8A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M135/1",
+    "parentStopId": "M135",
+    "nameZh": "新馬路／大豐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194766,
+      "longitude": 113.538349
+    },
+    "routeIds": [
+      "101",
+      "N1B",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M135/2",
+    "parentStopId": "M135",
+    "nameZh": "新馬路／大豐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194766,
+      "longitude": 113.538349
+    },
+    "routeIds": [
+      "10",
+      "18",
+      "2",
+      "3",
+      "3A",
+      "3X",
+      "5",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M136/1",
+    "parentStopId": "M136",
+    "nameZh": "粵通碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195367,
+      "longitude": 113.536226
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "16",
+      "16S",
+      "2",
+      "3A",
+      "5"
+    ]
+  },
+  {
+    "stopId": "M136/2",
+    "parentStopId": "M136",
+    "nameZh": "粵通碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195332,
+      "longitude": 113.536211
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "26",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M137/1",
+    "parentStopId": "M137",
+    "nameZh": "內港客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194447,
+      "longitude": 113.535587
+    },
+    "routeIds": [
+      "10",
+      "18",
+      "18B",
+      "2",
+      "3A",
+      "5",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M137/2",
+    "parentStopId": "M137",
+    "nameZh": "內港客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194745,
+      "longitude": 113.53573
+    },
+    "routeIds": [
+      "1",
+      "11",
+      "21A",
+      "26",
+      "71S",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M138",
+    "parentStopId": "M138",
+    "nameZh": "司打口總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193379,
+      "longitude": 113.535132
+    },
+    "routeIds": [
+      "3A"
+    ]
+  },
+  {
+    "stopId": "M139/1",
+    "parentStopId": "M139",
+    "nameZh": "司打口",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193564,
+      "longitude": 113.53536
+    },
+    "routeIds": [
+      "16S",
+      "55",
+      "71S",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M139/2",
+    "parentStopId": "M139",
+    "nameZh": "司打口",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193564,
+      "longitude": 113.53536
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "16",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "60",
+      "61",
+      "65",
+      "6B"
+    ]
+  },
+  {
+    "stopId": "M14",
+    "parentStopId": "M14",
+    "nameZh": "蓮峰游泳池",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207873,
+      "longitude": 113.546037
+    },
+    "routeIds": [
+      "25",
+      "26A",
+      "3",
+      "33",
+      "5"
+    ]
+  },
+  {
+    "stopId": "M140/1",
+    "parentStopId": "M140",
+    "nameZh": "河邊新街／李道巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192483,
+      "longitude": 113.5346
+    },
+    "routeIds": [
+      "1",
+      "18B",
+      "26",
+      "55",
+      "65",
+      "71S",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M140/2",
+    "parentStopId": "M140",
+    "nameZh": "河邊新街／李道巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192479,
+      "longitude": 113.534596
+    },
+    "routeIds": [
+      "10",
+      "11",
+      "18",
+      "2",
+      "21A",
+      "5",
+      "60",
+      "61",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M141",
+    "parentStopId": "M141",
+    "nameZh": "營地大街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195139,
+      "longitude": 113.539927
+    },
+    "routeIds": [
+      "18"
+    ]
+  },
+  {
+    "stopId": "M142",
+    "parentStopId": "M142",
+    "nameZh": "新馬路／金碧坊",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195659,
+      "longitude": 113.537268
+    },
+    "routeIds": [
+      "10",
+      "11",
+      "2",
+      "21A",
+      "3A",
+      "5",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M143",
+    "parentStopId": "M143",
+    "nameZh": "新馬路／爐石塘",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195157,
+      "longitude": 113.537949
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "26A",
+      "33"
+    ]
+  },
+  {
+    "stopId": "M144/1",
+    "parentStopId": "M144",
+    "nameZh": "水坑尾／天神巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193613,
+      "longitude": 113.543186
+    },
+    "routeIds": [
+      "2",
+      "2A"
+    ]
+  },
+  {
+    "stopId": "M144/2",
+    "parentStopId": "M144",
+    "nameZh": "水坑尾／天神巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193798,
+      "longitude": 113.543209
+    },
+    "routeIds": [
+      "12",
+      "22",
+      "25",
+      "25B",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M144/3",
+    "parentStopId": "M144",
+    "nameZh": "水坑尾／天神巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193832,
+      "longitude": 113.543229
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "5",
+      "9",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M145/1",
+    "parentStopId": "M145",
+    "nameZh": "愕斜巷／山頂醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194523,
+      "longitude": 113.54586
+    },
+    "routeIds": [
+      "17",
+      "6B"
+    ]
+  },
+  {
+    "stopId": "M145/2",
+    "parentStopId": "M145",
+    "nameZh": "愕斜巷／山頂醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.1944,
+      "longitude": 113.545781
+    },
+    "routeIds": [
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M146",
+    "parentStopId": "M146",
+    "nameZh": "水坑尾／方圓廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194351,
+      "longitude": 113.543838
+    },
+    "routeIds": [
+      "18A",
+      "19",
+      "2",
+      "4"
+    ]
+  },
+  {
+    "stopId": "M147",
+    "parentStopId": "M147",
+    "nameZh": "山頂醫院總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194026,
+      "longitude": 113.54618
+    },
+    "routeIds": [
+      "6A",
+      "H1"
+    ]
+  },
+  {
+    "stopId": "M148",
+    "parentStopId": "M148",
+    "nameZh": "東望洋斜巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195881,
+      "longitude": 113.546369
+    },
+    "routeIds": [
+      "28C",
+      "H1"
+    ]
+  },
+  {
+    "stopId": "M149",
+    "parentStopId": "M149",
+    "nameZh": "粵華中學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197112,
+      "longitude": 113.54779
+    },
+    "routeIds": [
+      "17",
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M15",
+    "parentStopId": "M15",
+    "nameZh": "台山中街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211491,
+      "longitude": 113.545128
+    },
+    "routeIds": [
+      "9"
+    ]
+  },
+  {
+    "stopId": "M150",
+    "parentStopId": "M150",
+    "nameZh": "得勝斜路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196,
+      "longitude": 113.548205
+    },
+    "routeIds": [
+      "28C",
+      "6B",
+      "H1"
+    ]
+  },
+  {
+    "stopId": "M151",
+    "parentStopId": "M151",
+    "nameZh": "山頂醫院急診大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194163,
+      "longitude": 113.547285
+    },
+    "routeIds": [
+      "28C",
+      "6A",
+      "6B",
+      "H1",
+      "H2",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "M152",
+    "parentStopId": "M152",
+    "nameZh": "塔石廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197631,
+      "longitude": 113.547266
+    },
+    "routeIds": [
+      "18A",
+      "19",
+      "2",
+      "4"
+    ]
+  },
+  {
+    "stopId": "M153",
+    "parentStopId": "M153",
+    "nameZh": "水坑尾／公共行政大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194048,
+      "longitude": 113.543621
+    },
+    "routeIds": [
+      "12",
+      "18",
+      "18B",
+      "22",
+      "25",
+      "25B",
+      "2A",
+      "7",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H1",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M154",
+    "parentStopId": "M154",
+    "nameZh": "友誼馬路／海景花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192217,
+      "longitude": 113.552345
+    },
+    "routeIds": [
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M155",
+    "parentStopId": "M155",
+    "nameZh": "東方拱門",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193815,
+      "longitude": 113.549825
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32",
+      "5",
+      "56",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "M156",
+    "parentStopId": "M156",
+    "nameZh": "高美士／南園大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192557,
+      "longitude": 113.550059
+    },
+    "routeIds": [
+      "1A",
+      "23"
+    ]
+  },
+  {
+    "stopId": "M157",
+    "parentStopId": "M157",
+    "nameZh": "治安警察局",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191823,
+      "longitude": 113.546597
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "25B",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32",
+      "5",
+      "6A",
+      "6B",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "M158/1",
+    "parentStopId": "M158",
+    "nameZh": "北京街／假日酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191766,
+      "longitude": 113.547511
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "25B",
+      "28C",
+      "50"
+    ]
+  },
+  {
+    "stopId": "M158/2",
+    "parentStopId": "M158",
+    "nameZh": "北京街／假日酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191766,
+      "longitude": 113.547511
+    },
+    "routeIds": [
+      "28A",
+      "28B",
+      "29",
+      "3",
+      "32",
+      "5X"
+    ]
+  },
+  {
+    "stopId": "M159",
+    "parentStopId": "M159",
+    "nameZh": "總統酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190162,
+      "longitude": 113.546928
+    },
+    "routeIds": [
+      "102",
+      "12",
+      "23",
+      "3A",
+      "65",
+      "8",
+      "MT1",
+      "MT2",
+      "MT5",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M16/1",
+    "parentStopId": "M16",
+    "nameZh": "提督馬路／雅廉訪",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206621,
+      "longitude": 113.545422
+    },
+    "routeIds": [
+      "1",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "N1B",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M16/2",
+    "parentStopId": "M16",
+    "nameZh": "提督馬路／雅廉訪",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206407,
+      "longitude": 113.545272
+    },
+    "routeIds": [
+      "17",
+      "28C",
+      "32",
+      "4",
+      "5",
+      "65",
+      "8",
+      "8A",
+      "9",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M160/1",
+    "parentStopId": "M160",
+    "nameZh": "十月一號前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190966,
+      "longitude": 113.546048
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "22",
+      "25",
+      "25B",
+      "3",
+      "5X",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M160/2",
+    "parentStopId": "M160",
+    "nameZh": "十月一號前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190994,
+      "longitude": 113.546036
+    },
+    "routeIds": [
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "32",
+      "3AX",
+      "50",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M161",
+    "parentStopId": "M161",
+    "nameZh": "高美士／利澳",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192725,
+      "longitude": 113.550148
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ]
+  },
+  {
+    "stopId": "M162",
+    "parentStopId": "M162",
+    "nameZh": "中華廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192649,
+      "longitude": 113.542601
+    },
+    "routeIds": [
+      "10B",
+      "28B"
+    ]
+  },
+  {
+    "stopId": "M163",
+    "parentStopId": "M163",
+    "nameZh": "賈羅布／葡京",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190466,
+      "longitude": 113.54504
+    },
+    "routeIds": [
+      "28B",
+      "28C",
+      "29"
+    ]
+  },
+  {
+    "stopId": "M164",
+    "parentStopId": "M164",
+    "nameZh": "加思欄馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191394,
+      "longitude": 113.544983
+    },
+    "routeIds": [
+      "28C",
+      "6A",
+      "6B",
+      "H1",
+      "H2",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "M165",
+    "parentStopId": "M165",
+    "nameZh": "加思欄／公共衛生專科大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192675,
+      "longitude": 113.545209
+    },
+    "routeIds": [
+      "17",
+      "28C",
+      "6A",
+      "6B",
+      "H1"
+    ]
+  },
+  {
+    "stopId": "M166",
+    "parentStopId": "M166",
+    "nameZh": "西坑街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188498,
+      "longitude": 113.535755
+    },
+    "routeIds": [
+      "16",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M167",
+    "parentStopId": "M167",
+    "nameZh": "南灣大馬路／時代",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192668,
+      "longitude": 113.541407
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "2",
+      "28B",
+      "5",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M168",
+    "parentStopId": "M168",
+    "nameZh": "八角亭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192252,
+      "longitude": 113.543995
+    },
+    "routeIds": [
+      "12",
+      "28B",
+      "2A",
+      "6A",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H1",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M170/1",
+    "parentStopId": "M170",
+    "nameZh": "殷皇子馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191649,
+      "longitude": 113.54168
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "26A",
+      "33"
+    ]
+  },
+  {
+    "stopId": "M170/2",
+    "parentStopId": "M170",
+    "nameZh": "殷皇子馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191507,
+      "longitude": 113.541826
+    },
+    "routeIds": [
+      "10",
+      "101",
+      "10B",
+      "3",
+      "3A",
+      "3X",
+      "N1B",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M171/1",
+    "parentStopId": "M171",
+    "nameZh": "中區／殷皇子馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191554,
+      "longitude": 113.541447
+    },
+    "routeIds": [
+      "10",
+      "101",
+      "2",
+      "3A",
+      "5",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M171/2",
+    "parentStopId": "M171",
+    "nameZh": "中區／殷皇子馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191579,
+      "longitude": 113.541416
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "26A",
+      "33",
+      "N1A",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M172/1",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（A 車道 · 分站 1）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189252,
+      "longitude": 113.543524
+    },
+    "routeIds": [
+      "101"
+    ]
+  },
+  {
+    "stopId": "M172/10",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（D 車道 · 分站 10）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189274,
+      "longitude": 113.543224
+    },
+    "routeIds": [
+      "39",
+      "50B",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "M172/11",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（D 車道 · 分站 11）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189188,
+      "longitude": 113.543295
+    },
+    "routeIds": [
+      "22",
+      "28A",
+      "33",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M172/12",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（E 車道 · 分站 12）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18942,
+      "longitude": 113.54307
+    },
+    "routeIds": [
+      "11",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "M172/13",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（E 車道 · 分站 13）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189214,
+      "longitude": 113.543145
+    },
+    "routeIds": [
+      "25B",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "M172/14",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（E 車道 · 分站 14）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189125,
+      "longitude": 113.543224
+    },
+    "routeIds": [
+      "25",
+      "25AX"
+    ]
+  },
+  {
+    "stopId": "M172/15",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（F 車道 · 分站 15）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189134,
+      "longitude": 113.543076
+    },
+    "routeIds": [
+      "21A",
+      "26A"
+    ]
+  },
+  {
+    "stopId": "M172/16",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（G 車道 · 分站 16）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188914,
+      "longitude": 113.543006
+    },
+    "routeIds": [
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "28A",
+      "2AS",
+      "3AX",
+      "73"
+    ]
+  },
+  {
+    "stopId": "M172/17",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（H 車道 · 分站 17）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189028,
+      "longitude": 113.543695
+    },
+    "routeIds": [
+      "2A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M172/2",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（A 車道 · 分站 2）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18937,
+      "longitude": 113.543493
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "3A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M172/3",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（A 車道 · 分站 3）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189497,
+      "longitude": 113.543452
+    },
+    "routeIds": [
+      "26A",
+      "33",
+      "8A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M172/4",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（B 車道 · 分站 4）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18946,
+      "longitude": 113.543405
+    },
+    "routeIds": [
+      "6B",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M172/5",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（B 車道 · 分站 5）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189341,
+      "longitude": 113.54343
+    },
+    "routeIds": [
+      "23",
+      "32",
+      "9A",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M172/6",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（B 車道 · 分站 6）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189235,
+      "longitude": 113.543456
+    },
+    "routeIds": [
+      "3X"
+    ]
+  },
+  {
+    "stopId": "M172/7",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（C 車道 · 分站 7）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189306,
+      "longitude": 113.543263
+    },
+    "routeIds": [
+      "71",
+      "73"
+    ]
+  },
+  {
+    "stopId": "M172/8",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（C 車道 · 分站 8）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189463,
+      "longitude": 113.543264
+    },
+    "routeIds": [
+      "50",
+      "52",
+      "N3",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "M172/9",
+    "parentStopId": "M172",
+    "nameZh": "亞馬喇前地（D 車道 · 分站 9）",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189429,
+      "longitude": 113.54321
+    },
+    "routeIds": [
+      "29",
+      "3A",
+      "6B",
+      "H1"
+    ]
+  },
+  {
+    "stopId": "M173",
+    "parentStopId": "M173",
+    "nameZh": "約翰四世大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191892,
+      "longitude": 113.542863
+    },
+    "routeIds": [
+      "10",
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "22",
+      "25",
+      "25B",
+      "3",
+      "4",
+      "5",
+      "6A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M174",
+    "parentStopId": "M174",
+    "nameZh": "海事及水務局",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.187888,
+      "longitude": 113.533172
+    },
+    "routeIds": [
+      "18",
+      "28B"
+    ]
+  },
+  {
+    "stopId": "M175",
+    "parentStopId": "M175",
+    "nameZh": "濠璟酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.186133,
+      "longitude": 113.536078
+    },
+    "routeIds": [
+      "16",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M176",
+    "parentStopId": "M176",
+    "nameZh": "初級法院刑事大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.184406,
+      "longitude": 113.537505
+    },
+    "routeIds": [
+      "18",
+      "23",
+      "32",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M177",
+    "parentStopId": "M177",
+    "nameZh": "澳門旅遊塔",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.180363,
+      "longitude": 113.537637
+    },
+    "routeIds": [
+      "18",
+      "18B",
+      "23",
+      "26",
+      "32",
+      "60",
+      "65",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M178",
+    "parentStopId": "M178",
+    "nameZh": "立法會前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.182946,
+      "longitude": 113.539308
+    },
+    "routeIds": [
+      "23",
+      "32",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M179",
+    "parentStopId": "M179",
+    "nameZh": "巴掌圍",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190645,
+      "longitude": 113.538777
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "23",
+      "28B",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M18/1",
+    "parentStopId": "M18",
+    "nameZh": "牧場街總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215261,
+      "longitude": 113.546625
+    },
+    "routeIds": [
+      "16S"
+    ]
+  },
+  {
+    "stopId": "M18/10",
+    "parentStopId": "M18",
+    "nameZh": "牧場街總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215486,
+      "longitude": 113.546778
+    },
+    "routeIds": [
+      "29",
+      "34",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M18/3",
+    "parentStopId": "M18",
+    "nameZh": "牧場街總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215261,
+      "longitude": 113.546625
+    },
+    "routeIds": [
+      "16",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M18/5",
+    "parentStopId": "M18",
+    "nameZh": "牧場街總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215276,
+      "longitude": 113.546719
+    },
+    "routeIds": [
+      "9"
+    ]
+  },
+  {
+    "stopId": "M18/7",
+    "parentStopId": "M18",
+    "nameZh": "牧場街總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215382,
+      "longitude": 113.546731
+    },
+    "routeIds": [
+      "18"
+    ]
+  },
+  {
+    "stopId": "M180",
+    "parentStopId": "M180",
+    "nameZh": "風順堂街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190485,
+      "longitude": 113.536501
+    },
+    "routeIds": [
+      "16",
+      "18",
+      "28B",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M181",
+    "parentStopId": "M181",
+    "nameZh": "燒灰爐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188595,
+      "longitude": 113.537555
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "18",
+      "23",
+      "28B",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M182/1",
+    "parentStopId": "M182",
+    "nameZh": "旅遊塔／行車隧道",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.180076,
+      "longitude": 113.536878
+    },
+    "routeIds": [
+      "26",
+      "60",
+      "65",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M183/1",
+    "parentStopId": "M183",
+    "nameZh": "河邊新街／凱泉灣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190245,
+      "longitude": 113.53314
+    },
+    "routeIds": [
+      "1",
+      "61",
+      "65",
+      "71S",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M183/2",
+    "parentStopId": "M183",
+    "nameZh": "河邊新街／凱泉灣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190589,
+      "longitude": 113.533372
+    },
+    "routeIds": [
+      "10",
+      "18",
+      "18B",
+      "2",
+      "26",
+      "5",
+      "60",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M184",
+    "parentStopId": "M184",
+    "nameZh": "河邊新街／街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190236,
+      "longitude": 113.533345
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "16S",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "55",
+      "60",
+      "61",
+      "65",
+      "6B",
+      "71S",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M185/2",
+    "parentStopId": "M185",
+    "nameZh": "凱泉灣總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190773,
+      "longitude": 113.533048
+    },
+    "routeIds": [
+      "6B"
+    ]
+  },
+  {
+    "stopId": "M186/2",
+    "parentStopId": "M186",
+    "nameZh": "河邊新街／貨倉巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189951,
+      "longitude": 113.532955
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "55"
+    ]
+  },
+  {
+    "stopId": "M187",
+    "parentStopId": "M187",
+    "nameZh": "區華利前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190342,
+      "longitude": 113.539046
+    },
+    "routeIds": [
+      "18",
+      "18B",
+      "23",
+      "28B",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M188",
+    "parentStopId": "M188",
+    "nameZh": "河邊新街／下環",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188574,
+      "longitude": 113.53219
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "16S",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "55",
+      "60",
+      "65",
+      "6B",
+      "71S",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M189",
+    "parentStopId": "M189",
+    "nameZh": "下環街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191219,
+      "longitude": 113.534478
+    },
+    "routeIds": [
+      "16",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M19",
+    "parentStopId": "M19",
+    "nameZh": "白朗古將軍馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209341,
+      "longitude": 113.544696
+    },
+    "routeIds": [
+      "1",
+      "23",
+      "25B",
+      "9",
+      "9A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M190",
+    "parentStopId": "M190",
+    "nameZh": "河邊新街／媽閣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189043,
+      "longitude": 113.532263
+    },
+    "routeIds": [
+      "9"
+    ]
+  },
+  {
+    "stopId": "M191",
+    "parentStopId": "M191",
+    "nameZh": "亞婆井前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188652,
+      "longitude": 113.535039
+    },
+    "routeIds": [
+      "18",
+      "28B"
+    ]
+  },
+  {
+    "stopId": "M192",
+    "parentStopId": "M192",
+    "nameZh": "民國馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.185881,
+      "longitude": 113.535971
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "28B",
+      "6B",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M193",
+    "parentStopId": "M193",
+    "nameZh": "民國馬路／西灣湖",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.185747,
+      "longitude": 113.535927
+    },
+    "routeIds": [
+      "9"
+    ]
+  },
+  {
+    "stopId": "M194",
+    "parentStopId": "M194",
+    "nameZh": "西灣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.183013,
+      "longitude": 113.533485
+    },
+    "routeIds": [
+      "9"
+    ]
+  },
+  {
+    "stopId": "M195",
+    "parentStopId": "M195",
+    "nameZh": "西灣／大興大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18278,
+      "longitude": 113.533368
+    },
+    "routeIds": [
+      "16S",
+      "28B",
+      "6B"
+    ]
+  },
+  {
+    "stopId": "M196",
+    "parentStopId": "M196",
+    "nameZh": "半邊橙",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18173,
+      "longitude": 113.531328
+    },
+    "routeIds": [
+      "9"
+    ]
+  },
+  {
+    "stopId": "M197",
+    "parentStopId": "M197",
+    "nameZh": "半邊橙／迅發花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.182061,
+      "longitude": 113.530844
+    },
+    "routeIds": [
+      "16S",
+      "28B",
+      "6B"
+    ]
+  },
+  {
+    "stopId": "M198",
+    "parentStopId": "M198",
+    "nameZh": "西灣湖景大馬路／媽閣碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.184706,
+      "longitude": 113.529042
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "18",
+      "18B",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "55",
+      "60",
+      "61",
+      "65",
+      "6B",
+      "71S",
+      "9",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M199",
+    "parentStopId": "M199",
+    "nameZh": "南灣湖景大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18679,
+      "longitude": 113.537989
+    },
+    "routeIds": [
+      "18",
+      "18B",
+      "23",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M2/1",
+    "parentStopId": "M2",
+    "nameZh": "東方明珠總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.21072,
+      "longitude": 113.557278
+    },
+    "routeIds": [
+      "2A"
+    ]
+  },
+  {
+    "stopId": "M2/2",
+    "parentStopId": "M2",
+    "nameZh": "東方明珠總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210394,
+      "longitude": 113.556979
+    },
+    "routeIds": [
+      "18A",
+      "27",
+      "2A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M20/2",
+    "parentStopId": "M20",
+    "nameZh": "青洲坊總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211952,
+      "longitude": 113.543744
+    },
+    "routeIds": [
+      "34"
+    ]
+  },
+  {
+    "stopId": "M20/3",
+    "parentStopId": "M20",
+    "nameZh": "青洲坊總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211889,
+      "longitude": 113.543542
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "5X"
+    ]
+  },
+  {
+    "stopId": "M20/6",
+    "parentStopId": "M20",
+    "nameZh": "青洲坊總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211777,
+      "longitude": 113.543727
+    },
+    "routeIds": [
+      "30"
+    ]
+  },
+  {
+    "stopId": "M200",
+    "parentStopId": "M200",
+    "nameZh": "沙欄仔",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198828,
+      "longitude": 113.537422
+    },
+    "routeIds": [
+      "18A",
+      "18B",
+      "19",
+      "26",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M201",
+    "parentStopId": "M201",
+    "nameZh": "白鴿巢前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199257,
+      "longitude": 113.539518
+    },
+    "routeIds": [
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "26",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M202",
+    "parentStopId": "M202",
+    "nameZh": "南光大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192159,
+      "longitude": 113.546695
+    },
+    "routeIds": [
+      "17",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M203/1",
+    "parentStopId": "M203",
+    "nameZh": "媽閣廟站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.186988,
+      "longitude": 113.531042
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "18",
+      "2",
+      "5",
+      "60",
+      "61",
+      "65",
+      "6B"
+    ]
+  },
+  {
+    "stopId": "M203/2",
+    "parentStopId": "M203",
+    "nameZh": "媽閣廟站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.186969,
+      "longitude": 113.531016
+    },
+    "routeIds": [
+      "16S",
+      "21A",
+      "26",
+      "28B",
+      "55",
+      "71S",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M204",
+    "parentStopId": "M204",
+    "nameZh": "河邊新街／豐順新邨",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188139,
+      "longitude": 113.531592
+    },
+    "routeIds": [
+      "18B"
+    ]
+  },
+  {
+    "stopId": "M205",
+    "parentStopId": "M205",
+    "nameZh": "跨境工業區",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212092,
+      "longitude": 113.534456
+    },
+    "routeIds": [
+      "23",
+      "27",
+      "28B",
+      "29"
+    ]
+  },
+  {
+    "stopId": "M206",
+    "parentStopId": "M206",
+    "nameZh": "黑沙環新街／建華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208484,
+      "longitude": 113.554357
+    },
+    "routeIds": [
+      "103",
+      "10B",
+      "17",
+      "17S",
+      "18",
+      "18B",
+      "30",
+      "30X",
+      "3A",
+      "51A",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M208",
+    "parentStopId": "M208",
+    "nameZh": "青翠花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209519,
+      "longitude": 113.536862
+    },
+    "routeIds": [
+      "28B",
+      "29",
+      "8",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M209/1",
+    "parentStopId": "M209",
+    "nameZh": "青洲總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209338,
+      "longitude": 113.536243
+    },
+    "routeIds": [
+      "23",
+      "28B"
+    ]
+  },
+  {
+    "stopId": "M209/2",
+    "parentStopId": "M209",
+    "nameZh": "青洲總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210024,
+      "longitude": 113.53616
+    },
+    "routeIds": [
+      "27",
+      "8",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M21/1",
+    "parentStopId": "M21",
+    "nameZh": "青洲／嘉應花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210675,
+      "longitude": 113.543271
+    },
+    "routeIds": [
+      "101",
+      "1A",
+      "23",
+      "26A",
+      "27",
+      "28B",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M21/2",
+    "parentStopId": "M21",
+    "nameZh": "青洲／嘉應花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210675,
+      "longitude": 113.54326
+    },
+    "routeIds": [
+      "H2",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M210",
+    "parentStopId": "M210",
+    "nameZh": "青洲／美樂花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213226,
+      "longitude": 113.537265
+    },
+    "routeIds": [
+      "23",
+      "27"
+    ]
+  },
+  {
+    "stopId": "M211",
+    "parentStopId": "M211",
+    "nameZh": "青洲／鴨涌河",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213398,
+      "longitude": 113.537822
+    },
+    "routeIds": [
+      "23",
+      "27",
+      "28B",
+      "29",
+      "8",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M213",
+    "parentStopId": "M213",
+    "nameZh": "俾若翰街／快富樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207024,
+      "longitude": 113.539053
+    },
+    "routeIds": [
+      "71S",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M214",
+    "parentStopId": "M214",
+    "nameZh": "永寧廣場總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213159,
+      "longitude": 113.552314
+    },
+    "routeIds": [
+      "12",
+      "19",
+      "2",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M214/1",
+    "parentStopId": "M214",
+    "nameZh": "永寧廣場總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212421,
+      "longitude": 113.554014
+    },
+    "routeIds": [
+      "19",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M214/2",
+    "parentStopId": "M214",
+    "nameZh": "永寧廣場總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212765,
+      "longitude": 113.553344
+    },
+    "routeIds": [
+      "12",
+      "2"
+    ]
+  },
+  {
+    "stopId": "M215",
+    "parentStopId": "M215",
+    "nameZh": "福泰工業大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209003,
+      "longitude": 113.552716
+    },
+    "routeIds": [
+      "10B",
+      "27"
+    ]
+  },
+  {
+    "stopId": "M216",
+    "parentStopId": "M216",
+    "nameZh": "馬場東大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.21292,
+      "longitude": 113.554226
+    },
+    "routeIds": [
+      "17",
+      "28C",
+      "30",
+      "51A"
+    ]
+  },
+  {
+    "stopId": "M219",
+    "parentStopId": "M219",
+    "nameZh": "勞動節大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209673,
+      "longitude": 113.555283
+    },
+    "routeIds": [
+      "103",
+      "10B",
+      "17S",
+      "18",
+      "18A",
+      "18B",
+      "27",
+      "2A",
+      "2AS",
+      "3A",
+      "51A",
+      "73",
+      "AP1",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M22",
+    "parentStopId": "M22",
+    "nameZh": "青洲／聖德蘭學校",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210967,
+      "longitude": 113.541802
+    },
+    "routeIds": [
+      "101",
+      "23",
+      "26",
+      "26A",
+      "28B",
+      "5X",
+      "8",
+      "8A",
+      "N1A",
+      "N1B",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M220",
+    "parentStopId": "M220",
+    "nameZh": "祐漢街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211589,
+      "longitude": 113.551946
+    },
+    "routeIds": [
+      "10B",
+      "12",
+      "18",
+      "18B",
+      "19",
+      "2",
+      "22",
+      "30",
+      "34",
+      "3A",
+      "6A",
+      "7",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M222/1",
+    "parentStopId": "M222",
+    "nameZh": "看台街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213257,
+      "longitude": 113.55001
+    },
+    "routeIds": [
+      "17S",
+      "27",
+      "3A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M222/2",
+    "parentStopId": "M222",
+    "nameZh": "看台街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.21324,
+      "longitude": 113.550161
+    },
+    "routeIds": [
+      "30",
+      "34",
+      "51A",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M224",
+    "parentStopId": "M224",
+    "nameZh": "永康街／麗華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209964,
+      "longitude": 113.551355
+    },
+    "routeIds": [
+      "10B",
+      "12",
+      "19",
+      "2",
+      "22",
+      "30",
+      "34",
+      "6A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M225",
+    "parentStopId": "M225",
+    "nameZh": "看台街／騎士馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213216,
+      "longitude": 113.54933
+    },
+    "routeIds": [
+      "1",
+      "101",
+      "28C",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M226",
+    "parentStopId": "M226",
+    "nameZh": "勞動節街／中葡職業技術學校",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209862,
+      "longitude": 113.554152
+    },
+    "routeIds": [
+      "18A",
+      "2A",
+      "30X",
+      "3A"
+    ]
+  },
+  {
+    "stopId": "M227",
+    "parentStopId": "M227",
+    "nameZh": "長壽大馬路／勝意樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210645,
+      "longitude": 113.55073
+    },
+    "routeIds": [
+      "103",
+      "12",
+      "19",
+      "2",
+      "28C",
+      "6A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M228",
+    "parentStopId": "M228",
+    "nameZh": "祐漢第二街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211496,
+      "longitude": 113.550162
+    },
+    "routeIds": [
+      "22"
+    ]
+  },
+  {
+    "stopId": "M229",
+    "parentStopId": "M229",
+    "nameZh": "三角花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210358,
+      "longitude": 113.548252
+    },
+    "routeIds": [
+      "1",
+      "9",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M23",
+    "parentStopId": "M23",
+    "nameZh": "青茂／白朗古",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213045,
+      "longitude": 113.543707
+    },
+    "routeIds": [
+      "9A",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M230",
+    "parentStopId": "M230",
+    "nameZh": "高利亞海軍上將大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208435,
+      "longitude": 113.552896
+    },
+    "routeIds": [
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M231",
+    "parentStopId": "M231",
+    "nameZh": "馬場東大馬路／黑沙環衛生中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212166,
+      "longitude": 113.554124
+    },
+    "routeIds": [
+      "2AS",
+      "73",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M232",
+    "parentStopId": "M232",
+    "nameZh": "勞動節街／裕華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209526,
+      "longitude": 113.554156
+    },
+    "routeIds": [
+      "27",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M233",
+    "parentStopId": "M233",
+    "nameZh": "東北大馬路／東華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206741,
+      "longitude": 113.555264
+    },
+    "routeIds": [
+      "102",
+      "10B",
+      "18",
+      "18A",
+      "18B",
+      "2A",
+      "34",
+      "3A"
+    ]
+  },
+  {
+    "stopId": "M234",
+    "parentStopId": "M234",
+    "nameZh": "東北大馬路／海濱",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207038,
+      "longitude": 113.555201
+    },
+    "routeIds": [
+      "18A",
+      "2A",
+      "30",
+      "34",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M235/1",
+    "parentStopId": "M235",
+    "nameZh": "東北大馬路／保利達",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208949,
+      "longitude": 113.55695
+    },
+    "routeIds": [
+      "102",
+      "30",
+      "34",
+      "51A",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M235/2",
+    "parentStopId": "M235",
+    "nameZh": "東北大馬路／保利達",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209343,
+      "longitude": 113.557313
+    },
+    "routeIds": [
+      "27",
+      "3AX",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M236",
+    "parentStopId": "M236",
+    "nameZh": "黑沙環中街／黑沙環衛生中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211727,
+      "longitude": 113.554889
+    },
+    "routeIds": [
+      "17S",
+      "18A",
+      "27",
+      "2A",
+      "30X",
+      "3A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M237",
+    "parentStopId": "M237",
+    "nameZh": "社會工作局",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198007,
+      "longitude": 113.544525
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M238",
+    "parentStopId": "M238",
+    "nameZh": "黑沙環海邊馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207685,
+      "longitude": 113.553464
+    },
+    "routeIds": [
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M239/1",
+    "parentStopId": "M239",
+    "nameZh": "外港碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197457,
+      "longitude": 113.557437
+    },
+    "routeIds": [
+      "17S",
+      "1A",
+      "3A",
+      "56",
+      "AP1",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M239/2",
+    "parentStopId": "M239",
+    "nameZh": "外港碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197458,
+      "longitude": 113.557311
+    },
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "28B",
+      "29",
+      "32",
+      "3A",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M239/3",
+    "parentStopId": "M239",
+    "nameZh": "外港碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197404,
+      "longitude": 113.557423
+    },
+    "routeIds": [
+      "3",
+      "60"
+    ]
+  },
+  {
+    "stopId": "M239/4",
+    "parentStopId": "M239",
+    "nameZh": "外港碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197402,
+      "longitude": 113.557319
+    },
+    "routeIds": [
+      "12",
+      "28A"
+    ]
+  },
+  {
+    "stopId": "M239/9",
+    "parentStopId": "M239",
+    "nameZh": "外港碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198233,
+      "longitude": 113.559525
+    },
+    "routeIds": [
+      "28A",
+      "3",
+      "60"
+    ]
+  },
+  {
+    "stopId": "M24",
+    "parentStopId": "M24",
+    "nameZh": "青洲／聖若瑟中學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211052,
+      "longitude": 113.540033
+    },
+    "routeIds": [
+      "28B",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M241",
+    "parentStopId": "M241",
+    "nameZh": "金蓮花廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194437,
+      "longitude": 113.552902
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "23",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ]
+  },
+  {
+    "stopId": "M242",
+    "parentStopId": "M242",
+    "nameZh": "友誼馬路／海港街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196117,
+      "longitude": 113.555618
+    },
+    "routeIds": [
+      "102",
+      "17",
+      "17S",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M243",
+    "parentStopId": "M243",
+    "nameZh": "何賢公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.192571,
+      "longitude": 113.548659
+    },
+    "routeIds": [
+      "23",
+      "25B",
+      "5X",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M244",
+    "parentStopId": "M244",
+    "nameZh": "中心街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212341,
+      "longitude": 113.552123
+    },
+    "routeIds": [
+      "103",
+      "12",
+      "17S",
+      "19",
+      "2",
+      "27",
+      "28C",
+      "30",
+      "51A",
+      "6A",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M245",
+    "parentStopId": "M245",
+    "nameZh": "鏡湖醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199147,
+      "longitude": 113.543259
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M246",
+    "parentStopId": "M246",
+    "nameZh": "永華街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210424,
+      "longitude": 113.552546
+    },
+    "routeIds": [
+      "10B",
+      "18",
+      "18B",
+      "30",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M247",
+    "parentStopId": "M247",
+    "nameZh": "海上居",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213282,
+      "longitude": 113.55587
+    },
+    "routeIds": [
+      "101",
+      "27",
+      "2AS",
+      "3AX",
+      "51",
+      "51B",
+      "73",
+      "AP1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M25",
+    "parentStopId": "M25",
+    "nameZh": "青洲／自來水公司",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211165,
+      "longitude": 113.540051
+    },
+    "routeIds": [
+      "23",
+      "28B",
+      "8",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M250",
+    "parentStopId": "M250",
+    "nameZh": "新口岸／柏嘉街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.186814,
+      "longitude": 113.55014
+    },
+    "routeIds": [
+      "17S",
+      "1A",
+      "23",
+      "50",
+      "N1A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M251",
+    "parentStopId": "M251",
+    "nameZh": "捐血中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18888,
+      "longitude": 113.550243
+    },
+    "routeIds": [
+      "12",
+      "23",
+      "3A",
+      "3AX",
+      "50",
+      "5X",
+      "60",
+      "8",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "M252",
+    "parentStopId": "M252",
+    "nameZh": "新口岸／科英布拉街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188557,
+      "longitude": 113.550206
+    },
+    "routeIds": [
+      "17S",
+      "1A",
+      "39"
+    ]
+  },
+  {
+    "stopId": "M253",
+    "parentStopId": "M253",
+    "nameZh": "宋玉生廣場／建興龍",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189125,
+      "longitude": 113.551154
+    },
+    "routeIds": [
+      "1A",
+      "23",
+      "50",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M254",
+    "parentStopId": "M254",
+    "nameZh": "友誼馬路／行車天橋",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194888,
+      "longitude": 113.554912
+    },
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "29",
+      "3",
+      "32",
+      "3A",
+      "56",
+      "AP1",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M255",
+    "parentStopId": "M255",
+    "nameZh": "馬六甲街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.195474,
+      "longitude": 113.554533
+    },
+    "routeIds": [
+      "12",
+      "3A",
+      "60"
+    ]
+  },
+  {
+    "stopId": "M257",
+    "parentStopId": "M257",
+    "nameZh": "新口岸／文化中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.18755,
+      "longitude": 113.554242
+    },
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "3AX",
+      "5X",
+      "60",
+      "8",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M258",
+    "parentStopId": "M258",
+    "nameZh": "宋玉生廣場／東南亞",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188533,
+      "longitude": 113.551404
+    },
+    "routeIds": [
+      "17",
+      "17S",
+      "3AX",
+      "60"
+    ]
+  },
+  {
+    "stopId": "M259",
+    "parentStopId": "M259",
+    "nameZh": "孫逸仙大馬路／金沙",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189988,
+      "longitude": 113.555669
+    },
+    "routeIds": [
+      "12",
+      "17",
+      "17S",
+      "3A",
+      "3AX",
+      "60",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M26/1",
+    "parentStopId": "M26",
+    "nameZh": "筷子基總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208266,
+      "longitude": 113.543311
+    },
+    "routeIds": [
+      "1A"
+    ]
+  },
+  {
+    "stopId": "M26/2",
+    "parentStopId": "M26",
+    "nameZh": "筷子基總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208402,
+      "longitude": 113.54328
+    },
+    "routeIds": [
+      "4"
+    ]
+  },
+  {
+    "stopId": "M26/3",
+    "parentStopId": "M26",
+    "nameZh": "筷子基總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208795,
+      "longitude": 113.543184
+    },
+    "routeIds": [
+      "32"
+    ]
+  },
+  {
+    "stopId": "M26/4",
+    "parentStopId": "M26",
+    "nameZh": "筷子基總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20924,
+      "longitude": 113.543072
+    },
+    "routeIds": [
+      "33"
+    ]
+  },
+  {
+    "stopId": "M260",
+    "parentStopId": "M260",
+    "nameZh": "城市日大馬路／永利",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.188555,
+      "longitude": 113.547837
+    },
+    "routeIds": [
+      "3AX",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M261",
+    "parentStopId": "M261",
+    "nameZh": "約翰四世大馬路／馬統領街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.191708,
+      "longitude": 113.542404
+    },
+    "routeIds": [
+      "12",
+      "2A",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M262",
+    "parentStopId": "M262",
+    "nameZh": "城市日大馬路／波爾圖街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.187385,
+      "longitude": 113.548701
+    },
+    "routeIds": [
+      "12",
+      "23",
+      "29",
+      "39",
+      "3A",
+      "3AX",
+      "50",
+      "50B",
+      "60",
+      "65",
+      "7",
+      "8",
+      "MT1",
+      "MT2",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "M263",
+    "parentStopId": "M263",
+    "nameZh": "仙德麗街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189075,
+      "longitude": 113.546095
+    },
+    "routeIds": [
+      "102",
+      "12",
+      "23",
+      "39",
+      "3A",
+      "3AX",
+      "5X",
+      "7",
+      "8",
+      "MT5",
+      "N1A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M264",
+    "parentStopId": "M264",
+    "nameZh": "勵庭海景酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189881,
+      "longitude": 113.556722
+    },
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "3AX",
+      "5X",
+      "60",
+      "8",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M265",
+    "parentStopId": "M265",
+    "nameZh": "漁人碼頭會展中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.194307,
+      "longitude": 113.555231
+    },
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "3AX",
+      "60"
+    ]
+  },
+  {
+    "stopId": "M266",
+    "parentStopId": "M266",
+    "nameZh": "澳門科學館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.186987,
+      "longitude": 113.556501
+    },
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "60",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M267",
+    "parentStopId": "M267",
+    "nameZh": "工業園街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211619,
+      "longitude": 113.534897
+    },
+    "routeIds": [
+      "23",
+      "27",
+      "8",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M268",
+    "parentStopId": "M268",
+    "nameZh": "城市日前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.187246,
+      "longitude": 113.547789
+    },
+    "routeIds": [
+      "29",
+      "50",
+      "50B",
+      "60",
+      "7",
+      "MT1",
+      "MT2",
+      "N1A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M27",
+    "parentStopId": "M27",
+    "nameZh": "關閘馬路／三角花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210617,
+      "longitude": 113.548546
+    },
+    "routeIds": [
+      "1A",
+      "28B",
+      "7",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M270/1",
+    "parentStopId": "M270",
+    "nameZh": "塔石體育館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.197003,
+      "longitude": 113.546751
+    },
+    "routeIds": [
+      "22",
+      "25",
+      "25B"
+    ]
+  },
+  {
+    "stopId": "M270/2",
+    "parentStopId": "M270",
+    "nameZh": "塔石體育館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196818,
+      "longitude": 113.546598
+    },
+    "routeIds": [
+      "12",
+      "18",
+      "18B",
+      "2A",
+      "7",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M271",
+    "parentStopId": "M271",
+    "nameZh": "市政狗房",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206903,
+      "longitude": 113.546503
+    },
+    "routeIds": [
+      "23",
+      "25",
+      "25B",
+      "5X"
+    ]
+  },
+  {
+    "stopId": "M272",
+    "parentStopId": "M272",
+    "nameZh": "愉景花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204536,
+      "longitude": 113.549374
+    },
+    "routeIds": [
+      "22",
+      "25",
+      "25B",
+      "56",
+      "5X"
+    ]
+  },
+  {
+    "stopId": "M273",
+    "parentStopId": "M273",
+    "nameZh": "青茂／青葱大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212379,
+      "longitude": 113.541046
+    },
+    "routeIds": [
+      "23",
+      "27",
+      "29",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M274",
+    "parentStopId": "M274",
+    "nameZh": "筷子基衛生中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207985,
+      "longitude": 113.544704
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "65",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M276",
+    "parentStopId": "M276",
+    "nameZh": "馬場海邊馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.210046,
+      "longitude": 113.5502
+    },
+    "routeIds": [
+      "18",
+      "34",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M277",
+    "parentStopId": "M277",
+    "nameZh": "西灣湖景大馬路／媽閣交通樞紐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.184638,
+      "longitude": 113.529259
+    },
+    "routeIds": [
+      "16S",
+      "26",
+      "28B",
+      "55",
+      "60",
+      "65",
+      "6B",
+      "71S",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "M278",
+    "parentStopId": "M278",
+    "nameZh": "巴波沙／李寶椿街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211761,
+      "longitude": 113.547411
+    },
+    "routeIds": [
+      "1",
+      "10",
+      "29",
+      "34",
+      "9",
+      "9A",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M28/1",
+    "parentStopId": "M28",
+    "nameZh": "黑沙環馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208102,
+      "longitude": 113.549638
+    },
+    "routeIds": [
+      "10",
+      "12",
+      "19",
+      "1A",
+      "2",
+      "22",
+      "6A",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M28/2",
+    "parentStopId": "M28",
+    "nameZh": "黑沙環馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208129,
+      "longitude": 113.549634
+    },
+    "routeIds": [
+      "28B",
+      "28C",
+      "29",
+      "34",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M280",
+    "parentStopId": "M280",
+    "nameZh": "孫逸仙大馬路／觀光塔街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.182235,
+      "longitude": 113.541289
+    },
+    "routeIds": [
+      "60",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M281",
+    "parentStopId": "M281",
+    "nameZh": "祐漢第一街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212199,
+      "longitude": 113.549646
+    },
+    "routeIds": [
+      "10",
+      "27",
+      "29"
+    ]
+  },
+  {
+    "stopId": "M282",
+    "parentStopId": "M282",
+    "nameZh": "永定街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212841,
+      "longitude": 113.549707
+    },
+    "routeIds": [
+      "18",
+      "18B"
+    ]
+  },
+  {
+    "stopId": "M283",
+    "parentStopId": "M283",
+    "nameZh": "馬場大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213749,
+      "longitude": 113.550119
+    },
+    "routeIds": [
+      "10B"
+    ]
+  },
+  {
+    "stopId": "M284",
+    "parentStopId": "M284",
+    "nameZh": "華大新村",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213479,
+      "longitude": 113.548433
+    },
+    "routeIds": [
+      "5",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M285",
+    "parentStopId": "M285",
+    "nameZh": "台山平民大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213632,
+      "longitude": 113.546096
+    },
+    "routeIds": [
+      "16",
+      "16S"
+    ]
+  },
+  {
+    "stopId": "M286",
+    "parentStopId": "M286",
+    "nameZh": "東方明珠大馬路／樂居",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208675,
+      "longitude": 113.559671
+    },
+    "routeIds": [
+      "34",
+      "51A"
+    ]
+  },
+  {
+    "stopId": "M29",
+    "parentStopId": "M29",
+    "nameZh": "慕拉士馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208506,
+      "longitude": 113.550282
+    },
+    "routeIds": [
+      "10",
+      "1A",
+      "28B",
+      "29",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M3/1",
+    "parentStopId": "M3",
+    "nameZh": "媽閣交通樞紐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.183906,
+      "longitude": 113.529907
+    },
+    "routeIds": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "stopId": "M3/2",
+    "parentStopId": "M3",
+    "nameZh": "媽閣交通樞紐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.183906,
+      "longitude": 113.529907
+    },
+    "routeIds": [
+      "18",
+      "18B"
+    ]
+  },
+  {
+    "stopId": "M3/3",
+    "parentStopId": "M3",
+    "nameZh": "媽閣交通樞紐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.183806,
+      "longitude": 113.529802
+    },
+    "routeIds": [
+      "11",
+      "5"
+    ]
+  },
+  {
+    "stopId": "M3/4",
+    "parentStopId": "M3",
+    "nameZh": "媽閣交通樞紐",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.183906,
+      "longitude": 113.529907
+    },
+    "routeIds": [
+      "10",
+      "21A",
+      "61"
+    ]
+  },
+  {
+    "stopId": "M30",
+    "parentStopId": "M30",
+    "nameZh": "黑沙環第五街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.208426,
+      "longitude": 113.550716
+    },
+    "routeIds": [
+      "2",
+      "30",
+      "34",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M31",
+    "parentStopId": "M31",
+    "nameZh": "白朗古／跑狗場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20922,
+      "longitude": 113.545029
+    },
+    "routeIds": [
+      "1",
+      "23",
+      "25B",
+      "33",
+      "5X",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M32/2",
+    "parentStopId": "M32",
+    "nameZh": "望廈總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207011,
+      "longitude": 113.551305
+    },
+    "routeIds": [
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "M32/4",
+    "parentStopId": "M32",
+    "nameZh": "望廈總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206944,
+      "longitude": 113.551257
+    },
+    "routeIds": [
+      "27"
+    ]
+  },
+  {
+    "stopId": "M33",
+    "parentStopId": "M33",
+    "nameZh": "俾利喇／望德樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207439,
+      "longitude": 113.550948
+    },
+    "routeIds": [
+      "12",
+      "19",
+      "22",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M35/1",
+    "parentStopId": "M35",
+    "nameZh": "慕拉士馬路／望善樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206786,
+      "longitude": 113.552211
+    },
+    "routeIds": [
+      "1A",
+      "28B",
+      "29",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M35/2",
+    "parentStopId": "M35",
+    "nameZh": "慕拉士馬路／望善樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206663,
+      "longitude": 113.552342
+    },
+    "routeIds": [
+      "10",
+      "2",
+      "34",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M36",
+    "parentStopId": "M36",
+    "nameZh": "慕拉士巷",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206678,
+      "longitude": 113.552574
+    },
+    "routeIds": [
+      "10",
+      "18A",
+      "1A",
+      "2",
+      "28B",
+      "29",
+      "30",
+      "34",
+      "6A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M38",
+    "parentStopId": "M38",
+    "nameZh": "望賢樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205784,
+      "longitude": 113.549578
+    },
+    "routeIds": [
+      "12",
+      "19",
+      "22",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M39",
+    "parentStopId": "M39",
+    "nameZh": "澳廣視",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205941,
+      "longitude": 113.549492
+    },
+    "routeIds": [
+      "12",
+      "18A",
+      "19",
+      "22",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M4/1",
+    "parentStopId": "M4",
+    "nameZh": "鄭觀應公立學校",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213705,
+      "longitude": 113.544892
+    },
+    "routeIds": [
+      "29",
+      "34",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M4/2",
+    "parentStopId": "M4",
+    "nameZh": "鄭觀應公立學校",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213688,
+      "longitude": 113.545298
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "18",
+      "25B",
+      "65",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M40",
+    "parentStopId": "M40",
+    "nameZh": "福海花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205426,
+      "longitude": 113.551355
+    },
+    "routeIds": [
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M43",
+    "parentStopId": "M43",
+    "nameZh": "螺絲山公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203148,
+      "longitude": 113.551793
+    },
+    "routeIds": [
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M45",
+    "parentStopId": "M45",
+    "nameZh": "荷蘭園／栢蕙",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202901,
+      "longitude": 113.550259
+    },
+    "routeIds": [
+      "2",
+      "2A",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M46/1",
+    "parentStopId": "M46",
+    "nameZh": "鮑思高球場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202553,
+      "longitude": 113.551795
+    },
+    "routeIds": [
+      "12",
+      "17",
+      "22",
+      "23"
+    ]
+  },
+  {
+    "stopId": "M46/2",
+    "parentStopId": "M46",
+    "nameZh": "鮑思高球場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202439,
+      "longitude": 113.55195
+    },
+    "routeIds": [
+      "18",
+      "18B",
+      "2",
+      "2A",
+      "5X",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M47",
+    "parentStopId": "M47",
+    "nameZh": "新雅馬路／母親會",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203213,
+      "longitude": 113.553043
+    },
+    "routeIds": [
+      "18",
+      "18A",
+      "18B",
+      "2",
+      "2A",
+      "6A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M48",
+    "parentStopId": "M48",
+    "nameZh": "慕拉士／飛通大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205106,
+      "longitude": 113.554533
+    },
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "1A",
+      "2",
+      "28B",
+      "29",
+      "3A",
+      "6A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M49",
+    "parentStopId": "M49",
+    "nameZh": "望信樓/慕拉士政府綜合服務中心-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204908,
+      "longitude": 113.554527
+    },
+    "routeIds": [
+      "10",
+      "1A",
+      "2",
+      "28B",
+      "29"
+    ]
+  },
+  {
+    "stopId": "M5",
+    "parentStopId": "M5",
+    "nameZh": "街總社區服務大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213128,
+      "longitude": 113.544059
+    },
+    "routeIds": [
+      "25B",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M50",
+    "parentStopId": "M50",
+    "nameZh": "勞動節大馬路／廣華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207744,
+      "longitude": 113.557576
+    },
+    "routeIds": [
+      "103",
+      "17S",
+      "25AX",
+      "2AS",
+      "3AX",
+      "73",
+      "AP1",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M51",
+    "parentStopId": "M51",
+    "nameZh": "東北大馬路／廣華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.207707,
+      "longitude": 113.5562
+    },
+    "routeIds": [
+      "102",
+      "10B",
+      "18",
+      "18A",
+      "18B",
+      "2A",
+      "34",
+      "3A"
+    ]
+  },
+  {
+    "stopId": "M52",
+    "parentStopId": "M52",
+    "nameZh": "漁翁街／勞工事務局",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.2048,
+      "longitude": 113.559992
+    },
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "1A",
+      "28B",
+      "29",
+      "3A"
+    ]
+  },
+  {
+    "stopId": "M53",
+    "parentStopId": "M53",
+    "nameZh": "水塘北角／勞工事務局",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204633,
+      "longitude": 113.559874
+    },
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "17",
+      "17S",
+      "1A",
+      "28B",
+      "29"
+    ]
+  },
+  {
+    "stopId": "M54",
+    "parentStopId": "M54",
+    "nameZh": "電力公司",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203783,
+      "longitude": 113.554269
+    },
+    "routeIds": [
+      "18",
+      "18B",
+      "2",
+      "2A",
+      "6A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M55",
+    "parentStopId": "M55",
+    "nameZh": "東北大馬路／南澳",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206188,
+      "longitude": 113.554421
+    },
+    "routeIds": [
+      "102",
+      "10B",
+      "17",
+      "17S",
+      "18",
+      "18B"
+    ]
+  },
+  {
+    "stopId": "M56",
+    "parentStopId": "M56",
+    "nameZh": "望信樓/慕拉士政府綜合服務中心-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204612,
+      "longitude": 113.554209
+    },
+    "routeIds": [
+      "6A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M59",
+    "parentStopId": "M59",
+    "nameZh": "荷蘭花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201717,
+      "longitude": 113.549359
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "2",
+      "2A",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M6",
+    "parentStopId": "M6",
+    "nameZh": "青茂／鴨涌河變電站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212646,
+      "longitude": 113.540482
+    },
+    "routeIds": [
+      "27",
+      "29",
+      "8A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M60",
+    "parentStopId": "M60",
+    "nameZh": "青茂／何賢紳士馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211474,
+      "longitude": 113.541427
+    },
+    "routeIds": [
+      "3X",
+      "51A",
+      "61",
+      "MT4",
+      "N1A",
+      "N1B",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M61/1",
+    "parentStopId": "M61",
+    "nameZh": "二龍喉公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200858,
+      "longitude": 113.55066
+    },
+    "routeIds": [
+      "12",
+      "17",
+      "18A",
+      "2",
+      "2A",
+      "6A"
+    ]
+  },
+  {
+    "stopId": "M61/2",
+    "parentStopId": "M61",
+    "nameZh": "二龍喉公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200848,
+      "longitude": 113.550648
+    },
+    "routeIds": [
+      "18",
+      "18B",
+      "19",
+      "22",
+      "23",
+      "25",
+      "25B",
+      "32",
+      "56",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M62/1",
+    "parentStopId": "M62",
+    "nameZh": "回力",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196048,
+      "longitude": 113.555145
+    },
+    "routeIds": [
+      "10B",
+      "29"
+    ]
+  },
+  {
+    "stopId": "M62/2",
+    "parentStopId": "M62",
+    "nameZh": "回力",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196178,
+      "longitude": 113.555264
+    },
+    "routeIds": [
+      "8"
+    ]
+  },
+  {
+    "stopId": "M62/3",
+    "parentStopId": "M62",
+    "nameZh": "回力",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.196526,
+      "longitude": 113.555143
+    },
+    "routeIds": [
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M63",
+    "parentStopId": "M63",
+    "nameZh": "紀念孫中山公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215309,
+      "longitude": 113.545315
+    },
+    "routeIds": [
+      "25B",
+      "30",
+      "51A",
+      "65",
+      "AP1",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M64",
+    "parentStopId": "M64",
+    "nameZh": "黑沙環新街／南華",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206273,
+      "longitude": 113.557049
+    },
+    "routeIds": [
+      "103",
+      "25AX",
+      "30",
+      "30X",
+      "3A",
+      "3AX",
+      "AP1",
+      "N1B"
+    ]
+  },
+  {
+    "stopId": "M65",
+    "parentStopId": "M65",
+    "nameZh": "青茂／青洲坊",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.211846,
+      "longitude": 113.542031
+    },
+    "routeIds": [
+      "51A",
+      "61",
+      "H2",
+      "MT4",
+      "N1A"
+    ]
+  },
+  {
+    "stopId": "M66",
+    "parentStopId": "M66",
+    "nameZh": "水塘馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199732,
+      "longitude": 113.554528
+    },
+    "routeIds": [
+      "32"
+    ]
+  },
+  {
+    "stopId": "M67",
+    "parentStopId": "M67",
+    "nameZh": "青茂口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.213432,
+      "longitude": 113.542962
+    },
+    "routeIds": [
+      "29",
+      "51A",
+      "61",
+      "9A",
+      "AP1",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "M68",
+    "parentStopId": "M68",
+    "nameZh": "葡京路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.190445,
+      "longitude": 113.543823
+    },
+    "routeIds": [
+      "9",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M69/1",
+    "parentStopId": "M69",
+    "nameZh": "葡京酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189312,
+      "longitude": 113.5448
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "12",
+      "23",
+      "32",
+      "5X",
+      "6B",
+      "H1",
+      "N1B",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M69/2",
+    "parentStopId": "M69",
+    "nameZh": "葡京酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.189337,
+      "longitude": 113.544873
+    },
+    "routeIds": [
+      "102",
+      "3",
+      "39",
+      "3A",
+      "50",
+      "50B",
+      "7",
+      "8",
+      "MT1",
+      "MT2",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "M7/1",
+    "parentStopId": "M7",
+    "nameZh": "關閘馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212821,
+      "longitude": 113.54862
+    },
+    "routeIds": [
+      "3",
+      "3X"
+    ]
+  },
+  {
+    "stopId": "M7/2",
+    "parentStopId": "M7",
+    "nameZh": "關閘馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212619,
+      "longitude": 113.548584
+    },
+    "routeIds": [
+      "16",
+      "16S"
+    ]
+  },
+  {
+    "stopId": "M7/3",
+    "parentStopId": "M7",
+    "nameZh": "關閘馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212254,
+      "longitude": 113.548524
+    },
+    "routeIds": [
+      "17",
+      "25"
+    ]
+  },
+  {
+    "stopId": "M70",
+    "parentStopId": "M70",
+    "nameZh": "澳門理工大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.193487,
+      "longitude": 113.551982
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ]
+  },
+  {
+    "stopId": "M71",
+    "parentStopId": "M71",
+    "nameZh": "廈門街 ／澳門理工大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.19308,
+      "longitude": 113.551418
+    },
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "23",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ]
+  },
+  {
+    "stopId": "M72",
+    "parentStopId": "M72",
+    "nameZh": "陳瑞祺中學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198463,
+      "longitude": 113.549036
+    },
+    "routeIds": [
+      "17",
+      "28C"
+    ]
+  },
+  {
+    "stopId": "M73/1",
+    "parentStopId": "M73",
+    "nameZh": "得勝花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.19925,
+      "longitude": 113.548724
+    },
+    "routeIds": [
+      "12",
+      "22",
+      "25",
+      "25B",
+      "2A",
+      "9A",
+      "H2"
+    ]
+  },
+  {
+    "stopId": "M73/2",
+    "parentStopId": "M73",
+    "nameZh": "得勝花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199402,
+      "longitude": 113.548901
+    },
+    "routeIds": [
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "2",
+      "4",
+      "9"
+    ]
+  },
+  {
+    "stopId": "M75",
+    "parentStopId": "M75",
+    "nameZh": "高美士中葡中學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.198702,
+      "longitude": 113.54771
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M76/1",
+    "parentStopId": "M76",
+    "nameZh": "盧廉若公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200039,
+      "longitude": 113.54807
+    },
+    "routeIds": [
+      "12",
+      "2",
+      "22",
+      "28C",
+      "2A"
+    ]
+  },
+  {
+    "stopId": "M76/2",
+    "parentStopId": "M76",
+    "nameZh": "盧廉若公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200195,
+      "longitude": 113.548194
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "25",
+      "25B",
+      "5",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M77",
+    "parentStopId": "M77",
+    "nameZh": "羅利老馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200302,
+      "longitude": 113.547172
+    },
+    "routeIds": [
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M78",
+    "parentStopId": "M78",
+    "nameZh": "沙嘉都喇街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199467,
+      "longitude": 113.546579
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M8/1",
+    "parentStopId": "M8",
+    "nameZh": "巴波沙／新城市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212807,
+      "longitude": 113.547506
+    },
+    "routeIds": [
+      "25"
+    ]
+  },
+  {
+    "stopId": "M8/2",
+    "parentStopId": "M8",
+    "nameZh": "巴波沙／新城市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.212807,
+      "longitude": 113.547506
+    },
+    "routeIds": [
+      "101",
+      "3"
+    ]
+  },
+  {
+    "stopId": "M800/4",
+    "parentStopId": "M800",
+    "nameZh": "港珠澳大橋邊檢大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202072,
+      "longitude": 113.574736
+    },
+    "routeIds": [
+      "103"
+    ]
+  },
+  {
+    "stopId": "M800/6",
+    "parentStopId": "M800",
+    "nameZh": "港珠澳大橋邊檢大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201363,
+      "longitude": 113.574661
+    },
+    "routeIds": [
+      "103"
+    ]
+  },
+  {
+    "stopId": "M800/7",
+    "parentStopId": "M800",
+    "nameZh": "港珠澳大橋邊檢大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201358,
+      "longitude": 113.574425
+    },
+    "routeIds": [
+      "102"
+    ]
+  },
+  {
+    "stopId": "M800/8",
+    "parentStopId": "M800",
+    "nameZh": "港珠澳大橋邊檢大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201368,
+      "longitude": 113.574178
+    },
+    "routeIds": [
+      "101"
+    ]
+  },
+  {
+    "stopId": "M801",
+    "parentStopId": "M801",
+    "nameZh": "泰安大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206756,
+      "longitude": 113.567457
+    },
+    "routeIds": [
+      "101",
+      "102",
+      "103",
+      "2A",
+      "51B"
+    ]
+  },
+  {
+    "stopId": "M802",
+    "parentStopId": "M802",
+    "nameZh": "東啟大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204364,
+      "longitude": 113.567374
+    },
+    "routeIds": [
+      "101",
+      "102",
+      "103",
+      "51B"
+    ]
+  },
+  {
+    "stopId": "M803",
+    "parentStopId": "M803",
+    "nameZh": "東城第三街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205414,
+      "longitude": 113.568359
+    },
+    "routeIds": [
+      "2A"
+    ]
+  },
+  {
+    "stopId": "M804",
+    "parentStopId": "M804",
+    "nameZh": "東城大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.205994,
+      "longitude": 113.565478
+    },
+    "routeIds": [
+      "101",
+      "102",
+      "103",
+      "2A",
+      "51B"
+    ]
+  },
+  {
+    "stopId": "M81",
+    "parentStopId": "M81",
+    "nameZh": "歸僑總會",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200372,
+      "longitude": 113.545211
+    },
+    "routeIds": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M82",
+    "parentStopId": "M82",
+    "nameZh": "賈伯樂／沙嘉都喇",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200196,
+      "longitude": 113.546029
+    },
+    "routeIds": [
+      "17"
+    ]
+  },
+  {
+    "stopId": "M83",
+    "parentStopId": "M83",
+    "nameZh": "賈伯樂／培正",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.200935,
+      "longitude": 113.546955
+    },
+    "routeIds": [
+      "17",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M84/1",
+    "parentStopId": "M84",
+    "nameZh": "高士德／培正",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201501,
+      "longitude": 113.548442
+    },
+    "routeIds": [
+      "25",
+      "25B",
+      "28C",
+      "5",
+      "9",
+      "9A"
+    ]
+  },
+  {
+    "stopId": "M84/2",
+    "parentStopId": "M84",
+    "nameZh": "高士德／培正",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201506,
+      "longitude": 113.548435
+    },
+    "routeIds": [
+      "12",
+      "22",
+      "23",
+      "32",
+      "6A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M85",
+    "parentStopId": "M85",
+    "nameZh": "羅利老／得勝花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.199313,
+      "longitude": 113.548077
+    },
+    "routeIds": [
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M86",
+    "parentStopId": "M86",
+    "nameZh": "渡船街／俾利喇街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.201757,
+      "longitude": 113.545564
+    },
+    "routeIds": [
+      "18",
+      "18A",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M87",
+    "parentStopId": "M87",
+    "nameZh": "連勝馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20134,
+      "longitude": 113.544561
+    },
+    "routeIds": [
+      "17",
+      "18",
+      "18B",
+      "19",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M88",
+    "parentStopId": "M88",
+    "nameZh": "高士德／賈伯樂",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.202162,
+      "longitude": 113.547958
+    },
+    "routeIds": [
+      "28C",
+      "32",
+      "5",
+      "65",
+      "6A",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M9/1",
+    "parentStopId": "M9",
+    "nameZh": "關閘廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215441,
+      "longitude": 113.549847
+    },
+    "routeIds": [
+      "27",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "M9/2",
+    "parentStopId": "M9",
+    "nameZh": "關閘廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215396,
+      "longitude": 113.549971
+    },
+    "routeIds": [
+      "3AX",
+      "59"
+    ]
+  },
+  {
+    "stopId": "M9/3",
+    "parentStopId": "M9",
+    "nameZh": "關閘廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215251,
+      "longitude": 113.550119
+    },
+    "routeIds": [
+      "25AX",
+      "30X"
+    ]
+  },
+  {
+    "stopId": "M9/4",
+    "parentStopId": "M9",
+    "nameZh": "關閘廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215087,
+      "longitude": 113.550112
+    },
+    "routeIds": [
+      "51",
+      "51B"
+    ]
+  },
+  {
+    "stopId": "M9/5",
+    "parentStopId": "M9",
+    "nameZh": "關閘廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.215251,
+      "longitude": 113.550119
+    },
+    "routeIds": [
+      "25AX"
+    ]
+  },
+  {
+    "stopId": "M90",
+    "parentStopId": "M90",
+    "nameZh": "雅廉花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203222,
+      "longitude": 113.54873
+    },
+    "routeIds": [
+      "19",
+      "4",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M91",
+    "parentStopId": "M91",
+    "nameZh": "高士德／亞利鴉架街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203621,
+      "longitude": 113.546039
+    },
+    "routeIds": [
+      "25",
+      "25B",
+      "5",
+      "5X",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M92",
+    "parentStopId": "M92",
+    "nameZh": "俾利喇／高士德",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203377,
+      "longitude": 113.547274
+    },
+    "routeIds": [
+      "12",
+      "18",
+      "18A",
+      "22",
+      "28C",
+      "56",
+      "8"
+    ]
+  },
+  {
+    "stopId": "M93",
+    "parentStopId": "M93",
+    "nameZh": "海擎天總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206128,
+      "longitude": 113.541369
+    },
+    "routeIds": [
+      "51A"
+    ]
+  },
+  {
+    "stopId": "M94",
+    "parentStopId": "M94",
+    "nameZh": "沙梨頭南街／蘭花前地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.206165,
+      "longitude": 113.543048
+    },
+    "routeIds": [
+      "23",
+      "26",
+      "32",
+      "5X",
+      "8A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M95/2",
+    "parentStopId": "M95",
+    "nameZh": "沙梨頭北街／筷子基北灣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209829,
+      "longitude": 113.541369
+    },
+    "routeIds": [
+      "5X",
+      "8A"
+    ]
+  },
+  {
+    "stopId": "M95/3",
+    "parentStopId": "M95",
+    "nameZh": "沙梨頭北街／筷子基北灣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.209207,
+      "longitude": 113.541555
+    },
+    "routeIds": [
+      "26",
+      "26A",
+      "N1A",
+      "N1B",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M96",
+    "parentStopId": "M96",
+    "nameZh": "連勝馬路／高士德",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20359,
+      "longitude": 113.545025
+    },
+    "routeIds": [
+      "17",
+      "18B",
+      "19",
+      "7"
+    ]
+  },
+  {
+    "stopId": "M97",
+    "parentStopId": "M97",
+    "nameZh": "雅廉訪／俾利喇",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.20359,
+      "longitude": 113.548036
+    },
+    "routeIds": [
+      "16",
+      "16S",
+      "65"
+    ]
+  },
+  {
+    "stopId": "M98",
+    "parentStopId": "M98",
+    "nameZh": "高士德／連勝",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.203917,
+      "longitude": 113.545997
+    },
+    "routeIds": [
+      "28C",
+      "32",
+      "5",
+      "65",
+      "6A",
+      "9",
+      "9A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "M99",
+    "parentStopId": "M99",
+    "nameZh": "高士德／紅街市",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.204885,
+      "longitude": 113.544618
+    },
+    "routeIds": [
+      "23",
+      "32",
+      "6A",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T300",
+    "parentStopId": "T300",
+    "nameZh": "史伯泰／盧廉若",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162598,
+      "longitude": 113.552628
+    },
+    "routeIds": [
+      "102",
+      "11",
+      "21A",
+      "22",
+      "25",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "39",
+      "50",
+      "50B",
+      "H3",
+      "MT1",
+      "MT5",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T301",
+    "parentStopId": "T301",
+    "nameZh": "盧廉若／菩提園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161533,
+      "longitude": 113.551243
+    },
+    "routeIds": [
+      "35"
+    ]
+  },
+  {
+    "stopId": "T302",
+    "parentStopId": "T302",
+    "nameZh": "盧廉若／葡京花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.159439,
+      "longitude": 113.548305
+    },
+    "routeIds": [
+      "35"
+    ]
+  },
+  {
+    "stopId": "T303",
+    "parentStopId": "T303",
+    "nameZh": "澳門旅遊大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163446,
+      "longitude": 113.559281
+    },
+    "routeIds": [
+      "11",
+      "37"
+    ]
+  },
+  {
+    "stopId": "T304",
+    "parentStopId": "T304",
+    "nameZh": "氹仔大中華廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.160654,
+      "longitude": 113.556762
+    },
+    "routeIds": [
+      "22",
+      "28A",
+      "33",
+      "35",
+      "50B",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "T305",
+    "parentStopId": "T305",
+    "nameZh": "城市大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.164301,
+      "longitude": 113.556948
+    },
+    "routeIds": [
+      "11",
+      "37"
+    ]
+  },
+  {
+    "stopId": "T306",
+    "parentStopId": "T306",
+    "nameZh": "氹仔嘉樂庇馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.153167,
+      "longitude": 113.562982
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "50",
+      "50B",
+      "51B",
+      "56",
+      "AP1",
+      "MT2",
+      "MT4",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T307",
+    "parentStopId": "T307",
+    "nameZh": "宋玉生博士圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.16256,
+      "longitude": 113.555056
+    },
+    "routeIds": [
+      "11",
+      "35",
+      "37",
+      "39",
+      "72",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T308/1",
+    "parentStopId": "T308",
+    "nameZh": "氹仔電訊",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.160609,
+      "longitude": 113.556578
+    },
+    "routeIds": [
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "28A",
+      "50",
+      "50B",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "T308/3",
+    "parentStopId": "T308",
+    "nameZh": "氹仔電訊",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.160832,
+      "longitude": 113.556361
+    },
+    "routeIds": [
+      "102",
+      "21A",
+      "26A",
+      "30",
+      "33",
+      "H3",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T309",
+    "parentStopId": "T309",
+    "nameZh": "泉亮花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.159099,
+      "longitude": 113.558215
+    },
+    "routeIds": [
+      "21A",
+      "25",
+      "25AX",
+      "26A",
+      "50",
+      "72",
+      "MT4",
+      "N3",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T310/1",
+    "parentStopId": "T310",
+    "nameZh": "泉裕豪庭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158757,
+      "longitude": 113.558546
+    },
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "28A",
+      "33",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "T310/2",
+    "parentStopId": "T310",
+    "nameZh": "泉裕豪庭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158741,
+      "longitude": 113.558567
+    },
+    "routeIds": [
+      "102",
+      "35",
+      "37",
+      "39",
+      "50B",
+      "MT2",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T311/1",
+    "parentStopId": "T311",
+    "nameZh": "百利寶花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157869,
+      "longitude": 113.559155
+    },
+    "routeIds": [
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "28A",
+      "50",
+      "50B",
+      "MT1",
+      "MT4",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T311/2",
+    "parentStopId": "T311",
+    "nameZh": "百利寶花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158025,
+      "longitude": 113.558999
+    },
+    "routeIds": [
+      "102",
+      "21A",
+      "26A",
+      "33",
+      "MT2",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T313",
+    "parentStopId": "T313",
+    "nameZh": "氹仔茵景園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156042,
+      "longitude": 113.559916
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "30X",
+      "50",
+      "50B",
+      "56",
+      "MT4",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T314/1",
+    "parentStopId": "T314",
+    "nameZh": "信虹花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156439,
+      "longitude": 113.559782
+    },
+    "routeIds": [
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T314/2",
+    "parentStopId": "T314",
+    "nameZh": "信虹花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156454,
+      "longitude": 113.559784
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "50",
+      "50B",
+      "51B",
+      "56",
+      "AP1",
+      "MT2",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T315",
+    "parentStopId": "T315",
+    "nameZh": "氹仔CEM貨倉",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.154682,
+      "longitude": 113.561424
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "50",
+      "50B",
+      "56",
+      "MT4",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T316",
+    "parentStopId": "T316",
+    "nameZh": "北安大馬路／新城區",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.164857,
+      "longitude": 113.566968
+    },
+    "routeIds": [
+      "26",
+      "51",
+      "51A",
+      "51B",
+      "59",
+      "AP1",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T317",
+    "parentStopId": "T317",
+    "nameZh": "北安大馬路／和睦街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163313,
+      "longitude": 113.571001
+    },
+    "routeIds": [
+      "51",
+      "51A",
+      "59"
+    ]
+  },
+  {
+    "stopId": "T318",
+    "parentStopId": "T318",
+    "nameZh": "泉悅花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156153,
+      "longitude": 113.559507
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "stopId": "T319",
+    "parentStopId": "T319",
+    "nameZh": "嘉模泳池",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.154857,
+      "longitude": 113.559224
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "stopId": "T320",
+    "parentStopId": "T320",
+    "nameZh": "氹仔官也街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.153027,
+      "longitude": 113.557202
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "stopId": "T321/2",
+    "parentStopId": "T321",
+    "nameZh": "氹仔中葡小學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.152069,
+      "longitude": 113.555261
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "stopId": "T322",
+    "parentStopId": "T322",
+    "nameZh": "信安馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162208,
+      "longitude": 113.569426
+    },
+    "routeIds": [
+      "26",
+      "37"
+    ]
+  },
+  {
+    "stopId": "T323",
+    "parentStopId": "T323",
+    "nameZh": "黑橋／地堡街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.154434,
+      "longitude": 113.556163
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ]
+  },
+  {
+    "stopId": "T324/1",
+    "parentStopId": "T324",
+    "nameZh": "澳門運動場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.155422,
+      "longitude": 113.554825
+    },
+    "routeIds": [
+      "102",
+      "35",
+      "37",
+      "MT1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T324/2",
+    "parentStopId": "T324",
+    "nameZh": "澳門運動場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.155435,
+      "longitude": 113.554796
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "25B",
+      "26",
+      "26A",
+      "28A",
+      "30",
+      "33",
+      "34",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T325/1",
+    "parentStopId": "T325",
+    "nameZh": "華寶花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.155574,
+      "longitude": 113.55507
+    },
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "T325/2",
+    "parentStopId": "T325",
+    "nameZh": "華寶花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.15574,
+      "longitude": 113.554667
+    },
+    "routeIds": [
+      "102",
+      "15",
+      "26",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "72",
+      "MT3",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T326/1",
+    "parentStopId": "T326",
+    "nameZh": "柯維納馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156994,
+      "longitude": 113.546109
+    },
+    "routeIds": [
+      "15",
+      "34",
+      "35"
+    ]
+  },
+  {
+    "stopId": "T326/2",
+    "parentStopId": "T326",
+    "nameZh": "柯維納馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156989,
+      "longitude": 113.545831
+    },
+    "routeIds": [
+      "26",
+      "52",
+      "MT2",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T326/3",
+    "parentStopId": "T326",
+    "nameZh": "柯維納馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157147,
+      "longitude": 113.545717
+    },
+    "routeIds": [
+      "15",
+      "26",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T326/4",
+    "parentStopId": "T326",
+    "nameZh": "柯維納馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157151,
+      "longitude": 113.545938
+    },
+    "routeIds": [
+      "30",
+      "34",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T326/5",
+    "parentStopId": "T326",
+    "nameZh": "柯維納馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157156,
+      "longitude": 113.546215
+    },
+    "routeIds": [
+      "11",
+      "22",
+      "28A",
+      "33"
+    ]
+  },
+  {
+    "stopId": "T327",
+    "parentStopId": "T327",
+    "nameZh": "賽馬會",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156937,
+      "longitude": 113.549485
+    },
+    "routeIds": [
+      "15",
+      "26",
+      "30",
+      "34",
+      "35",
+      "52",
+      "MT2",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T328",
+    "parentStopId": "T328",
+    "nameZh": "東亞運大馬路／羅斯福",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.154016,
+      "longitude": 113.543886
+    },
+    "routeIds": [
+      "52",
+      "55",
+      "71",
+      "71S",
+      "73"
+    ]
+  },
+  {
+    "stopId": "T330/1",
+    "parentStopId": "T330",
+    "nameZh": "蘇利安圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163819,
+      "longitude": 113.549798
+    },
+    "routeIds": [
+      "11",
+      "21A",
+      "22",
+      "25",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "50",
+      "50B",
+      "H3",
+      "MT1",
+      "MT5",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T330/2",
+    "parentStopId": "T330",
+    "nameZh": "蘇利安圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163962,
+      "longitude": 113.54838
+    },
+    "routeIds": [
+      "35"
+    ]
+  },
+  {
+    "stopId": "T330/4",
+    "parentStopId": "T330",
+    "nameZh": "蘇利安圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163962,
+      "longitude": 113.54838
+    },
+    "routeIds": [
+      "11",
+      "35",
+      "MT2",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T331",
+    "parentStopId": "T331",
+    "nameZh": "美景花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156694,
+      "longitude": 113.553258
+    },
+    "routeIds": [
+      "11"
+    ]
+  },
+  {
+    "stopId": "T332/1",
+    "parentStopId": "T332",
+    "nameZh": "南新花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157496,
+      "longitude": 113.549471
+    },
+    "routeIds": [
+      "11",
+      "22",
+      "28A",
+      "33",
+      "35",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T332/2",
+    "parentStopId": "T332",
+    "nameZh": "南新花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157483,
+      "longitude": 113.550094
+    },
+    "routeIds": [
+      "15",
+      "26",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "MT4",
+      "MT5",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T334",
+    "parentStopId": "T334",
+    "nameZh": "海洋花園／紫荊苑",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161326,
+      "longitude": 113.543715
+    },
+    "routeIds": [
+      "26",
+      "35",
+      "52",
+      "MT2",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T335",
+    "parentStopId": "T335",
+    "nameZh": "海洋廣場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.160717,
+      "longitude": 113.543556
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "26",
+      "34",
+      "71",
+      "MT2",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T336/1",
+    "parentStopId": "T336",
+    "nameZh": "海洋花園瞭望台",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161647,
+      "longitude": 113.542799
+    },
+    "routeIds": [
+      "34",
+      "35"
+    ]
+  },
+  {
+    "stopId": "T336/2",
+    "parentStopId": "T336",
+    "nameZh": "海洋花園瞭望台",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161647,
+      "longitude": 113.542799
+    },
+    "routeIds": [
+      "15"
+    ]
+  },
+  {
+    "stopId": "T337",
+    "parentStopId": "T337",
+    "nameZh": "氹仔海濱花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158508,
+      "longitude": 113.542036
+    },
+    "routeIds": [
+      "15",
+      "26",
+      "34",
+      "35",
+      "52",
+      "MT2",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T338",
+    "parentStopId": "T338",
+    "nameZh": "海洋花園衛生中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.1596,
+      "longitude": 113.542223
+    },
+    "routeIds": [
+      "11",
+      "15",
+      "26",
+      "34",
+      "MT2",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T339/1",
+    "parentStopId": "T339",
+    "nameZh": "花城公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156144,
+      "longitude": 113.557119
+    },
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "T339/2",
+    "parentStopId": "T339",
+    "nameZh": "花城公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156327,
+      "longitude": 113.557401
+    },
+    "routeIds": [
+      "102",
+      "15",
+      "26",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "72",
+      "MT3",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T341",
+    "parentStopId": "T341",
+    "nameZh": "聖公會中學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161369,
+      "longitude": 113.559957
+    },
+    "routeIds": [
+      "11",
+      "37",
+      "39",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T342",
+    "parentStopId": "T342",
+    "nameZh": "高勵雅馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162353,
+      "longitude": 113.561944
+    },
+    "routeIds": [
+      "26",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "56",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T343",
+    "parentStopId": "T343",
+    "nameZh": "海灣花園／海城閣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162337,
+      "longitude": 113.561419
+    },
+    "routeIds": [
+      "26",
+      "30",
+      "30X",
+      "34",
+      "51B",
+      "56",
+      "AP1",
+      "MT2",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T344",
+    "parentStopId": "T344",
+    "nameZh": "機場倉庫",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161705,
+      "longitude": 113.57382
+    },
+    "routeIds": [
+      "26",
+      "51A",
+      "51B",
+      "AP1",
+      "MT1",
+      "MT2",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T345/1",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163301,
+      "longitude": 113.575995
+    },
+    "routeIds": [
+      "26",
+      "51A"
+    ]
+  },
+  {
+    "stopId": "T345/2",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163042,
+      "longitude": 113.575923
+    },
+    "routeIds": [
+      "103",
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "T345/3",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162774,
+      "longitude": 113.575841
+    },
+    "routeIds": [
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T345/4",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163163,
+      "longitude": 113.576411
+    },
+    "routeIds": [
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T345/5",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162953,
+      "longitude": 113.576342
+    },
+    "routeIds": [
+      "26",
+      "51A"
+    ]
+  },
+  {
+    "stopId": "T345/6",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162713,
+      "longitude": 113.576274
+    },
+    "routeIds": [
+      "MT1",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T345/9",
+    "parentStopId": "T345",
+    "nameZh": "氹仔客運碼頭",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.163127,
+      "longitude": 113.575367
+    },
+    "routeIds": [
+      "103",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T346",
+    "parentStopId": "T346",
+    "nameZh": "廣東大馬路／鴻發",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161794,
+      "longitude": 113.554508
+    },
+    "routeIds": [
+      "35",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T347",
+    "parentStopId": "T347",
+    "nameZh": "運動場／體育中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.155328,
+      "longitude": 113.552703
+    },
+    "routeIds": [
+      "102",
+      "25B",
+      "26A",
+      "35",
+      "72",
+      "MT1",
+      "MT3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T348",
+    "parentStopId": "T348",
+    "nameZh": "路環發電廠",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138507,
+      "longitude": 113.574264
+    },
+    "routeIds": [
+      "51",
+      "59",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T349",
+    "parentStopId": "T349",
+    "nameZh": "路環電廠圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138827,
+      "longitude": 113.574328
+    },
+    "routeIds": [
+      "35"
+    ]
+  },
+  {
+    "stopId": "T350",
+    "parentStopId": "T350",
+    "nameZh": "廣東大馬路／馬會",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.15772,
+      "longitude": 113.548589
+    },
+    "routeIds": [
+      "30",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T351",
+    "parentStopId": "T351",
+    "nameZh": "布拉干薩街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158833,
+      "longitude": 113.552386
+    },
+    "routeIds": [
+      "11",
+      "35",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T352",
+    "parentStopId": "T352",
+    "nameZh": "廣東大馬路／濠景",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.159446,
+      "longitude": 113.552574
+    },
+    "routeIds": [
+      "30",
+      "30X",
+      "37",
+      "MT2",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T353",
+    "parentStopId": "T353",
+    "nameZh": "廣東大馬路／濠尚",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.159559,
+      "longitude": 113.552318
+    },
+    "routeIds": [
+      "11",
+      "30",
+      "35",
+      "MT2",
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T354",
+    "parentStopId": "T354",
+    "nameZh": "北安出入境事務大樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.16374,
+      "longitude": 113.573615
+    },
+    "routeIds": [
+      "51",
+      "51B",
+      "59",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T355/1",
+    "parentStopId": "T355",
+    "nameZh": "蓮花路停車場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138865,
+      "longitude": 113.560779
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T355/2",
+    "parentStopId": "T355",
+    "nameZh": "蓮花路停車場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138872,
+      "longitude": 113.560657
+    },
+    "routeIds": [
+      "102",
+      "25B",
+      "25BS",
+      "26",
+      "50",
+      "701X",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T356/1",
+    "parentStopId": "T356",
+    "nameZh": "澳門機場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157655,
+      "longitude": 113.573883
+    },
+    "routeIds": [
+      "26",
+      "51A",
+      "51B"
+    ]
+  },
+  {
+    "stopId": "T356/2",
+    "parentStopId": "T356",
+    "nameZh": "澳門機場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157595,
+      "longitude": 113.573806
+    },
+    "routeIds": [
+      "AP1"
+    ]
+  },
+  {
+    "stopId": "T356/3",
+    "parentStopId": "T356",
+    "nameZh": "澳門機場",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157497,
+      "longitude": 113.573643
+    },
+    "routeIds": [
+      "MT1",
+      "MT2",
+      "MT4",
+      "N2"
+    ]
+  },
+  {
+    "stopId": "T358",
+    "parentStopId": "T358",
+    "nameZh": "偉龍／科大醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.15464,
+      "longitude": 113.567864
+    },
+    "routeIds": [
+      "26",
+      "51A",
+      "51B",
+      "AP1",
+      "MT1",
+      "MT2",
+      "N2",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T359",
+    "parentStopId": "T359",
+    "nameZh": "蓮花圓形地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.140753,
+      "longitude": 113.563638
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25BS",
+      "26",
+      "26A",
+      "51A",
+      "51B",
+      "701X",
+      "MT4",
+      "N3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T360",
+    "parentStopId": "T360",
+    "nameZh": "連貫公路／新濠影匯",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.140694,
+      "longitude": 113.563205
+    },
+    "routeIds": [
+      "102",
+      "15",
+      "21A",
+      "25",
+      "25B",
+      "25BS",
+      "26",
+      "26A",
+      "51A",
+      "51B",
+      "56",
+      "701X",
+      "MT4",
+      "N3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T361",
+    "parentStopId": "T361",
+    "nameZh": "運動場／賽馬會",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.155599,
+      "longitude": 113.552378
+    },
+    "routeIds": [
+      "102",
+      "25B",
+      "26A",
+      "30X",
+      "35",
+      "52",
+      "72",
+      "MT1",
+      "MT3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T363/1",
+    "parentStopId": "T363",
+    "nameZh": "連貫公路／威尼斯人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149648,
+      "longitude": 113.563643
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "26",
+      "26A",
+      "51B",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T363/2",
+    "parentStopId": "T363",
+    "nameZh": "連貫公路／威尼斯人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149801,
+      "longitude": 113.563653
+    },
+    "routeIds": [
+      "25",
+      "25AX",
+      "25B",
+      "56",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T364/1",
+    "parentStopId": "T364",
+    "nameZh": "望德聖母灣馬路／軍營",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150862,
+      "longitude": 113.554995
+    },
+    "routeIds": [
+      "35",
+      "MT1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T364/2",
+    "parentStopId": "T364",
+    "nameZh": "望德聖母灣馬路／軍營",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150737,
+      "longitude": 113.555296
+    },
+    "routeIds": [
+      "25B",
+      "26A",
+      "71S",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T365/1",
+    "parentStopId": "T365",
+    "nameZh": "排角／銀河",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150632,
+      "longitude": 113.554575
+    },
+    "routeIds": [
+      "25B",
+      "30X",
+      "72",
+      "MT1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T365/2",
+    "parentStopId": "T365",
+    "nameZh": "排角／銀河",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150365,
+      "longitude": 113.555217
+    },
+    "routeIds": [
+      "26A",
+      "35"
+    ]
+  },
+  {
+    "stopId": "T366",
+    "parentStopId": "T366",
+    "nameZh": "望德聖母灣馬路／紅樹林",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150171,
+      "longitude": 113.559975
+    },
+    "routeIds": [
+      "25B",
+      "25BS",
+      "26A",
+      "35",
+      "51A",
+      "MT1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T367",
+    "parentStopId": "T367",
+    "nameZh": "望德聖母灣馬路／連貫公路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150386,
+      "longitude": 113.562414
+    },
+    "routeIds": [
+      "25B",
+      "25BS",
+      "26A",
+      "30X",
+      "35",
+      "51A",
+      "701X",
+      "MT1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T368",
+    "parentStopId": "T368",
+    "nameZh": "奧林匹克大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.156421,
+      "longitude": 113.558612
+    },
+    "routeIds": [
+      "102",
+      "25B",
+      "26",
+      "26A",
+      "35",
+      "37",
+      "72",
+      "MT1",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T369",
+    "parentStopId": "T369",
+    "nameZh": "基馬拉斯／氹仔中央公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.15812,
+      "longitude": 113.555471
+    },
+    "routeIds": [
+      "37",
+      "H3",
+      "MT4",
+      "MT5",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T370",
+    "parentStopId": "T370",
+    "nameZh": "基馬拉斯／濠珀",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.157879,
+      "longitude": 113.55552
+    },
+    "routeIds": [
+      "H3",
+      "MT4",
+      "MT5",
+      "N2",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T372",
+    "parentStopId": "T372",
+    "nameZh": "蓮花路／新濠影匯",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.13957,
+      "longitude": 113.560159
+    },
+    "routeIds": [
+      "102",
+      "25B",
+      "25BS",
+      "50",
+      "701X",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T373/1",
+    "parentStopId": "T373",
+    "nameZh": "偉龍／科技大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.152133,
+      "longitude": 113.565207
+    },
+    "routeIds": [
+      "AP1",
+      "MT2",
+      "N2",
+      "N5",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T373/2",
+    "parentStopId": "T373",
+    "nameZh": "偉龍／科技大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.151937,
+      "longitude": 113.565069
+    },
+    "routeIds": [
+      "26",
+      "51A",
+      "51B",
+      "MT1"
+    ]
+  },
+  {
+    "stopId": "T374",
+    "parentStopId": "T374",
+    "nameZh": "澳門土木工程實驗室",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.152172,
+      "longitude": 113.564674
+    },
+    "routeIds": [
+      "26",
+      "35",
+      "50B",
+      "51A",
+      "MT1",
+      "N2",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T375",
+    "parentStopId": "T375",
+    "nameZh": "連貫公路／新濠天地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149145,
+      "longitude": 113.564046
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25AX",
+      "25B",
+      "25BS",
+      "26",
+      "26A",
+      "51B",
+      "56",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T376/1",
+    "parentStopId": "T376",
+    "nameZh": "連貫公路／巴黎人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.144672,
+      "longitude": 113.563406
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "26",
+      "26A",
+      "701X",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T376/2",
+    "parentStopId": "T376",
+    "nameZh": "連貫公路／巴黎人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.1448,
+      "longitude": 113.563409
+    },
+    "routeIds": [
+      "25",
+      "25AX",
+      "25B",
+      "25BS",
+      "51B",
+      "56",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T377",
+    "parentStopId": "T377",
+    "nameZh": "路氹城馬路／巴黎人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.142701,
+      "longitude": 113.561992
+    },
+    "routeIds": [
+      "51A",
+      "701X",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T378",
+    "parentStopId": "T378",
+    "nameZh": "路氹城馬路／新濠影匯",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.14239,
+      "longitude": 113.562121
+    },
+    "routeIds": [
+      "51A",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T379",
+    "parentStopId": "T379",
+    "nameZh": "連貫公路／巴黎人花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.143732,
+      "longitude": 113.563803
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25BS",
+      "26",
+      "26A",
+      "51B",
+      "56",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T380",
+    "parentStopId": "T380",
+    "nameZh": "連貫公路／倫敦人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.146179,
+      "longitude": 113.563922
+    },
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25AX",
+      "25BS",
+      "26",
+      "26A",
+      "51B",
+      "56",
+      "MT4",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T384",
+    "parentStopId": "T384",
+    "nameZh": "蓮花路／體育館馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138701,
+      "longitude": 113.567492
+    },
+    "routeIds": [
+      "51",
+      "59",
+      "701X",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T385",
+    "parentStopId": "T385",
+    "nameZh": "蓮花路／蓮花圓形地-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138354,
+      "longitude": 113.567713
+    },
+    "routeIds": [
+      "25B",
+      "50",
+      "51",
+      "59",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T386",
+    "parentStopId": "T386",
+    "nameZh": "蓮花路／蓮花圓形地-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.139082,
+      "longitude": 113.564515
+    },
+    "routeIds": [
+      "59"
+    ]
+  },
+  {
+    "stopId": "T387",
+    "parentStopId": "T387",
+    "nameZh": "東亞運／保齡球中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.143309,
+      "longitude": 113.568977
+    },
+    "routeIds": [
+      "50"
+    ]
+  },
+  {
+    "stopId": "T388",
+    "parentStopId": "T388",
+    "nameZh": "東亞運／巴黎人花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.143186,
+      "longitude": 113.56853
+    },
+    "routeIds": [
+      "50",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T389",
+    "parentStopId": "T389",
+    "nameZh": "澳門東亞運動會體育館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.139776,
+      "longitude": 113.568626
+    },
+    "routeIds": [
+      "50"
+    ]
+  },
+  {
+    "stopId": "T391",
+    "parentStopId": "T391",
+    "nameZh": "霍英東馬路／科技大學",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150424,
+      "longitude": 113.566893
+    },
+    "routeIds": [
+      "50",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T392",
+    "parentStopId": "T392",
+    "nameZh": "霍英東馬路／新濠天地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150226,
+      "longitude": 113.5651
+    },
+    "routeIds": [
+      "35",
+      "50",
+      "50B",
+      "701X"
+    ]
+  },
+  {
+    "stopId": "T394",
+    "parentStopId": "T394",
+    "nameZh": "新城大馬路／威尼斯人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.148614,
+      "longitude": 113.558158
+    },
+    "routeIds": [
+      "51A",
+      "701X",
+      "71S",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T395",
+    "parentStopId": "T395",
+    "nameZh": "新城大馬路／銀河",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.148895,
+      "longitude": 113.557851
+    },
+    "routeIds": [
+      "51A",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T396",
+    "parentStopId": "T396",
+    "nameZh": "路氹西／金光會展",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.144052,
+      "longitude": 113.557928
+    },
+    "routeIds": [
+      "51A",
+      "701X",
+      "71S",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T397",
+    "parentStopId": "T397",
+    "nameZh": "路氹西／銀河",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.143692,
+      "longitude": 113.557598
+    },
+    "routeIds": [
+      "51A",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T398",
+    "parentStopId": "T398",
+    "nameZh": "體育館大馬路／美獅美高梅",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.146559,
+      "longitude": 113.568981
+    },
+    "routeIds": [
+      "50",
+      "701X",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T399",
+    "parentStopId": "T399",
+    "nameZh": "路氹東／永利皇宮",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.14714,
+      "longitude": 113.569375
+    },
+    "routeIds": [
+      "50",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T400",
+    "parentStopId": "T400",
+    "nameZh": "路氹東／新濠天地",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149208,
+      "longitude": 113.568714
+    },
+    "routeIds": [
+      "50",
+      "701X",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T401",
+    "parentStopId": "T401",
+    "nameZh": "雞頸馬路／孝思-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.161824,
+      "longitude": 113.565435
+    },
+    "routeIds": [
+      "37"
+    ]
+  },
+  {
+    "stopId": "T402",
+    "parentStopId": "T402",
+    "nameZh": "泉澧花園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.16133,
+      "longitude": 113.556102
+    },
+    "routeIds": [
+      "102",
+      "21A",
+      "25",
+      "25B",
+      "26A",
+      "50",
+      "72",
+      "H3",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T403",
+    "parentStopId": "T403",
+    "nameZh": "史伯泰／麗景灣",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162793,
+      "longitude": 113.553639
+    },
+    "routeIds": [
+      "102",
+      "21A",
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "39",
+      "50",
+      "50B",
+      "H3",
+      "MT1",
+      "MT5",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T404",
+    "parentStopId": "T404",
+    "nameZh": "駕駛學習暨考試中心",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.151078,
+      "longitude": 113.575174
+    },
+    "routeIds": [
+      "35",
+      "50B"
+    ]
+  },
+  {
+    "stopId": "T406",
+    "parentStopId": "T406",
+    "nameZh": "機場圓形地／偉龍",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.154981,
+      "longitude": 113.567813
+    },
+    "routeIds": [
+      "26",
+      "37",
+      "51A",
+      "MT1",
+      "N2",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T407",
+    "parentStopId": "T407",
+    "nameZh": "霍英東馬路／永利皇宮",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150057,
+      "longitude": 113.569631
+    },
+    "routeIds": [
+      "35",
+      "50B",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T408/1",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158996,
+      "longitude": 113.560997
+    },
+    "routeIds": [
+      "26",
+      "37",
+      "MT2",
+      "N2",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T408/10",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158875,
+      "longitude": 113.561409
+    },
+    "routeIds": [
+      "39"
+    ]
+  },
+  {
+    "stopId": "T408/2",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.159114,
+      "longitude": 113.561141
+    },
+    "routeIds": [
+      "35",
+      "72",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T408/5",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158854,
+      "longitude": 113.561107
+    },
+    "routeIds": [
+      "30",
+      "34"
+    ]
+  },
+  {
+    "stopId": "T408/6",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.15899,
+      "longitude": 113.561287
+    },
+    "routeIds": [
+      "30X",
+      "51B",
+      "56",
+      "AP1",
+      "MT3",
+      "N2",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T408/8",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158653,
+      "longitude": 113.561078
+    },
+    "routeIds": [
+      "MT5"
+    ]
+  },
+  {
+    "stopId": "T408/9",
+    "parentStopId": "T408",
+    "nameZh": "湖畔大廈",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.15873,
+      "longitude": 113.561224
+    },
+    "routeIds": [
+      "11"
+    ]
+  },
+  {
+    "stopId": "T409",
+    "parentStopId": "T409",
+    "nameZh": "湖畔公園",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158657,
+      "longitude": 113.56208
+    },
+    "routeIds": [
+      "26",
+      "30",
+      "30X",
+      "34",
+      "35",
+      "56",
+      "MT3"
+    ]
+  },
+  {
+    "stopId": "T410",
+    "parentStopId": "T410",
+    "nameZh": "雞頸馬路／孝思-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.160583,
+      "longitude": 113.56882
+    },
+    "routeIds": [
+      "37"
+    ]
+  },
+  {
+    "stopId": "T411",
+    "parentStopId": "T411",
+    "nameZh": "金皇冠中國大酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.159042,
+      "longitude": 113.573765
+    },
+    "routeIds": [
+      "37"
+    ]
+  },
+  {
+    "stopId": "T412",
+    "parentStopId": "T412",
+    "nameZh": "氹仔中央公園／成都街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158358,
+      "longitude": 113.554402
+    },
+    "routeIds": [
+      "30X",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T413",
+    "parentStopId": "T413",
+    "nameZh": "氹仔中央公園／哥英布拉街",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.158744,
+      "longitude": 113.555687
+    },
+    "routeIds": [
+      "11",
+      "30",
+      "39",
+      "MT2"
+    ]
+  },
+  {
+    "stopId": "T414",
+    "parentStopId": "T414",
+    "nameZh": "永進馬路／美獅美高梅",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.144673,
+      "longitude": 113.566983
+    },
+    "routeIds": [
+      "25B",
+      "701X"
+    ]
+  },
+  {
+    "stopId": "T415",
+    "parentStopId": "T415",
+    "nameZh": "路氹新城",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141935,
+      "longitude": 113.566859
+    },
+    "routeIds": [
+      "25B",
+      "701X"
+    ]
+  },
+  {
+    "stopId": "T417",
+    "parentStopId": "T417",
+    "nameZh": "科大／機場貨運站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.153371,
+      "longitude": 113.570336
+    },
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T418",
+    "parentStopId": "T418",
+    "nameZh": "機場大馬路／輕軌車廠",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149418,
+      "longitude": 113.572949
+    },
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T419",
+    "parentStopId": "T419",
+    "nameZh": "機場大馬路／永利皇宮",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149709,
+      "longitude": 113.572357
+    },
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T420",
+    "parentStopId": "T420",
+    "nameZh": "蓮花海濱大馬路／銀河-1",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.149264,
+      "longitude": 113.551705
+    },
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "73",
+      "H3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T421",
+    "parentStopId": "T421",
+    "nameZh": "皇庭海景酒店",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.150648,
+      "longitude": 113.550741
+    },
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "73",
+      "H3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T422",
+    "parentStopId": "T422",
+    "nameZh": "蓮花海濱大馬路／銀河-2",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.145251,
+      "longitude": 113.552677
+    },
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "73",
+      "H3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T423",
+    "parentStopId": "T423",
+    "nameZh": "蓮花海濱大馬路／百老匯",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.145782,
+      "longitude": 113.552355
+    },
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "73",
+      "H3",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T424",
+    "parentStopId": "T424",
+    "nameZh": "海濱圓形地／生態保護區",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141315,
+      "longitude": 113.552658
+    },
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "72",
+      "73",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "T425",
+    "parentStopId": "T425",
+    "nameZh": "海濱圓形地／西堤馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141114,
+      "longitude": 113.552261
+    },
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "72",
+      "73",
+      "H3"
+    ]
+  },
+  {
+    "stopId": "T426",
+    "parentStopId": "T426",
+    "nameZh": "澳大河隧／高爾夫俱樂部",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.134092,
+      "longitude": 113.552603
+    },
+    "routeIds": [
+      "52",
+      "55"
+    ]
+  },
+  {
+    "stopId": "T427",
+    "parentStopId": "T427",
+    "nameZh": "澳大河隧／西堤馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.134078,
+      "longitude": 113.552221
+    },
+    "routeIds": [
+      "52",
+      "55"
+    ]
+  },
+  {
+    "stopId": "T428",
+    "parentStopId": "T428",
+    "nameZh": "聚龍明珠／榮苑",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.165524,
+      "longitude": 113.558987
+    },
+    "routeIds": [
+      "39",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T429",
+    "parentStopId": "T429",
+    "nameZh": "機場大馬路／科大醫院",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.153217,
+      "longitude": 113.570063
+    },
+    "routeIds": [
+      "51"
+    ]
+  },
+  {
+    "stopId": "T430",
+    "parentStopId": "T430",
+    "nameZh": "海洋花園／玫瑰苑",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162137,
+      "longitude": 113.541664
+    },
+    "routeIds": [
+      "26",
+      "52",
+      "73",
+      "MT4",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T431",
+    "parentStopId": "T431",
+    "nameZh": "西灣大橋／海洋大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.162808,
+      "longitude": 113.541746
+    },
+    "routeIds": [
+      "26",
+      "71",
+      "73",
+      "MT4",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "stopId": "T432/2",
+    "parentStopId": "T432",
+    "nameZh": "日昇樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.16399,
+      "longitude": 113.560878
+    },
+    "routeIds": [
+      "39",
+      "72"
+    ]
+  },
+  {
+    "stopId": "T433",
+    "parentStopId": "T433",
+    "nameZh": "射擊路／上葡京",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.145089,
+      "longitude": 113.573703
+    },
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "701X",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T434",
+    "parentStopId": "T434",
+    "nameZh": "機場大馬路／上葡京",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.144649,
+      "longitude": 113.575678
+    },
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "701X",
+      "MT4"
+    ]
+  },
+  {
+    "stopId": "T435",
+    "parentStopId": "T435",
+    "nameZh": "溜冰路／葡京人",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141286,
+      "longitude": 113.572412
+    },
+    "routeIds": [
+      "35",
+      "51",
+      "59",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T436",
+    "parentStopId": "T436",
+    "nameZh": "溜冰路／東亞運體育館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.138993,
+      "longitude": 113.572102
+    },
+    "routeIds": [
+      "35",
+      "51",
+      "59",
+      "701X",
+      "MT4",
+      "N5"
+    ]
+  },
+  {
+    "stopId": "T440",
+    "parentStopId": "T440",
+    "nameZh": "松樹尾總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.154518,
+      "longitude": 113.557272
+    },
+    "routeIds": [
+      "37"
+    ]
+  },
+  {
+    "stopId": "T550/1",
+    "parentStopId": "T550",
+    "nameZh": "澳門大學總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.135686,
+      "longitude": 113.546631
+    },
+    "routeIds": [
+      "71",
+      "71S"
+    ]
+  },
+  {
+    "stopId": "T550/2",
+    "parentStopId": "T550",
+    "nameZh": "澳門大學總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.135684,
+      "longitude": 113.546273
+    },
+    "routeIds": [
+      "72"
+    ]
+  },
+  {
+    "stopId": "T550/3",
+    "parentStopId": "T550",
+    "nameZh": "澳門大學總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.135791,
+      "longitude": 113.546629
+    },
+    "routeIds": [
+      "701X",
+      "701XS"
+    ]
+  },
+  {
+    "stopId": "T550/4",
+    "parentStopId": "T550",
+    "nameZh": "澳門大學總站",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.135795,
+      "longitude": 113.546277
+    },
+    "routeIds": [
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T551/1",
+    "parentStopId": "T551",
+    "nameZh": "澳大／研究生宿舍",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.124555,
+      "longitude": 113.546177
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "73"
+    ]
+  },
+  {
+    "stopId": "T551/2",
+    "parentStopId": "T551",
+    "nameZh": "澳大／研究生宿舍",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.124771,
+      "longitude": 113.546189
+    },
+    "routeIds": [
+      "72",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T552",
+    "parentStopId": "T552",
+    "nameZh": "澳大／中央教學樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.128052,
+      "longitude": 113.546438
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T553",
+    "parentStopId": "T553",
+    "nameZh": "澳大／大學展館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.131027,
+      "longitude": 113.546369
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T554",
+    "parentStopId": "T554",
+    "nameZh": "澳大／大學會堂",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.134082,
+      "longitude": 113.54634
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T555/2",
+    "parentStopId": "T555",
+    "nameZh": "澳大／綜合體育館",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.133932,
+      "longitude": 113.543201
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T556",
+    "parentStopId": "T556",
+    "nameZh": "澳大／行政樓",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.134015,
+      "longitude": 113.543593
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T557",
+    "parentStopId": "T557",
+    "nameZh": "大學北",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.134071,
+      "longitude": 113.546583
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T558",
+    "parentStopId": "T558",
+    "nameZh": "大學大馬路",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.130464,
+      "longitude": 113.546847
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T559",
+    "parentStopId": "T559",
+    "nameZh": "大學南",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.124161,
+      "longitude": 113.546166
+    },
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T560/1",
+    "parentStopId": "T560",
+    "nameZh": "橫琴澳方口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141031,
+      "longitude": 113.546027
+    },
+    "routeIds": [
+      "25BS"
+    ]
+  },
+  {
+    "stopId": "T560/2",
+    "parentStopId": "T560",
+    "nameZh": "橫琴澳方口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141033,
+      "longitude": 113.546206
+    },
+    "routeIds": [
+      "25B"
+    ]
+  },
+  {
+    "stopId": "T560/4",
+    "parentStopId": "T560",
+    "nameZh": "橫琴澳方口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141343,
+      "longitude": 113.545773
+    },
+    "routeIds": [
+      "50"
+    ]
+  },
+  {
+    "stopId": "T560/5",
+    "parentStopId": "T560",
+    "nameZh": "橫琴澳方口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141353,
+      "longitude": 113.546039
+    },
+    "routeIds": [
+      "701X",
+      "N6"
+    ]
+  },
+  {
+    "stopId": "T560/6",
+    "parentStopId": "T560",
+    "nameZh": "橫琴澳方口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141033,
+      "longitude": 113.546206
+    },
+    "routeIds": [
+      "102"
+    ]
+  },
+  {
+    "stopId": "T560/7",
+    "parentStopId": "T560",
+    "nameZh": "橫琴澳方口岸",
+    "mode": "bus",
+    "coordinates": {
+      "latitude": 22.141373,
+      "longitude": 113.546485
+    },
+    "routeIds": [
+      "701X",
+      "701XS",
+      "N6"
+    ]
+  }
+]

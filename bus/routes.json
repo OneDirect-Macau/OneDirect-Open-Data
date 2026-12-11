@@ -1,0 +1,1605 @@
+[
+  {
+    "routeId": "1",
+    "nameZh": "關閘 - 媽閣",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 16
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "媽閣交通樞紐",
+        "destination": "關閘總站",
+        "stopCount": 13
+      }
+    ]
+  },
+  {
+    "routeId": "1A",
+    "nameZh": "筷子基街 - 新口岸／科英布拉街",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "筷子基街／廣大中學",
+        "destination": "新口岸／科英布拉街",
+        "stopCount": 17
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "新口岸／科英布拉街",
+        "destination": "筷子基街／廣大中學",
+        "stopCount": 12
+      }
+    ]
+  },
+  {
+    "routeId": "2",
+    "nameZh": "永寧廣場 - 媽閣",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "永寧廣場總站",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 19
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "媽閣交通樞紐",
+        "destination": "永寧廣場總站",
+        "stopCount": 19
+      }
+    ]
+  },
+  {
+    "routeId": "2A",
+    "nameZh": "東城第三街 - 亞馬喇前地",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "東城第三街",
+        "destination": "東城第三街",
+        "stopCount": 26
+      }
+    ]
+  },
+  {
+    "routeId": "2AS",
+    "nameZh": "黑沙環衛生中心 - 亞馬喇前地",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "馬場東大馬路／黑沙環衛生中心",
+        "destination": "馬場東大馬路／黑沙環衛生中心",
+        "stopCount": 6
+      }
+    ]
+  },
+  {
+    "routeId": "3",
+    "nameZh": "關閘 - 外港碼頭",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "外港碼頭",
+        "stopCount": 16
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "外港碼頭",
+        "destination": "關閘總站",
+        "stopCount": 15
+      }
+    ]
+  },
+  {
+    "routeId": "3A",
+    "nameZh": "司打口 - 關閘",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "司打口總站",
+        "destination": "司打口總站",
+        "stopCount": 36
+      }
+    ]
+  },
+  {
+    "routeId": "3AX",
+    "nameZh": "城市日大馬路 - 關閘快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "城市日大馬路／永利",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 16
+      }
+    ]
+  },
+  {
+    "routeId": "3X",
+    "nameZh": "關閘 - 亞馬喇前地快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "關閘總站",
+        "stopCount": 16
+      }
+    ]
+  },
+  {
+    "routeId": "4",
+    "nameZh": "筷子基 - 新馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "筷子基總站",
+        "destination": "筷子基總站",
+        "stopCount": 15
+      }
+    ]
+  },
+  {
+    "routeId": "5",
+    "nameZh": "媽閣 - 華大新村",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "媽閣交通樞紐",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 27
+      }
+    ]
+  },
+  {
+    "routeId": "5X",
+    "nameZh": "青洲坊 - 皇朝快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青洲坊總站",
+        "destination": "青洲坊總站",
+        "stopCount": 21
+      }
+    ]
+  },
+  {
+    "routeId": "6A",
+    "nameZh": "永寧廣場 - 山頂醫院",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "永寧廣場總站",
+        "destination": "永寧廣場總站",
+        "stopCount": 41
+      }
+    ]
+  },
+  {
+    "routeId": "6B",
+    "nameZh": "凱泉灣 - 山頂醫院",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "凱泉灣總站",
+        "destination": "凱泉灣總站",
+        "stopCount": 24
+      }
+    ]
+  },
+  {
+    "routeId": "7",
+    "nameZh": "東方明珠街 - 城市日前地",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "東方明珠總站",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 15
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "城市日前地",
+        "destination": "東方明珠總站",
+        "stopCount": 18
+      }
+    ]
+  },
+  {
+    "routeId": "8",
+    "nameZh": "工業園街 - 回力",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "工業園街",
+        "destination": "回力",
+        "stopCount": 18
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "回力",
+        "destination": "工業園街",
+        "stopCount": 23
+      }
+    ]
+  },
+  {
+    "routeId": "8A",
+    "nameZh": "工業園街 - 亞馬喇前地",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "工業園街",
+        "destination": "工業園街",
+        "stopCount": 29
+      }
+    ]
+  },
+  {
+    "routeId": "9",
+    "nameZh": "牧場街 - 媽閣",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "牧場街總站",
+        "destination": "牧場街總站",
+        "stopCount": 35
+      }
+    ]
+  },
+  {
+    "routeId": "9A",
+    "nameZh": "青茂 - 旅遊塔",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青茂／白朗古",
+        "destination": "青茂／白朗古",
+        "stopCount": 30
+      }
+    ]
+  },
+  {
+    "routeId": "10",
+    "nameZh": "關閘 - 媽閣",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 21
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "媽閣交通樞紐",
+        "destination": "關閘總站",
+        "stopCount": 19
+      }
+    ]
+  },
+  {
+    "routeId": "10B",
+    "nameZh": "馬場大馬路 - 殷皇子馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "馬場大馬路",
+        "destination": "馬場大馬路",
+        "stopCount": 29
+      }
+    ]
+  },
+  {
+    "routeId": "11",
+    "nameZh": "媽閣 - 氹仔官也街",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "媽閣交通樞紐",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 42
+      }
+    ]
+  },
+  {
+    "routeId": "12",
+    "nameZh": "永寧廣場 - 外港碼頭",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "永寧廣場總站",
+        "destination": "永寧廣場總站",
+        "stopCount": 34
+      }
+    ]
+  },
+  {
+    "routeId": "15",
+    "nameZh": "海洋花園 - 九澳油庫",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "海洋花園瞭望台",
+        "destination": "海洋花園瞭望台",
+        "stopCount": 40
+      }
+    ]
+  },
+  {
+    "routeId": "15T",
+    "nameZh": "黑沙海灘 - 蝴蝶谷大馬路臨時線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "黑沙海灘",
+        "destination": "黑沙海灘",
+        "stopCount": 10
+      }
+    ]
+  },
+  {
+    "routeId": "16",
+    "nameZh": "牧場街 - 下環街市",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "牧場街總站",
+        "destination": "牧場街總站",
+        "stopCount": 27
+      }
+    ]
+  },
+  {
+    "routeId": "16S",
+    "nameZh": "牧場街 - 媽閣",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "牧場街總站",
+        "destination": "牧場街總站",
+        "stopCount": 29
+      }
+    ]
+  },
+  {
+    "routeId": "17",
+    "nameZh": "白鴿巢 - 宋玉生廣場",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "白鴿巢總站",
+        "destination": "白鴿巢總站",
+        "stopCount": 30
+      }
+    ]
+  },
+  {
+    "routeId": "17S",
+    "nameZh": "新口岸／科英布拉街 - 關閘",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "新口岸／科英布拉街",
+        "destination": "關閘總站",
+        "stopCount": 9
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "關閘總站",
+        "destination": "新口岸／科英布拉街",
+        "stopCount": 12
+      }
+    ]
+  },
+  {
+    "routeId": "18",
+    "nameZh": "牧場街 - 媽閣",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "牧場街總站",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 23
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "媽閣交通樞紐",
+        "destination": "牧場街總站",
+        "stopCount": 22
+      }
+    ]
+  },
+  {
+    "routeId": "18A",
+    "nameZh": "東方明珠街 - 新馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "東方明珠總站",
+        "destination": "東方明珠總站",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "18B",
+    "nameZh": "永定街 - 媽閣",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "永定街",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 15
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "媽閣交通樞紐",
+        "destination": "永定街",
+        "stopCount": 20
+      }
+    ]
+  },
+  {
+    "routeId": "19",
+    "nameZh": "永寧廣場 - 新馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "永寧廣場總站",
+        "destination": "永寧廣場總站",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "21A",
+    "nameZh": "媽閣 - 九澳油庫",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "媽閣交通樞紐",
+        "destination": "九澳油庫",
+        "stopCount": 38
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "九澳油庫",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 40
+      }
+    ]
+  },
+  {
+    "routeId": "22",
+    "nameZh": "祐漢第二街 - 柯維納馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "祐漢第二街",
+        "destination": "祐漢第二街",
+        "stopCount": 39
+      }
+    ]
+  },
+  {
+    "routeId": "23",
+    "nameZh": "青洲 - 旅遊塔",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青洲總站",
+        "destination": "青洲總站",
+        "stopCount": 40
+      }
+    ]
+  },
+  {
+    "routeId": "25",
+    "nameZh": "關閘 - 路環市區",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "關閘總站",
+        "stopCount": 50
+      }
+    ]
+  },
+  {
+    "routeId": "25AX",
+    "nameZh": "蝴蝶谷大馬路 - 關閘快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 16
+      }
+    ]
+  },
+  {
+    "routeId": "25B",
+    "nameZh": "關閘 - 橫琴澳方口岸",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "橫琴澳方口岸",
+        "stopCount": 28
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "橫琴澳方口岸",
+        "destination": "關閘總站",
+        "stopCount": 26
+      }
+    ]
+  },
+  {
+    "routeId": "25BS",
+    "nameZh": "橫琴澳方口岸 - 望德聖母灣",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "橫琴澳方口岸",
+        "destination": "橫琴澳方口岸",
+        "stopCount": 12
+      }
+    ]
+  },
+  {
+    "routeId": "26",
+    "nameZh": "筷子基北灣 - 路環市區",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "沙梨頭北街／筷子基北灣",
+        "destination": "沙梨頭北街／筷子基北灣",
+        "stopCount": 76
+      }
+    ]
+  },
+  {
+    "routeId": "26A",
+    "nameZh": "筷子基北灣 - 黑沙海灘",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "沙梨頭北街／筷子基北灣",
+        "destination": "黑沙海灘",
+        "stopCount": 38
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "黑沙海灘",
+        "destination": "沙梨頭北街／筷子基北灣",
+        "stopCount": 37
+      }
+    ]
+  },
+  {
+    "routeId": "27",
+    "nameZh": "望廈 - 青洲",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "望廈總站",
+        "destination": "望廈總站",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "28A",
+    "nameZh": "外港碼頭 - 柯維納馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "外港碼頭",
+        "destination": "外港碼頭",
+        "stopCount": 31
+      }
+    ]
+  },
+  {
+    "routeId": "28B",
+    "nameZh": "青洲 - 媽閣",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青洲總站",
+        "destination": "青洲總站",
+        "stopCount": 47
+      }
+    ]
+  },
+  {
+    "routeId": "28C",
+    "nameZh": "回力 - 騎士馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "回力",
+        "destination": "回力",
+        "stopCount": 36
+      }
+    ]
+  },
+  {
+    "routeId": "29",
+    "nameZh": "城市日前地 - 青洲",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "城市日前地",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 34
+      }
+    ]
+  },
+  {
+    "routeId": "30",
+    "nameZh": "青洲坊 - 氹仔中央公園",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青洲坊總站",
+        "destination": "青洲坊總站",
+        "stopCount": 37
+      }
+    ]
+  },
+  {
+    "routeId": "30X",
+    "nameZh": "關閘 - 望德聖母灣快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘廣場",
+        "destination": "關閘廣場",
+        "stopCount": 19
+      }
+    ]
+  },
+  {
+    "routeId": "32",
+    "nameZh": "筷子基 - 旅遊塔",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "筷子基總站",
+        "destination": "筷子基總站",
+        "stopCount": 32
+      }
+    ]
+  },
+  {
+    "routeId": "33",
+    "nameZh": "筷子基 - 柯維納馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "筷子基總站",
+        "destination": "筷子基總站",
+        "stopCount": 38
+      }
+    ]
+  },
+  {
+    "routeId": "34",
+    "nameZh": "青洲坊 - 海洋花園",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青洲坊總站",
+        "destination": "海洋花園瞭望台",
+        "stopCount": 22
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "海洋花園瞭望台",
+        "destination": "青洲坊總站",
+        "stopCount": 18
+      }
+    ]
+  },
+  {
+    "routeId": "35",
+    "nameZh": "蘇利安圓形地 - 澳門協和醫院",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蘇利安圓形地",
+        "destination": "蘇利安圓形地",
+        "stopCount": 40
+      }
+    ]
+  },
+  {
+    "routeId": "37",
+    "nameZh": "松樹尾 - 信安馬路",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "松樹尾總站",
+        "destination": "松樹尾總站",
+        "stopCount": 21
+      }
+    ]
+  },
+  {
+    "routeId": "39",
+    "nameZh": "新口岸／科英布拉街 - 湖畔大廈",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "新口岸／科英布拉街",
+        "destination": "新口岸／科英布拉街",
+        "stopCount": 15
+      }
+    ]
+  },
+  {
+    "routeId": "50",
+    "nameZh": "城市日前地 - 路環市區",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "城市日前地",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 45
+      }
+    ]
+  },
+  {
+    "routeId": "50B",
+    "nameZh": "城市日前地 - 駕考中心",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "城市日前地",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 24
+      }
+    ]
+  },
+  {
+    "routeId": "51",
+    "nameZh": "蝴蝶谷大馬路 - 關閘",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 20
+      }
+    ]
+  },
+  {
+    "routeId": "51A",
+    "nameZh": "海擎天 - 蝴蝶谷大馬路",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "海擎天總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 21
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "海擎天總站",
+        "stopCount": 18
+      }
+    ]
+  },
+  {
+    "routeId": "51B",
+    "nameZh": "蝴蝶谷大馬路 - 關閘",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 26
+      }
+    ]
+  },
+  {
+    "routeId": "52",
+    "nameZh": "蝴蝶谷大馬路 - 亞馬喇前地",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 24
+      }
+    ]
+  },
+  {
+    "routeId": "55",
+    "nameZh": "蝴蝶谷大馬路 - 司打口",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "56",
+    "nameZh": "蝴蝶谷大馬路 - 高士德",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "59",
+    "nameZh": "關閘 - 聯生圓形地",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘廣場",
+        "destination": "聯生圓形地總站",
+        "stopCount": 12
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "聯生圓形地總站",
+        "destination": "關閘廣場",
+        "stopCount": 11
+      }
+    ]
+  },
+  {
+    "routeId": "60",
+    "nameZh": "外港碼頭 - 司打口",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "外港碼頭",
+        "destination": "外港碼頭",
+        "stopCount": 23
+      }
+    ]
+  },
+  {
+    "routeId": "61",
+    "nameZh": "媽閣 - 關閘",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "媽閣交通樞紐",
+        "destination": "關閘總站",
+        "stopCount": 7
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "關閘總站",
+        "destination": "媽閣交通樞紐",
+        "stopCount": 9
+      }
+    ]
+  },
+  {
+    "routeId": "65",
+    "nameZh": "牧場街 - 司打口",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "牧場街總站",
+        "destination": "牧場街總站",
+        "stopCount": 28
+      }
+    ]
+  },
+  {
+    "routeId": "71",
+    "nameZh": "澳門大學 - 亞馬喇前地",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "澳門大學總站",
+        "stopCount": 21
+      }
+    ]
+  },
+  {
+    "routeId": "71S",
+    "nameZh": "澳門大學 - 俾若翰街／快富樓",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "俾若翰街／快富樓",
+        "stopCount": 14
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "俾若翰街／快富樓",
+        "destination": "澳門大學總站",
+        "stopCount": 20
+      }
+    ]
+  },
+  {
+    "routeId": "72",
+    "nameZh": "澳門大學 - 湖畔大廈",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "澳門大學總站",
+        "stopCount": 32
+      }
+    ]
+  },
+  {
+    "routeId": "73",
+    "nameZh": "澳門大學 - 黑沙環衛生中心",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "澳門大學總站",
+        "stopCount": 26
+      }
+    ]
+  },
+  {
+    "routeId": "101",
+    "nameZh": "港珠澳大橋邊檢大樓 - 亞馬喇前地",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "港珠澳大橋邊檢大樓",
+        "destination": "港珠澳大橋邊檢大樓",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "102",
+    "nameZh": "港珠澳大橋邊檢大樓 - 橫琴澳方口岸",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "港珠澳大橋邊檢大樓",
+        "destination": "橫琴澳方口岸",
+        "stopCount": 22
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "橫琴澳方口岸",
+        "destination": "港珠澳大橋邊檢大樓",
+        "stopCount": 19
+      }
+    ]
+  },
+  {
+    "routeId": "103",
+    "nameZh": "氹仔客運碼頭 - 祐漢",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "氹仔客運碼頭",
+        "destination": "氹仔客運碼頭",
+        "stopCount": 13
+      }
+    ]
+  },
+  {
+    "routeId": "701X",
+    "nameZh": "澳門大學 - 望德聖母灣快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "澳門大學總站",
+        "stopCount": 22
+      }
+    ]
+  },
+  {
+    "routeId": "701XS",
+    "nameZh": "澳門大學 - 橫琴澳方口岸快線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "澳門大學總站",
+        "stopCount": 3
+      }
+    ]
+  },
+  {
+    "routeId": "AP1",
+    "nameZh": "青茂 - 澳門機場",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "青茂／白朗古",
+        "destination": "青茂／白朗古",
+        "stopCount": 28
+      }
+    ]
+  },
+  {
+    "routeId": "H1",
+    "nameZh": "山頂醫院 - 水坑尾",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "山頂醫院總站",
+        "destination": "山頂醫院總站",
+        "stopCount": 12
+      }
+    ]
+  },
+  {
+    "routeId": "H2",
+    "nameZh": "俾若翰街／快富樓 - 山頂醫院",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "俾若翰街／快富樓",
+        "destination": "俾若翰街／快富樓",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "H3",
+    "nameZh": "蝴蝶谷大馬路 - 山頂醫院",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "蝴蝶谷大馬路總站",
+        "destination": "蝴蝶谷大馬路總站",
+        "stopCount": 24
+      }
+    ]
+  },
+  {
+    "routeId": "MT1",
+    "nameZh": "城市日前地 - 澳門機場",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "城市日前地",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 29
+      }
+    ]
+  },
+  {
+    "routeId": "MT2",
+    "nameZh": "城市日前地 - 澳門機場",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "城市日前地",
+        "destination": "城市日大馬路／波爾圖街",
+        "stopCount": 33
+      }
+    ]
+  },
+  {
+    "routeId": "MT3",
+    "nameZh": "望廈 - 望德聖母灣",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "望廈總站",
+        "destination": "望廈總站",
+        "stopCount": 22
+      }
+    ]
+  },
+  {
+    "routeId": "MT4",
+    "nameZh": "關閘 - 氹仔客運碼頭",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "關閘總站",
+        "destination": "氹仔客運碼頭",
+        "stopCount": 32
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "氹仔客運碼頭",
+        "destination": "關閘總站",
+        "stopCount": 28
+      }
+    ]
+  },
+  {
+    "routeId": "MT5",
+    "nameZh": "湖畔大廈 - 皇朝",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "湖畔大廈",
+        "destination": "湖畔大廈",
+        "stopCount": 20
+      }
+    ]
+  },
+  {
+    "routeId": "N1A",
+    "nameZh": "筷子基北灣 - 亞馬喇前地深宵線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "沙梨頭北街／筷子基北灣",
+        "destination": "沙梨頭北街／筷子基北灣",
+        "stopCount": 25
+      }
+    ]
+  },
+  {
+    "routeId": "N1B",
+    "nameZh": "筷子基北灣 - 亞馬喇前地深宵線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "沙梨頭北街／筷子基北灣",
+        "destination": "沙梨頭北街／筷子基北灣",
+        "stopCount": 23
+      }
+    ]
+  },
+  {
+    "routeId": "N2",
+    "nameZh": "筷子基北灣 - 氹仔客運碼頭深宵線",
+    "mode": "bus",
+    "routeType": "2-way",
+    "directionCount": 2,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "沙梨頭北街／筷子基北灣",
+        "destination": "氹仔客運碼頭",
+        "stopCount": 29
+      },
+      {
+        "directionIndex": 1,
+        "directionName": "Backward",
+        "origin": "氹仔客運碼頭",
+        "destination": "沙梨頭北街／筷子基北灣",
+        "stopCount": 27
+      }
+    ]
+  },
+  {
+    "routeId": "N3",
+    "nameZh": "亞馬喇前地 - 黑沙海灘深宵線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "亞馬喇前地（C 車道 · 分站 8）",
+        "destination": "亞馬喇前地（C 車道 · 分站 8）",
+        "stopCount": 64
+      }
+    ]
+  },
+  {
+    "routeId": "N5",
+    "nameZh": "亞馬喇前地 - 蝴蝶谷大馬路深宵線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "亞馬喇前地（C 車道 · 分站 8）",
+        "destination": "亞馬喇前地（C 車道 · 分站 8）",
+        "stopCount": 38
+      }
+    ]
+  },
+  {
+    "routeId": "N6",
+    "nameZh": "澳門大學 - 科技大學深宵線",
+    "mode": "bus",
+    "routeType": "circular",
+    "directionCount": 1,
+    "directions": [
+      {
+        "directionIndex": 0,
+        "directionName": "Forward",
+        "origin": "澳門大學總站",
+        "destination": "澳門大學總站",
+        "stopCount": 36
+      }
+    ]
+  }
+]

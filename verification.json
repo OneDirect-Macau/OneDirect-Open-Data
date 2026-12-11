@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-12-11",
+  "errors": [],
+  "checks": {
+    "busRouteStopReferences": 2840,
+    "busRouteDirectionsCovered": 112,
+    "busGeometryPairs": 112,
+    "lrtTimetableRows": 14220,
+    "lrtTimetableStations": 15,
+    "sensitiveFilesScanned": 29
+  },
+  "counts": {
+    "busRoutes": 91,
+    "busDirections": 112,
+    "busStops": 597,
+    "busRouteStopRows": 2840,
+    "busScheduleRows": 563,
+    "busRouteGeometries": 112,
+    "lrtLines": 3,
+    "lrtStations": 15,
+    "lrtLineStopRows": 17,
+    "lrtLineGeometries": 3,
+    "lrtTimetableRows": 14220,
+    "lrtTimetableStationFiles": 15
+  },
+  "sensitiveScan": {
+    "filesScanned": 29,
+    "activeSecretPatterns": [
+      "email address",
+      "web URL",
+      "private IPv4 address",
+      "JWT-like token",
+      "AWS access key",
+      "GitHub token",
+      "private key block"
+    ],
+    "matches": 0,
+    "note": "LICENSE is excluded because the Apache-2.0 license text contains its standard public URL."
+  }
+}

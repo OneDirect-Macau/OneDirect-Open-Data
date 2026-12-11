@@ -1,23 +1,26 @@
 [
   {
     "lineId": "taipa",
-    "name": "Taipa Line",
     "nameZh": "氹仔線",
+    "nameEn": "Taipa Line",
     "mode": "lrt",
-    "color": "#84C44A"
+    "color": "#84C44A",
+    "stationCount": 13
   },
   {
     "lineId": "seac_pai_van",
-    "name": "Seac Pai Van Line",
     "nameZh": "石排灣線",
+    "nameEn": "Seac Pai Van Line",
     "mode": "lrt",
-    "color": "#8A66C3"
+    "color": "#8A66C3",
+    "stationCount": 2
   },
   {
     "lineId": "hengqin",
-    "name": "Hengqin Line",
     "nameZh": "橫琴線",
+    "nameEn": "Hengqin Line",
     "mode": "lrt",
-    "color": "#BD283B"
+    "color": "#BD283B",
+    "stationCount": 2
   }
 ]

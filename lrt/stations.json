@@ -1,7 +1,7 @@
 [
   {
     "stopId": "Barra",
-    "name": "媽閣",
+    "nameZh": "媽閣",
     "nameEn": "Barra",
     "namePt": "Barra",
     "mode": "lrt",
@@ -15,7 +15,7 @@
   },
   {
     "stopId": "Ocean",
-    "name": "海洋",
+    "nameZh": "海洋",
     "nameEn": "Ocean",
     "namePt": "Oceano",
     "mode": "lrt",
@@ -29,7 +29,7 @@
   },
   {
     "stopId": "Jockey_Club",
-    "name": "馬會",
+    "nameZh": "馬會",
     "nameEn": "Jockey Club",
     "namePt": "Jockey Clube",
     "mode": "lrt",
@@ -43,7 +43,7 @@
   },
   {
     "stopId": "Stadium",
-    "name": "運動場",
+    "nameZh": "運動場",
     "nameEn": "Stadium",
     "namePt": "Estádio",
     "mode": "lrt",
@@ -57,7 +57,7 @@
   },
   {
     "stopId": "Pai_Kok",
-    "name": "排角",
+    "nameZh": "排角",
     "nameEn": "Pai Kok",
     "namePt": "Pai Kok",
     "mode": "lrt",
@@ -71,7 +71,7 @@
   },
   {
     "stopId": "Cotai_West",
-    "name": "路氹西",
+    "nameZh": "路氹西",
     "nameEn": "Cotai West",
     "namePt": "Cotai Oeste",
     "mode": "lrt",
@@ -85,7 +85,7 @@
   },
   {
     "stopId": "Lotus",
-    "name": "蓮花",
+    "nameZh": "蓮花",
     "nameEn": "Lotus",
     "namePt": "Lótus",
     "mode": "lrt",
@@ -94,13 +94,13 @@
       "longitude": 113.5598134
     },
     "lineIds": [
-      "taipa",
-      "hengqin"
+      "hengqin",
+      "taipa"
     ]
   },
   {
     "stopId": "East_Asian_Games",
-    "name": "東亞運",
+    "nameZh": "東亞運",
     "nameEn": "East Asian Games",
     "namePt": "Jogos da Ásia Oriental",
     "mode": "lrt",
@@ -114,7 +114,7 @@
   },
   {
     "stopId": "Cotai_East",
-    "name": "路氹東",
+    "nameZh": "路氹東",
     "nameEn": "Cotai East",
     "namePt": "Cotai Leste",
     "mode": "lrt",
@@ -128,7 +128,7 @@
   },
   {
     "stopId": "MUST",
-    "name": "科大",
+    "nameZh": "科大",
     "nameEn": "MUST",
     "namePt": "UCTM",
     "mode": "lrt",
@@ -142,7 +142,7 @@
   },
   {
     "stopId": "Airport",
-    "name": "機場",
+    "nameZh": "機場",
     "nameEn": "Airport",
     "namePt": "Aeroporto",
     "mode": "lrt",
@@ -156,7 +156,7 @@
   },
   {
     "stopId": "Taipa_Ferry_Terminal",
-    "name": "氹仔碼頭",
+    "nameZh": "氹仔碼頭",
     "nameEn": "Taipa Ferry Terminal",
     "namePt": "Terminal Marítimo da Taipa",
     "mode": "lrt",
@@ -170,7 +170,7 @@
   },
   {
     "stopId": "Union_Hospital",
-    "name": "協和醫院",
+    "nameZh": "協和醫院",
     "nameEn": "Union Hospital",
     "namePt": "Hospital Union",
     "mode": "lrt",
@@ -179,13 +179,13 @@
       "longitude": 113.5633229
     },
     "lineIds": [
-      "taipa",
-      "seac_pai_van"
+      "seac_pai_van",
+      "taipa"
     ]
   },
   {
     "stopId": "Seac_Pai_Van",
-    "name": "石排灣",
+    "nameZh": "石排灣",
     "nameEn": "Seac Pai Van",
     "namePt": "Seac Pai Van",
     "mode": "lrt",
@@ -199,7 +199,7 @@
   },
   {
     "stopId": "Hengqin",
-    "name": "橫琴",
+    "nameZh": "橫琴",
     "nameEn": "Hengqin",
     "namePt": "Hengqin",
     "mode": "lrt",

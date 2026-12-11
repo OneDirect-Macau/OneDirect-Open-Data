@@ -1,0 +1,144 @@
+{
+  "dataset": "OneDirect Open Data",
+  "version": "2026.12.11",
+  "updatedAt": "2026-12-11",
+  "license": "Apache-2.0",
+  "coordinateReferenceSystem": "WGS 84",
+  "lrtTimetableEdition": "2026-09",
+  "counts": {
+    "busRoutes": 91,
+    "busDirections": 112,
+    "busStops": 597,
+    "busRouteStopRows": 2840,
+    "busScheduleRows": 563,
+    "busRouteGeometries": 112,
+    "lrtLines": 3,
+    "lrtStations": 15,
+    "lrtLineStopRows": 17,
+    "lrtLineGeometries": 3,
+    "lrtTimetableRows": 14220,
+    "lrtTimetableStationFiles": 15
+  },
+  "sourceHashes": {
+    "busRoutes": {
+      "sha256": "f0d003b698f5362ebfedbd27a91f705dcc83a30da9f5066e71e4701785124317"
+    },
+    "busStops": {
+      "sha256": "74be48fd24fda40632d1b9c02ccf04ab4d5e118be1b0df11d842122d5dfcc3ce"
+    },
+    "busGeometries": {
+      "sha256": "15fe31a9420bcd06b23d018a5265faa0ba33f691d62bd19bbd9fd7860cbbaa8c"
+    },
+    "lrtLines": {
+      "sha256": "80ee8695df8f27f97a3331bafd17ac0d507a5ef12037b5fa56964c51d5b575c5"
+    },
+    "lrtStations": {
+      "sha256": "b88b5d0e2aa21688589c41a5a7e3cf0bc9f2f38fbfa6b0439c758de1a876ad73"
+    },
+    "lrtTimetables": {
+      "sha256": "57872cb59ace8a2ef2ade3197f896efb03c6659bdff807e1cf26ee5b4f93f162"
+    }
+  },
+  "files": {
+    "bus/routes.json": {
+      "sha256": "d5190c87f022c0fadb50108d17d69599e919006ca343d95c29951a2c95500cab",
+      "sizeBytes": 37418
+    },
+    "bus/stops.json": {
+      "sha256": "cde96536dadf9965935af868b5fb925a9c57dfb7e0e1efe3c8acbf6019d9cbcf",
+      "sizeBytes": 168561
+    },
+    "bus/route-stops.json": {
+      "sha256": "510cb203df9eebd6c6eb4a405235c83ca459bebc13164b27470e348b9f976f0b",
+      "sizeBytes": 484084
+    },
+    "bus/schedules.json": {
+      "sha256": "35ec19e2231b38637540e639eeb7bc76a57e8af3f515e129f4159fb9a11388b0",
+      "sizeBytes": 163594
+    },
+    "bus/route-geometries.json": {
+      "sha256": "0f847adc77157e22a473efb2b3133e5c5495c120d0f2cb808bbb5b9fbeea6201",
+      "sizeBytes": 9403576
+    },
+    "lrt/lines.json": {
+      "sha256": "cfc7098fae63a7bc70bc53969e08e3a43ca999047aa9c833f5ba98cb6614bfb7",
+      "sizeBytes": 481
+    },
+    "lrt/stations.json": {
+      "sha256": "2be6d78ba748c17ef179f5bb239e6cde8590a2290c5d81105f681a429c588301",
+      "sizeBytes": 3997
+    },
+    "lrt/line-stops.json": {
+      "sha256": "d73f34f3b5236f3b39b4cc3106cf598083d18f3d48408161a7847cabe82016a4",
+      "sizeBytes": 1340
+    },
+    "lrt/line-geometries.json": {
+      "sha256": "d230a34f3f718f72b57afa97743324f2a097136882f88f31e0b898214df8aa08",
+      "sizeBytes": 29509
+    },
+    "lrt/timetables/index.json": {
+      "sha256": "473d0360d0cf920c61c79e6ee0c3e9b486885f52b5ef8fcae790e7ea47990666",
+      "sizeBytes": 3539
+    },
+    "lrt/timetables/by-station/Airport.json": {
+      "sha256": "ca169944649007d3378063618437cd7a1197ab95e97a69e64259ef0bbf26f031",
+      "sizeBytes": 255467
+    },
+    "lrt/timetables/by-station/Barra.json": {
+      "sha256": "909ffc393d5f4c6a1f4ab7dd56dd110ada51d844e7152654bca1d07f16933b35",
+      "sizeBytes": 137122
+    },
+    "lrt/timetables/by-station/Cotai_East.json": {
+      "sha256": "9f9db0c9226b6be16e02b17eb17555af95ae0c17c4430bfa52836fc216b1a2f9",
+      "sizeBytes": 266250
+    },
+    "lrt/timetables/by-station/Cotai_West.json": {
+      "sha256": "598688e209a3eeeb82a6bb883aaec134515c0ab340e44ccea1f0bb2da5dd2b71",
+      "sizeBytes": 266248
+    },
+    "lrt/timetables/by-station/East_Asian_Games.json": {
+      "sha256": "47d7e44703d98c354f59af7f8d5a8cbc0d08fd6aa79d9f17306cfee66859a82c",
+      "sizeBytes": 269483
+    },
+    "lrt/timetables/by-station/Hengqin.json": {
+      "sha256": "fb009ee35e7f3c1374c9e5294a491db9f137a3870b44ba366cf3947aba320f47",
+      "sizeBytes": 130220
+    },
+    "lrt/timetables/by-station/Jockey_Club.json": {
+      "sha256": "a434e39fdf7a0015b37adb4b3e21065a8f15838a4a663713dcaa87404ed8dae7",
+      "sizeBytes": 268055
+    },
+    "lrt/timetables/by-station/Lotus.json": {
+      "sha256": "472e0fc21a4e39f4e996eb060d9f821b86e50a539c92fc91707e22ace2246cc1",
+      "sizeBytes": 386378
+    },
+    "lrt/timetables/by-station/MUST.json": {
+      "sha256": "db43c22b6e34b2cc2ed4e50d456e48e05309b1c2aafb54d0329c2cb74886a2ae",
+      "sizeBytes": 253751
+    },
+    "lrt/timetables/by-station/Ocean.json": {
+      "sha256": "b71e6346fb09f2fdc112359ddd17302205ff079d415214c50e66af8f117fa6be",
+      "sizeBytes": 262901
+    },
+    "lrt/timetables/by-station/Pai_Kok.json": {
+      "sha256": "1549e4f2daeeb2ff885c7029800f628918b5d73ac37582cc18013a4ab9d03849",
+      "sizeBytes": 264195
+    },
+    "lrt/timetables/by-station/Seac_Pai_Van.json": {
+      "sha256": "67378f4f1d914ae1f7c0015bb630b6c2440ceacc58402cb59931bf357a86dd84",
+      "sizeBytes": 126398
+    },
+    "lrt/timetables/by-station/Stadium.json": {
+      "sha256": "2821d3760133b75c9d89cd610a61f603c1c671dcefb8232dc86174fe17d3ba7f",
+      "sizeBytes": 264199
+    },
+    "lrt/timetables/by-station/Taipa_Ferry_Terminal.json": {
+      "sha256": "f6d83662eda5d5e42675df5dc53260adfb6477b9cd7811ce30942b01e7dc021d",
+      "sizeBytes": 139819
+    },
+    "lrt/timetables/by-station/Union_Hospital.json": {
+      "sha256": "953df27761a55e659a01d7ba87e2df52e29d2c9f9cd42b762a4a97205b9b652f",
+      "sizeBytes": 403277
+    }
+  }
+}
