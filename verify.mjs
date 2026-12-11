@@ -99,7 +99,7 @@ const companionTargets = [
   "verification.json",
   "verify.mjs",
   "LICENSE",
-  "assets/readme/open-data-banner.svg",
+  "assets/readme/open-data-banner.png",
   "assets/readme/bus-data-banner.svg",
   "assets/readme/lrt-data-banner.svg",
   "assets/readme/onedirect-logo-light.png",

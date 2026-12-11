@@ -1,14 +1,7 @@
 <p align="right"><a href="./README.md">繁體中文</a> · <a href="./README.en.md"><strong>English (UK)</strong></a></p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/onedirect-logo-dark.png" />
-    <img src="./assets/readme/onedirect-logo-light.png" alt="OneDirect logo" width="132" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/readme/open-data-banner.svg" alt="OneDirect Open Data bus and LRT data banner" width="100%" />
+  <img src="./assets/readme/open-data-banner.png" alt="OneDirect Open Data bus and LRT data banner" width="100%" />
 </p>
 
 # 🚍 OneDirect Open Data
@@ -168,7 +161,7 @@ The full audit trail is in [CHANGELOG.md](./CHANGELOG.md).
 | LRT timetable rows | 14220 |
 | Missing or duplicate timetable rows | 0 |
 | Companion README files | 35 |
-| Local documentation links | 319 |
+| Local documentation links | 309 |
 | Sensitive-data matches | 0 |
 
 <a id="structure"></a>

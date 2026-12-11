@@ -1,12 +1,5 @@
 <p align="right"><a href="./README.md">繁體中文</a> · <a href="./README.en.md"><strong>English (UK)</strong></a></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/onedirect-logo-dark.png" />
-    <img src="../../../assets/readme/onedirect-logo-light.png" alt="OneDirect logo" width="132" />
-  </picture>
-</p>
-
 # 🚉 Station Timetables
 
 > **English (UK) is the authoritative version.** Every LRT station has its own timetable JSON and bilingual README.

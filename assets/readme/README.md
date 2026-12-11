@@ -8,11 +8,11 @@
 
 ## 繁體中文
 
-所有 README 圖片均為本地檔案，不使用第三方圖片服務。大型 README 使用 Android 現行 app logo 的 light／dark variants。
+所有 README 圖片均為本地檔案，不使用第三方圖片服務。主 banner 已包含 Android 現行 app logo 及兩個圓形 avatar；light／dark logo 仍保留作獨立品牌 assets。
 
 | Asset | 說明 |
 | --- | --- |
-| [open-data-banner.svg](./open-data-banner.svg) | 主資料集 banner |
+| [open-data-banner.png](./open-data-banner.png) | 主資料集 banner |
 | [bus-data-banner.svg](./bus-data-banner.svg) | Bus banner |
 | [lrt-data-banner.svg](./lrt-data-banner.svg) | LRT banner |
 | [onedirect-logo-light.png](./onedirect-logo-light.png) | 淺色模式 logo |
@@ -26,11 +26,11 @@
 
 > **Canonical version:** This English (UK) section is authoritative.
 
-All README images are local files with no third-party image service. Large READMEs use the current Android app logo in light and dark variants.
+All README images are local files with no third-party image service. The main banner includes the current Android app logo and two circular avatars; the light and dark logos remain available as standalone brand assets.
 
 | Asset | Description |
 | --- | --- |
-| [open-data-banner.svg](./open-data-banner.svg) | Main dataset banner |
+| [open-data-banner.png](./open-data-banner.png) | Main dataset banner |
 | [bus-data-banner.svg](./bus-data-banner.svg) | Bus banner |
 | [lrt-data-banner.svg](./lrt-data-banner.svg) | LRT banner |
 | [onedirect-logo-light.png](./onedirect-logo-light.png) | Light-mode logo |

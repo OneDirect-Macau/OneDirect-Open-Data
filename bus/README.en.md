@@ -1,13 +1,6 @@
 <p align="right"><a href="./README.md">繁體中文</a> · <a href="./README.en.md"><strong>English (UK)</strong></a></p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/onedirect-logo-dark.png" />
-    <img src="../assets/readme/onedirect-logo-light.png" alt="OneDirect logo" width="132" />
-  </picture>
-</p>
-
-<p align="center">
   <img src="../assets/readme/bus-data-banner.svg" alt="OneDirect bus data banner" width="100%" />
 </p>
 

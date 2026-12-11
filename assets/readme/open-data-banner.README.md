@@ -10,8 +10,8 @@
 
 | 項目 | 值 |
 | --- | --- |
-| 檔案 | [open-data-banner.svg](open-data-banner.svg) |
-| Root type | SVG document |
+| 檔案 | [open-data-banner.png](open-data-banner.png) |
+| Root type | PNG image |
 | Primary key | file name |
 | Rows | — |
 
@@ -20,12 +20,12 @@
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
 | Width | string | 1600 px |
-| Format | string | SVG |
+| Format | string | PNG |
 | External dependencies | integer | 0 |
 
-**來源：** 為本 repository 製作的 original vector artwork。
+**來源：** 由 Android 現行 app logo、使用者提供的兩個 avatar 及公開 README 圖形素材 deterministic 合成，沒有 AI 生成追蹤資料。
 
-**修正／覆蓋：** 不含 remote tracking、外部 font 或敏感 metadata。
+**修正／覆蓋：** 取代舊版純 SVG banner；只保留核准的 teal、米白及珊瑚色主題，不含 remote tracking 或敏感 metadata。
 
 
 
@@ -39,8 +39,8 @@
 
 | Item | Value |
 | --- | --- |
-| File | [open-data-banner.svg](open-data-banner.svg) |
-| Root type | SVG document |
+| File | [open-data-banner.png](open-data-banner.png) |
+| Root type | PNG image |
 | Primary key | file name |
 | Rows | — |
 
@@ -49,12 +49,12 @@
 | Field | Type | Description |
 | --- | --- | --- |
 | Width | string | 1600 px |
-| Format | string | SVG |
+| Format | string | PNG |
 | External dependencies | integer | 0 |
 
-**Source:** Original vector artwork created for this repository.
+**Source:** Deterministically composed from the current Android app logo, two user-provided avatars, and public README artwork, with no AI-generation tracking metadata.
 
-**Corrections / overrides:** Contains no remote tracking, external font dependency, or sensitive metadata.
+**Corrections / overrides:** Replaced the former SVG-only banner with the approved teal, cream, and coral theme. The image contains no remote tracking or sensitive metadata.
 
 
 

@@ -25,6 +25,7 @@
 - 加入每個 data／config／verification／asset file 的中英雙語 companion README。
 - 加入 Android app logo light／dark variants 及 offline SVG banners。
 - 加入中英雙語 `AGENTS.md`，規定 English (UK) 為權威版本。
+- 以核准的 Teal／米白／珊瑚色 PNG banner 取代舊版 SVG banner，加入兩個圓形 avatar。
 
 ### 已過濾
 
@@ -55,6 +56,7 @@
 - Added bilingual companion READMEs for every data, configuration, verification, and asset file.
 - Added light and dark Android app-logo variants and offline SVG banners.
 - Added a bilingual `AGENTS.md` that designates English (UK) as authoritative.
+- Replaced the former SVG banner with the approved teal, cream, and coral PNG banner, including two circular avatars.
 
 ### Filtered out
 
