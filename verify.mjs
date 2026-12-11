@@ -87,6 +87,81 @@ const manifest = readJson("manifest.json");
 const errors = [];
 const checks = {};
 
+function companionReadme(relativePath) {
+  if (relativePath === "LICENSE") return "LICENSE.README.md";
+  return relativePath.replace(/\.(?:json|mjs|md|svg)$/, ".README.md");
+}
+
+const companionTargets = [
+  ...Object.keys(manifest.files),
+  "CHANGELOG.md",
+  "manifest.json",
+  "verification.json",
+  "verify.mjs",
+  "LICENSE",
+  "assets/readme/open-data-banner.svg",
+  "assets/readme/bus-data-banner.svg",
+  "assets/readme/lrt-data-banner.svg",
+];
+for (const relativePath of companionTargets) {
+  const companionPath = companionReadme(relativePath);
+  const fullPath = path.join(ROOT, companionPath);
+  if (!fs.existsSync(fullPath) || !fs.statSync(fullPath).isFile()) {
+    addError(errors, `missing companion README: ${companionPath}`);
+  }
+}
+checks.companionReadmes = companionTargets.length;
+
+const requiredDirectoryReadmes = [
+  "README.md",
+  "bus/README.md",
+  "lrt/README.md",
+  "lrt/timetables/README.md",
+  "lrt/timetables/by-station/README.md",
+  "assets/readme/README.md",
+];
+for (const relativePath of requiredDirectoryReadmes) {
+  if (!fs.existsSync(path.join(ROOT, relativePath))) {
+    addError(errors, `missing directory README: ${relativePath}`);
+  }
+}
+
+const documentationFiles = fs
+  .readdirSync(ROOT, { recursive: true })
+  .filter((entry) => typeof entry === "string" && entry.endsWith(".md"))
+  .map((entry) => path.join(ROOT, entry))
+  .filter((entry) => fs.statSync(entry).isFile())
+  .filter((entry) => !path.relative(ROOT, entry).split(path.sep).includes(".git"));
+
+let documentationLinkCount = 0;
+for (const filePath of documentationFiles) {
+  const text = fs.readFileSync(filePath, "utf8");
+  const references = [
+    ...[...text.matchAll(/\[[^\]]+\]\(([^)#]+)(?:#[^)]+)?\)/g)].map(
+      (match) => match[1],
+    ),
+    ...[...text.matchAll(/<a\s+[^>]*href="([^"#]+)(?:#[^"]+)?"/g)].map(
+      (match) => match[1],
+    ),
+    ...[...text.matchAll(/<img\s+[^>]*src="([^"]+)"/g)].map(
+      (match) => match[1],
+    ),
+  ];
+  for (const reference of references) {
+    if (/^(?:[a-z]+:|\/\/)/i.test(reference)) continue;
+    documentationLinkCount += 1;
+    const target = path.resolve(path.dirname(filePath), reference.split("?")[0]);
+    if (!fs.existsSync(target)) {
+      addError(
+        errors,
+        `broken documentation link in ${path.relative(ROOT, filePath)}: ${reference}`,
+      );
+    }
+  }
+}
+checks.documentationFiles = documentationFiles.length;
+checks.documentationLinks = documentationLinkCount;
+
 const routeIds = assertUnique(errors, routes.map((route) => route.routeId), "bus route ID");
 const stopIds = assertUnique(errors, stops.map((stop) => stop.stopId), "bus stop ID");
 assertUnique(errors, schedules.map((schedule) => schedule.scheduleId), "bus schedule ID");
@@ -380,7 +455,8 @@ const scanFiles = fs
   .filter((entry) => !entry.endsWith(`${path.sep}verification.json`));
 
 for (const filePath of scanFiles) {
-  const text = fs.readFileSync(filePath, "utf8");
+  const rawText = fs.readFileSync(filePath, "utf8");
+  const text = rawText.replaceAll("http://www.w3.org/2000/svg", "");
   for (const [label, pattern] of activeSecretPatterns) {
     if (pattern.test(text)) {
       addError(errors, `${label} found in ${path.relative(ROOT, filePath)}`);
@@ -399,7 +475,8 @@ const report = {
     filesScanned: scanFiles.length,
     activeSecretPatterns: activeSecretPatterns.map(([label]) => label),
     matches: 0,
-    note: "LICENSE is excluded because the Apache-2.0 license text contains its standard public URL.",
+    note:
+      "LICENSE is excluded because the Apache-2.0 license text contains its standard public URL. The standard SVG XML namespace is not treated as an application URL.",
   },
 };
 

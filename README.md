@@ -1,159 +1,296 @@
-# OneDirect Open Data
+# 🚍 OneDirect Open Data
 
-Clean, machine-readable Macau bus and LRT reference data. Updated 2026-12-11.
+<p align="center">
+  <img src="./assets/readme/open-data-banner.svg" alt="OneDirect Open Data bus and LRT data banner" width="100%" />
+</p>
 
-This package contains route identity, directions, stop sequences, stop coordinates,
-route geometry, bus service periods, and LRT timetable departures. It excludes
-accounts, personal data, credentials, internal service settings, mock ETA records,
-live vehicle positions, and source-capture metadata.
+<p align="right">
+  <strong>繁體中文</strong>
+</p>
 
-## Dataset totals
+<p><kbd>91 Bus Routes</kbd>
+<kbd>597 Bus Stops</kbd>
+<kbd>3 LRT Lines</kbd>
+<kbd>14220 Departures</kbd>
+<kbd>UTF-8 JSON</kbd>
+<kbd>Apache-2.0</kbd></p>
 
-| Dataset | Rows |
-| --- | ---: |
+> **可直接重用的澳門巴士及輕軌公開資料。**
+>
+> 本資料集只收錄適合公開分享的路線、站點、站序、班距、線形及班次資料。所有檔案均有獨立說明，修正資料會直接覆蓋錯誤內容，不會同時保留舊錯誤版本。
+
+## 📊 資料集狀態
+
+| 項目 | 狀態 |
+| --- | --- |
+| Version | `2026.12.11` |
+| Last updated | 2026-12-11 |
+| Format | UTF-8 JSON |
+| License | Apache License 2.0 |
+| Coordinate system | WGS 84 |
 | Bus routes | 91 |
 | Bus directions | 112 |
 | Bus platform stops | 597 |
 | Bus route-stop rows | 2840 |
 | Bus schedule rows | 563 |
-| Bus route geometries | 112 |
+| Bus geometries | 112 |
 | LRT lines | 3 |
 | LRT stations | 15 |
-| LRT line-stop rows | 17 |
-| LRT line geometries | 3 |
-| LRT timetable station files | 15 |
+| LRT timetable files | 15 |
 | LRT timetable rows | 14220 |
+| Latest verification | Passed |
+| Sensitive-data matches | 0 |
 
-## Files
+## 🧭 目錄
 
-| File | Purpose |
+- [資料用途](#purpose)
+- [資料範圍](#coverage)
+- [快速開始](#quick-start)
+- [資料關聯](#relationships)
+- [修正與覆蓋](#corrections)
+- [公開資料過濾規則](#security)
+- [驗證](#verification)
+- [目錄結構](#structure)
+- [檔案文件索引](#documentation)
+- [維護流程](#maintenance)
+- [License](#license)
+
+<a id="purpose"></a>
+
+## 🌐 資料用途
+
+此 repository 提供應用程式、地圖、搜尋、路線詳情及班次查詢所需的公開交通資料。資料不使用虛構 Mock route、Mock ETA、實時車輛位置、帳戶資料或內部服務設定。
+
+| 使用場景 | 對應資料 |
 | --- | --- |
-| [bus/routes.json](bus/routes.json) | Bus route names, route type, and direction summaries |
-| [bus/stops.json](bus/stops.json) | Platform-level bus stop IDs, parent IDs, names, coordinates, and route membership |
-| [bus/route-stops.json](bus/route-stops.json) | Ordered stops for every bus direction |
-| [bus/schedules.json](bus/schedules.json) | Route-level service periods, operating windows, and frequency bands |
-| [bus/route-geometries.json](bus/route-geometries.json) | One GeoJSON LineString for every current bus route direction |
-| [lrt/lines.json](lrt/lines.json) | LRT line identity, names, color, and station count |
-| [lrt/stations.json](lrt/stations.json) | LRT station names, coordinates, and line membership |
-| [lrt/line-stops.json](lrt/line-stops.json) | Source-ordered LRT station sequence |
-| [lrt/line-geometries.json](lrt/line-geometries.json) | LRT GeoJSON LineString geometries |
-| [lrt/timetables/index.json](lrt/timetables/index.json) | Timetable metadata and links to every station file |
-| [lrt/timetables/by-station/](lrt/timetables/by-station/) | One exact timetable JSON per LRT station |
-| [manifest.json](manifest.json) | Counts, source fingerprints, output checksums, and release metadata |
-| [CHANGELOG.md](CHANGELOG.md) | Corrections and exclusions applied to the release |
-| [verification.json](verification.json) | Latest automated validation result |
-| [verify.mjs](verify.mjs) | Reproducible release validation |
-| [LICENSE](LICENSE) | Apache License 2.0 for the compiled dataset |
+| 路線搜尋與詳情 | `bus/routes.json`、`lrt/lines.json` |
+| 站點及地圖顯示 | `bus/stops.json`、`lrt/stations.json` |
+| 路線站序 | `bus/route-stops.json`、`lrt/line-stops.json` |
+| 班距及服務時段 | `bus/schedules.json` |
+| 路線繪製 | `bus/route-geometries.json`、`lrt/line-geometries.json` |
+| 單站班次查詢 | `lrt/timetables/by-station/` |
 
-## Relationships
+<a id="coverage"></a>
 
-| Relationship | Key |
-| --- | --- |
-| Bus route to route-stop | `routeId + directionIndex` |
-| Bus route-stop to stop | `stopId` |
-| Bus stop to route | `routeIds[]` |
-| Bus route to schedule | `routeId` |
-| Bus route to geometry | `routeId + directionIndex` |
-| LRT line to line-stop | `lineId` |
-| LRT line-stop to station | `stopId` |
-| LRT timetable to station | `lineId + stationId + directionIndex` |
+## 📦 資料範圍
 
-## Field notes
+| 模組 | 內容 | 文件 |
+| --- | --- | --- |
+| Bus | 91 routes、112 directions、597 platform stops | [Bus README](./bus/README.md) |
+| LRT | 3 lines、15 stations、14220 departures | [LRT README](./lrt/README.md) |
+| Manifest | 筆數、來源 fingerprint、輸出 checksum | [Manifest README](./manifest.README.md) |
+| Verification | 結構、關聯及敏感資料掃描結果 | [Verification README](./verification.README.md) |
 
-- Bus `stopId` values are platform- or berth-level identifiers. `parentStopId` identifies the shared station.
-- Bus schedules are route-level because the corrected source does not attach every frequency band to a direction.
-- Bus geometry coordinates use GeoJSON order: longitude, latitude.
-- Stop coordinates use named latitude and longitude fields.
-- LRT timetable directions use the source direction index: `0` or `1`.
-- LRT service types are `mon_thu`, `friday`, and `sat_sun`.
-- LRT `departureSeconds` counts from the start of the service day. Times from midnight to the end of the service day may use an extended clock such as `24:15`.
-- LRT line-stop rows preserve the source station order. No reverse direction is inferred.
-- Each LRT station timetable is stored in `lrt/timetables/by-station/<stationId>.json`. Stations shared by multiple lines contain rows for every serving line.
+<a id="quick-start"></a>
 
-## Field dictionary
+## 🚀 Quick Start
 
-| File | Field | Type | Description |
-| --- | --- | --- | --- |
-| `bus/routes.json` | `routeId` | string | Public bus route number |
-| | `nameZh` | string | Chinese route name and endpoints |
-| | `routeType` | string | `2-way` or `circular` |
-| | `directionCount` | integer | Number of available directions |
-| | `directions` | array | Direction index, name, endpoints, and stop count |
-| `bus/stops.json` | `stopId` | string | Platform or berth identifier |
-| | `parentStopId` | string | Shared parent-station identifier |
-| | `nameZh` | string | Chinese stop name |
-| | `coordinates` | object | WGS 84 latitude and longitude |
-| | `routeIds` | string[] | Bus routes serving the platform |
-| `bus/route-stops.json` | `routeId` | string | Route that visits the stop |
-| | `directionIndex` | integer | Direction containing the stop |
-| | `sequence` | integer | One-based stop order |
-| | `stopId` | string | Platform served at this sequence position |
-| | `stopNameZh` | string | Source stop name at this sequence position |
-| `bus/schedules.json` | `scheduleId` | string | Stable route-level schedule row ID |
-| | `servicePeriod` | string | Source service-day description |
-| | `start` / `end` | string or null | Service-window clock values |
-| | `startMinutes` / `endMinutes` | integer or null | Service-window values counted from midnight |
-| | `minFrequencyMinutes` / `maxFrequencyMinutes` | integer or null | Published headway range |
-| | `noService` | boolean | Whether the service period is explicitly suspended |
-| `bus/route-geometries.json` | `routeId` / `directionIndex` | string / integer | Route-direction pair |
-| | `geometry` | GeoJSON LineString | Longitude-latitude path |
-| `lrt/lines.json` | `lineId` | string | LRT line identifier |
-| | `nameZh` / `nameEn` | string | Line names |
-| | `color` | string | Published line color |
-| | `stationCount` | integer | Number of source-ordered stations |
-| `lrt/stations.json` | `stopId` | string | LRT station identifier |
-| | `nameZh` / `nameEn` / `namePt` | string | Station names |
-| | `coordinates` | object | WGS 84 latitude and longitude |
-| | `lineIds` | string[] | LRT lines serving the station |
-| `lrt/line-stops.json` | `lineId` / `stopId` | string | Line-to-station relationship |
-| | `sequence` | integer | Source station order |
-| `lrt/line-geometries.json` | `lineId` | string | LRT line identifier |
-| | `geometry` | GeoJSON LineString | Longitude-latitude path |
-| `lrt/timetables/index.json` | `edition` | string | Published timetable edition |
-| | `serviceTypes` | string[] | Available day-type values |
-| | `stationCount` | integer | Number of station files |
-| | `rowCount` | integer | Total departures across station files |
-| | `stations` | array | Station metadata, row count, lines, and relative file path |
-| `lrt/timetables/by-station/<stationId>.json` | `stationId` | string | Station that owns the file |
-| | `nameZh` / `nameEn` | string | Station names |
-| | `lineIds` | string[] | LRT lines represented in the station file |
-| | `rowCount` | integer | Number of departures in this station file |
-| | `lineId` / `stationId` | string | Timetable line and station |
-| | `directionIndex` | integer | Timetable direction, `0` or `1` |
-| | `serviceType` | string | `mon_thu`, `friday`, or `sat_sun` |
-| | `departureSeconds` | integer | Seconds from the start of the service day |
-| | `departureTime` | string | Extended clock time, including values such as `24:15` |
-| | `serviceDayOffset` | integer | Whole service days after the nominal start day |
-| | `secondsAfterMidnight` | integer | Seconds after the most recent midnight |
-
-## Usage example
+### 查詢一條巴士路線
 
 ```js
 import routes from "./bus/routes.json" with { type: "json" };
-import stops from "./bus/stops.json" with { type: "json" };
 import routeStops from "./bus/route-stops.json" with { type: "json" };
+import stops from "./bus/stops.json" with { type: "json" };
 
+const routeId = "1";
+const directionIndex = 0;
+const route = routes.find((item) => item.routeId === routeId);
 const stopsById = new Map(stops.map((stop) => [stop.stopId, stop]));
+
 const orderedStops = routeStops
-  .filter((row) => row.routeId === "1" && row.directionIndex === 0)
+  .filter((row) => row.routeId === routeId && row.directionIndex === directionIndex)
   .sort((left, right) => left.sequence - right.sequence)
-  .map((row) => ({ ...row, stop: stopsById.get(row.stopId) }));
+  .map((row) => stopsById.get(row.stopId));
 ```
 
-## Sources and update dates
+### 查詢一個 LRT 站的班次
 
-- Bus route, stop, and frequency data: corrected OneDirect transit catalog, snapshot committed 2026-11-29.
-- LRT line and station catalogs: current project public catalogs, release date 2026-12-11.
-- LRT timetable: published operator timetable edition 2026-09.
+```js
+import timetableIndex from "./lrt/timetables/index.json" with { type: "json" };
 
-The source fingerprints in `manifest.json` identify the exact inputs used to build this release. Route and timetable facts are provided for public information and reuse. The compiled dataset is licensed under Apache-2.0; users should retain attribution and confirm any additional upstream operator requirements before redistribution.
+const station = timetableIndex.stations.find(
+  (item) => item.stationId === "Airport",
+);
+const timetable = await import(
+  `./lrt/timetables/${station.file}`,
+  { with: { type: "json" } }
+);
+```
 
-## Verification
+每個 station 使用自己的 JSON，不需要一次載入全部 14220 筆班次。
 
-Run:
+<a id="relationships"></a>
+
+## 🔗 資料關聯
+
+```mermaid
+erDiagram
+    BUS_ROUTE ||--o{ BUS_ROUTE_STOP : contains
+    BUS_STOP ||--o{ BUS_ROUTE_STOP : appears_in
+    BUS_ROUTE ||--o{ BUS_SCHEDULE : operates
+    BUS_ROUTE ||--o{ BUS_GEOMETRY : maps
+    LRT_LINE ||--o{ LRT_LINE_STOP : contains
+    LRT_STATION ||--o{ LRT_LINE_STOP : appears_in
+    LRT_STATION ||--o{ LRT_TIMETABLE : owns
+    LRT_LINE ||--o{ LRT_GEOMETRY : maps
+```
+
+| 關聯 | 鍵值 |
+| --- | --- |
+| Bus route → stop sequence | `routeId + directionIndex` |
+| Bus route-stop → stop | `stopId` |
+| Bus route → schedule | `routeId` |
+| Bus route → geometry | `routeId + directionIndex` |
+| LRT line → line-stop | `lineId` |
+| LRT line-stop → station | `stopId` |
+| LRT station → timetable | `stationId` |
+
+<a id="corrections"></a>
+
+## ✅ 修正與覆蓋
+
+錯誤資料已在輸出檔直接覆蓋，不會保留在新資料集中。
+
+| 資料 | 處理 |
+| --- | --- |
+| Bus 6A | 以 M147 山頂醫院總站取代表現錯誤的 M150／M145/2 組合，輸出 41 站方向。 |
+| Bus 6B | 路線名改為「凱泉灣 - 山頂醫院」，醫院段改用 M150 及 M145/1，輸出 24 站方向。 |
+| Bus MT2 | 目的地改為澳門機場，服務時段更新為 06:50–23:40。 |
+| Bus 25AX | 由雙向路線修正為循環線，並移除失效反向 geometry。 |
+| Bus 36 | 從現行修正 catalog 移除，不保留錯誤或過時路線。 |
+| Platform IDs | 共用 parent stop ID 解析為實際 platform／berth ID。 |
+| LRT timetable | 移除 sourceImage 及抓取流程欄位，保留 14,220 筆公開班次。 |
+
+完整記錄見 [CHANGELOG.md](./CHANGELOG.md) 及其 [檔案 README](./CHANGELOG.README.md)。
+
+<a id="security"></a>
+
+## 🔒 公開資料過濾規則
+
+| 類別 | 規則 |
+| --- | --- |
+| Personal data | 不收錄帳戶、聯絡資料或內部人員資料。 |
+| Credentials | 不收錄 API key、token、cookie、password 或簽名資料。 |
+| Infrastructure | 不收錄內部 URL、server 設定、endpoint、header 或環境變數。 |
+| Capture metadata | 不收錄圖片來源、抓取頁面或內部處理流程。 |
+| Non-public transit data | 不收錄實時車輛位置、私人 ETA 或未授權資料。 |
+| Error retention | 錯誤欄位直接修正，不把原錯誤資料另存於 release。 |
+
+執行：
 
 ```bash
 node verify.mjs
 ```
 
-The verifier checks JSON syntax, identifier uniqueness, cross-file references, coordinate ranges, geometry direction membership, timetable values, checksums, and release-file sensitive-data patterns. Its result is written to `verification.json`.
+驗證結果會寫入 `verification.json`。
+
+<a id="verification"></a>
+
+## 🧪 驗證
+
+| 檢查 | 結果 |
+| --- | ---: |
+| JSON parse | Passed |
+| Bus route-stop references | 2840 |
+| Bus route-direction coverage | 112 |
+| Bus geometry pairs | 112 |
+| LRT station files | 15 |
+| LRT timetable rows | 14220 |
+| Missing or duplicate timetable rows | 0 |
+| Companion README files | 33 |
+| Local documentation links | 274 |
+| Sensitive-data matches | 0 |
+
+<a id="structure"></a>
+
+## 🏗️ 目錄結構
+
+```text
+open-data/
+├── bus/
+│   ├── README.md
+│   ├── routes.json
+│   ├── routes.README.md
+│   ├── stops.json
+│   ├── stops.README.md
+│   ├── route-stops.json
+│   ├── route-stops.README.md
+│   ├── schedules.json
+│   ├── schedules.README.md
+│   ├── route-geometries.json
+│   └── route-geometries.README.md
+├── lrt/
+│   ├── README.md
+│   ├── lines.json
+│   ├── stations.json
+│   ├── line-stops.json
+│   ├── line-geometries.json
+│   └── timetables/
+│       ├── README.md
+│       ├── index.json
+│       ├── index.README.md
+│       └── by-station/
+│           ├── README.md
+│           ├── Airport.json
+│           ├── Airport.README.md
+│           └── ...
+├── assets/readme/
+├── AGENTS.md
+├── CHANGELOG.md
+├── manifest.json
+├── verification.json
+├── verify.mjs
+├── README.md
+└── LICENSE
+```
+
+<a id="documentation"></a>
+
+## 📚 文件索引
+
+### 目錄文件
+
+| 文件 | 用途 |
+| --- | --- |
+| [Bus](./bus/README.md) | 巴士 routes、stops、站序、班距及 geometry |
+| [LRT](./lrt/README.md) | LRT lines、stations、站序及 geometry |
+| [LRT timetables](./lrt/timetables/README.md) | 班次索引、service types 及時間規則 |
+| [Station timetable files](./lrt/timetables/by-station/README.md) | 15 個 station JSON 的完整索引 |
+| [README assets](./assets/readme/README.md) | 本地 SVG banner 及檔案說明 |
+
+### Repository 文件
+
+| 文件 | 說明文件 |
+| --- | --- |
+| [CHANGELOG.md](./CHANGELOG.md) | [CHANGELOG.README.md](./CHANGELOG.README.md) |
+| [manifest.json](./manifest.json) | [manifest.README.md](./manifest.README.md) |
+| [verification.json](./verification.json) | [verification.README.md](./verification.README.md) |
+| [verify.mjs](./verify.mjs) | [verify.README.md](./verify.README.md) |
+| [LICENSE](./LICENSE) | [LICENSE.README.md](./LICENSE.README.md) |
+| [AGENTS.md](./AGENTS.md) | 自包含的開發與安全規則 |
+
+所有 data／config／verification 檔案均有同名 `.README.md` 文件。每個 station JSON 亦有自己的 README。
+
+<a id="maintenance"></a>
+
+## 🤝 維護流程
+
+1. 只從已確認可公開的來源讀取資料。
+2. 修正錯誤後直接覆蓋輸出，不建立第二份錯誤資料。
+3. 同步更新 JSON、manifest checksums、相關 README 及 CHANGELOG。
+4. LRT timetable 保持一站一檔，不重新合併為單一大檔。
+5. 執行 `node verify.mjs`。
+6. 確認受保護來源目錄沒有修改。
+7. 提交前檢查所有 README 連結。
+
+<a id="license"></a>
+
+## 📄 License
+
+Apache License 2.0，詳見 [LICENSE](./LICENSE)。
+
+Copyright 2026 OneDirect contributors.
+
+---
+
+<p align="center"><a href="#">Back to top</a></p>

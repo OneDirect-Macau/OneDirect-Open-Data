@@ -25,5 +25,8 @@
 - Stable platform-level stop relationships through `parentStopId`.
 - Extended-clock fields for LRT departures after midnight.
 - Split all 14,220 LRT timetable rows into 15 station files and removed the monolithic timetable JSON.
+- Reworked the main README to follow the OneDirect Open Source status, navigation, usage, security, verification, and license structure.
+- Added directory documentation plus a companion README for every data, configuration, verification, and banner file, including all 15 station timetables.
+- Added offline SVG documentation banners.
 - Source fingerprints and output checksums in `manifest.json`.
 - Automated structural and sensitive-data verification in `verify.mjs`.

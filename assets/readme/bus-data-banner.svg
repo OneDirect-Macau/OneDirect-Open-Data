@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-labelledby="title desc">
+  <title id="title">OneDirect Bus Data</title>
+  <desc id="desc">Bus route, stop, schedule, and road geometry datasets.</desc>
+  <rect width="1600" height="300" rx="26" fill="#233B50"/>
+  <path d="M0 240 C280 120 470 286 720 170 S1120 80 1600 224 V300 H0Z" fill="#336B87" opacity=".55"/>
+  <path d="M80 220 C250 108 428 244 618 156 S986 82 1150 166 S1400 236 1530 106" fill="none" stroke="#F7C85B" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#FFFFFF" stroke="#233B50" stroke-width="5">
+    <circle cx="210" cy="170" r="11"/>
+    <circle cx="470" cy="202" r="11"/>
+    <circle cx="748" cy="130" r="11"/>
+    <circle cx="1078" cy="136" r="11"/>
+    <circle cx="1372" cy="184" r="11"/>
+  </g>
+  <g font-family="Noto Sans TC, Helvetica Neue, Arial, sans-serif">
+    <text x="78" y="92" fill="#FFFFFF" font-size="54" font-weight="800">🚌 Bus Data</text>
+    <text x="80" y="136" fill="#C8E6F2" font-size="23">91 routes · 112 directions · 597 platform stops</text>
+    <text x="80" y="260" fill="#FFFFFF" font-size="19" font-weight="700">ROUTES  /  STOPS  /  SEQUENCES  /  SCHEDULES  /  GEOMETRY</text>
+  </g>
+</svg>

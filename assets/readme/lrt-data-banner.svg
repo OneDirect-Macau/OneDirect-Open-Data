@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-labelledby="title desc">
+  <title id="title">OneDirect LRT Data</title>
+  <desc id="desc">Light rail lines, stations, geometry, and station timetable files.</desc>
+  <rect width="1600" height="300" rx="26" fill="#233B50"/>
+  <path d="M0 222 C250 126 468 256 704 170 S1080 92 1286 166 S1438 222 1600 112 V300 H0Z" fill="#336B87" opacity=".5"/>
+  <path d="M90 220 C300 220 330 86 540 86 S804 220 1000 220 S1280 92 1510 92" fill="none" stroke="#84C44A" stroke-width="11" stroke-linecap="round"/>
+  <path d="M90 244 C310 244 350 126 560 126 S832 244 1028 244 S1300 126 1510 126" fill="none" stroke="#BD283B" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+  <g fill="#FFFFFF" stroke="#233B50" stroke-width="4">
+    <circle cx="180" cy="220" r="10"/>
+    <circle cx="420" cy="141" r="10"/>
+    <circle cx="700" cy="184" r="10"/>
+    <circle cx="1000" cy="220" r="10"/>
+    <circle cx="1274" cy="135" r="10"/>
+    <circle cx="1460" cy="103" r="10"/>
+  </g>
+  <g font-family="Noto Sans TC, Helvetica Neue, Arial, sans-serif">
+    <text x="78" y="92" fill="#FFFFFF" font-size="54" font-weight="800">🚈 LRT Data</text>
+    <text x="80" y="136" fill="#C8E6F2" font-size="23">3 lines · 15 stations · 14,220 timetable departures</text>
+    <text x="80" y="260" fill="#FFFFFF" font-size="19" font-weight="700">LINES  /  STATIONS  /  GEOMETRY  /  PER-STATION TIMETABLES</text>
+  </g>
+</svg>

@@ -3,12 +3,15 @@
   "checkedAt": "2026-12-11",
   "errors": [],
   "checks": {
+    "companionReadmes": 33,
+    "documentationFiles": 41,
+    "documentationLinks": 274,
     "busRouteStopReferences": 2840,
     "busRouteDirectionsCovered": 112,
     "busGeometryPairs": 112,
     "lrtTimetableRows": 14220,
     "lrtTimetableStations": 15,
-    "sensitiveFilesScanned": 29
+    "sensitiveFilesScanned": 71
   },
   "counts": {
     "busRoutes": 91,
@@ -25,7 +28,7 @@
     "lrtTimetableStationFiles": 15
   },
   "sensitiveScan": {
-    "filesScanned": 29,
+    "filesScanned": 71,
     "activeSecretPatterns": [
       "email address",
       "web URL",
@@ -36,6 +39,6 @@
       "private key block"
     ],
     "matches": 0,
-    "note": "LICENSE is excluded because the Apache-2.0 license text contains its standard public URL."
+    "note": "LICENSE is excluded because the Apache-2.0 license text contains its standard public URL. The standard SVG XML namespace is not treated as an application URL."
   }
 }
