@@ -1,9 +1,5 @@
 <p align="right"><a href="./README.md"><strong>繁體中文</strong></a> · <a href="./README.en.md">English (UK)</a></p>
 
-> **語言原則：** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules.
-
-# 🚍 OneDirect Open Data
-
 <p align="center">
   <img src="./assets/readme/open-data-banner.png" alt="OneDirect Open Data bus and LRT data banner" width="100%" />
 </p>

@@ -4,10 +4,6 @@
   <img src="./assets/readme/open-data-banner.png" alt="OneDirect Open Data bus and LRT data banner" width="100%" />
 </p>
 
-# 🚍 OneDirect Open Data
-
-> **English (UK) is the authoritative version.** The Traditional Chinese translation is maintained with the same scope, figures, corrections, and safety rules.
-
 <p><kbd>91 Bus Routes</kbd> <kbd>597 Bus Stops</kbd> <kbd>3 LRT Lines</kbd> <kbd>14220 Departures</kbd> <kbd>UTF-8 JSON</kbd> <kbd>Apache-2.0</kbd></p>
 
 > Reusable public reference data for Macau buses and light rail. Every dataset has its own README. Incorrect records are overwritten with corrected values; obsolete records are not retained in parallel.
