@@ -1,99 +1,74 @@
-# 🛣️ Bus Route Stops
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">Bus Data</a></p>
+# 🛣️ 巴士路線站序 | Bus Route Stops
 
-<p><kbd>JSON</kbd>
-<kbd>2840 Rows</kbd>
-<kbd>Ordered</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **每個巴士方向的一站一列有序站序。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-建立 route detail、方向站序、ETA target ordering 及 geometry waypoints。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 2840 |
-| Directions | 112 |
-| Sequence | 1-based |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [route-stops.json](route-stops.json) |
+| 檔案 | [route-stops.json](route-stops.json) |
 | Root type | Array of route-stop rows |
 | Primary key | `routeId + directionIndex + sequence` |
+| Rows | 2840 |
+
+**用途：** 提供每個巴士方向的一站一列有序站序。
 
 | 欄位 | 類型 | 說明 |
+| --- | --- | --- |
+| routeId | string | 路線 ID |
+| directionIndex | integer | 方向索引 |
+| directionName | string | Forward 或 Backward |
+| sequence | integer | 由 1 開始的站序 |
+| stopId | string | Platform ID |
+| stopNameZh | string | 公開中文站名 |
+
+**來源：** 由修正後的 route direction arrays 展開。
+
+**修正／覆蓋：** 6A、6B 醫院段及 platform suffix 均使用修正資料。
+
+
+
+**驗證：** 驗證全部 stop references 及 route-direction 的連續 sequence。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [route-stops.json](route-stops.json) |
+| Root type | Array of route-stop rows |
+| Primary key | `routeId + directionIndex + sequence` |
+| Rows | 2840 |
+
+**Purpose:** Provides ordered, one-stop-per-row sequences for every bus direction.
+
+| Field | Type | Description |
 | --- | --- | --- |
 | routeId | string | Route ID |
 | directionIndex | integer | Direction index |
 | directionName | string | Forward or Backward |
-| sequence | integer | One-based station order |
+| sequence | integer | One-based stop order |
 | stopId | string | Platform ID |
-| stopNameZh | string | Public stop name |
+| stopNameZh | string | Public Chinese stop name |
 
-<a id="relationships"></a>
+**Source:** Expanded from the corrected route-direction arrays.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| stopId | stops |
-| routeId + directionIndex | geometries |
+**Corrections / overrides:** Routes 6A and 6B use the corrected hospital sequences, and platform suffixes use corrected values.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies all stop references and contiguous route-direction sequences.
 
-由修正後 route directions 展開。
+## 📄 Licence
 
-6A、6B 醫院段及所有 platform suffix 均使用修正值。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const routeStops = rows.filter(
-  (row) => row.routeId === "1" && row.directionIndex === 0,
-).sort((left, right) => left.sequence - right.sequence);
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-2840 個 references 全部有效，每個 route-direction 的 sequence 連續。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

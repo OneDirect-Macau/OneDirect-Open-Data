@@ -3,15 +3,17 @@
   "checkedAt": "2026-12-11",
   "errors": [],
   "checks": {
-    "companionReadmes": 33,
-    "documentationFiles": 41,
-    "documentationLinks": 274,
+    "companionReadmes": 35,
+    "documentationFiles": 48,
+    "documentationLinks": 319,
+    "bilingualCompanionReadmes": 35,
+    "majorReadmePairs": 5,
     "busRouteStopReferences": 2840,
     "busRouteDirectionsCovered": 112,
     "busGeometryPairs": 112,
     "lrtTimetableRows": 14220,
     "lrtTimetableStations": 15,
-    "sensitiveFilesScanned": 71
+    "sensitiveFilesScanned": 80
   },
   "counts": {
     "busRoutes": 91,
@@ -28,7 +30,7 @@
     "lrtTimetableStationFiles": 15
   },
   "sensitiveScan": {
-    "filesScanned": 71,
+    "filesScanned": 80,
     "activeSecretPatterns": [
       "email address",
       "web URL",

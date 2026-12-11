@@ -1,84 +1,68 @@
-# 📝 Changelog
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="README.md">專案首頁</a> · <a href="README.md">undefined</a></p>
+# 📝 修正記錄 | Changelog
 
-<p><kbd>Markdown</kbd>
-<kbd>Corrections</kbd>
-<kbd>Audit Trail</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **記錄本次 public release 的修正、覆蓋及排除項目。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-追蹤錯誤資料如何被修正，以及哪些不可公開內容已被過濾。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Updated | 2026-12-11 |
-| Correction groups | bus, LRT, security |
-| License | Apache-2.0 |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [CHANGELOG.md](CHANGELOG.md) |
+| 檔案 | [CHANGELOG.md](CHANGELOG.md) |
 | Root type | Markdown document |
 | Primary key | release date |
+| Rows | — |
+
+**用途：** 追蹤資料修正、覆蓋、分拆及不可公開內容的排除。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
-| Corrected or overwritten | section | Rows replaced with corrected values |
-| Sanitized or excluded | section | Removed metadata and non-public content |
-| Added | section | New structure and verification features |
+| Corrected or overwritten | section | 已覆蓋的錯誤資料 |
+| Sanitized or excluded | section | 已移除的敏感或內部資料 |
+| Added | section | 新增文件及驗證能力 |
+
+**來源：** 由本次 release 的修正及去敏化紀錄整理。
+
+**修正／覆蓋：** 本文件是 correction log，不包含原錯誤資料的平行副本。
 
 
 
-<a id="source"></a>
+**驗證：** 所列 counts 及修正與現行 release 一致。
 
-## 🗂️ 來源與修正
+<a id="en-gb"></a>
 
-由資料修正、分拆及去敏化紀錄整理。
+## English (UK)
 
-本文件就是 correction log。
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
 
-<a id="usage"></a>
+| Item | Value |
+| --- | --- |
+| File | [CHANGELOG.md](CHANGELOG.md) |
+| Root type | Markdown document |
+| Primary key | release date |
+| Rows | — |
 
-## 🚀 使用方式
+**Purpose:** Tracks corrections, overrides, timetable splitting, and removal of non-public content.
 
-閱讀 [CHANGELOG.md](./CHANGELOG.md) 後，可對照 manifest fingerprints 及 verification report。
+| Field | Type | Description |
+| --- | --- | --- |
+| Corrected or overwritten | section | Incorrect records replaced directly |
+| Sanitized or excluded | section | Sensitive or internal fields removed |
+| Added | section | New documentation and verification capabilities |
 
-<a id="verification"></a>
+**Source:** Compiled from the correction and sanitisation work performed for this release.
 
-## ✅ 驗證與安全
+**Corrections / overrides:** This document is the correction log and does not retain a parallel copy of incorrect data.
 
-文件內列出的 counts 與現行 release 一致。
 
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](verification.json)。
 
-<a id="license"></a>
+**Verification:** Listed counts and corrections match the current release.
 
-## 📄 License
+## 📄 Licence
 
-Apache-2.0，詳見 [LICENSE](LICENSE).
+Apache-2.0. See [LICENSE](LICENSE).
 
 ---
 

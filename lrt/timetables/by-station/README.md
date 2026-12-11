@@ -1,3 +1,14 @@
+<p align="right"><a href="./README.md"><strong>繁體中文</strong></a> · <a href="./README.en.md">English (UK)</a></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/readme/onedirect-logo-dark.png" />
+    <img src="../../../assets/readme/onedirect-logo-light.png" alt="OneDirect logo" width="132" />
+  </picture>
+</p>
+
+> **語言原則：** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules.
+
 # 🚉 Station Timetables
 
 <p align="right"><strong>繁體中文</strong> · <a href="../../../README.md">專案首頁</a> · <a href="../../README.md">LRT Data</a> · <a href="../README.md">Timetables</a></p>

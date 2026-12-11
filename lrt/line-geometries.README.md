@@ -1,92 +1,66 @@
-# 🛤️ LRT Line Geometries
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">LRT Data</a></p>
+# 🛤️ 輕軌路線線形 | LRT Line Geometries
 
-<p><kbd>JSON</kbd>
-<kbd>3 Lines</kbd>
-<kbd>GeoJSON</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **每條 LRT line 的 GeoJSON LineString。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-地圖繪製完整 LRT line path。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 3 |
-| Geometry | LineString |
-| Key | `lineId` |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [line-geometries.json](line-geometries.json) |
+| 檔案 | [line-geometries.json](line-geometries.json) |
 | Root type | Array of geometry records |
 | Primary key | `lineId` |
+| Rows | 3 |
+
+**用途：** 提供每條 LRT line 的 GeoJSON LineString。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
 | lineId | string | LRT line ID |
+| geometry | GeoJSON LineString | 路線線形 |
+
+**來源：** 由現行 LRT line catalogue 產生。
+
+**修正／覆蓋：** 保留來源 geometry，沒有人工插值。
+
+
+
+**驗證：** 驗證每條 line 均有一個有效 LineString。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [line-geometries.json](line-geometries.json) |
+| Root type | Array of geometry records |
+| Primary key | `lineId` |
+| Rows | 3 |
+
+**Purpose:** Provides a GeoJSON LineString for every LRT line.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| lineId | string | LRT line ID |
 | geometry | GeoJSON LineString | Line path |
 
-<a id="relationships"></a>
+**Source:** Generated from the current LRT line catalogue.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| lineId | lines |
+**Corrections / overrides:** Source geometry is retained without manual interpolation.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies that every line has one valid LineString.
 
-由現行 LRT line catalog 產生。
+## 📄 Licence
 
-保留 source geometry，不做人工插值。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const hengqinGeometry = geometries.find((item) => item.lineId === "hengqin");
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-驗證每條 line 均有一個 LineString，coordinates 均在合法 WGS 84 range。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

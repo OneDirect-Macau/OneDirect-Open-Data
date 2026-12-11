@@ -1,97 +1,86 @@
-# 🧭 Bus Routes
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">Bus Data</a></p>
+# 🧭 巴士路線 | Bus Routes
 
-<p><kbd>JSON</kbd>
-<kbd>91 Routes</kbd>
-<kbd>Public IDs</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **巴士路線名稱、循環／雙向類型及方向摘要。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-搜尋路線及取得 route direction summary。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 91 |
-| Directions | 112 |
-| Mode | bus |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [routes.json](routes.json) |
+| 檔案 | [routes.json](routes.json) |
 | Root type | Array of route objects |
 | Primary key | `routeId` |
+| Rows | 91 |
+
+**用途：** 提供路線搜尋、循環／雙向類型及方向摘要。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
-| routeId | string | Public route number |
-| nameZh | string | Chinese route name and endpoints |
-| mode | string | Fixed value bus |
-| routeType | string | 2-way or circular |
-| directionCount | integer | Number of directions |
-| directions | array | Direction index, name, origin, destination, stop count |
+| routeId | string | 公開路線編號 |
+| nameZh | string | 中文路線名稱及起終點 |
+| mode | string | 固定為 bus |
+| routeType | string | 2-way 或 circular |
+| directionCount | integer | 方向數 |
+| directions | array | 方向索引、名稱、起點、終點及站數 |
 
-<a id="relationships"></a>
+**來源：** 由修正後的 OneDirect transit catalogue 產生，快照日期為 2026-11-29。
 
-## 🔗 關聯
+**修正／覆蓋：** 6A、6B、MT2 及 25AX 的錯誤資料已直接覆蓋，過時路線 36 已移除。
 
-| 關聯 | Key |
-| --- | --- |
-| routeId | route-stops, schedules, geometries |
-
-
-<a id="source"></a>
-
-## 🗂️ 來源與修正
-
-由修正後 OneDirect transit catalog 產生，snapshot 日期為 2026-11-29。
-
-已覆蓋 6A、6B、MT2、25AX 的錯誤 route metadata，並移除 obsolete route 36。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
+**使用方式：**
 
 ```js
 import routes from "./routes.json" with { type: "json" };
 const route = routes.find((item) => item.routeId === "MT2");
 ```
 
-<a id="verification"></a>
 
-## ✅ 驗證與安全
+**驗證：** 驗證 unique route IDs、direction counts 及 direction arrays 一致性。
 
-驗證 91 個 unique route IDs，direction count 與 direction array 一致。
+<a id="en-gb"></a>
 
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
+## English (UK)
 
-<a id="license"></a>
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
 
-## 📄 License
+| Item | Value |
+| --- | --- |
+| File | [routes.json](routes.json) |
+| Root type | Array of route objects |
+| Primary key | `routeId` |
+| Rows | 91 |
 
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+**Purpose:** Supports route search, circular/two-way classification, and direction summaries.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| routeId | string | Public route number |
+| nameZh | string | Chinese route name and endpoints |
+| mode | string | Fixed value bus |
+| routeType | string | 2-way or circular |
+| directionCount | integer | Number of directions |
+| directions | array | Direction index, name, origin, destination, and stop count |
+
+**Source:** Generated from the corrected OneDirect transit catalogue snapshot dated 29 November 2026.
+
+**Corrections / overrides:** Incorrect 6A, 6B, MT2, and 25AX records were overwritten directly; obsolete route 36 was removed.
+
+**Usage:**
+
+```js
+import routes from "./routes.json" with { type: "json" };
+const route = routes.find((item) => item.routeId === "MT2");
+```
+
+
+**Verification:** Verifies unique route IDs, direction counts, and direction-array consistency.
+
+## 📄 Licence
+
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

@@ -1,89 +1,80 @@
-# 🧪 Release Verifier
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="README.md">專案首頁</a> · <a href="README.md">undefined</a></p>
+# 🧪 Release Verifier | Release Verifier
 
-<p><kbd>Node.js 20+</kbd>
-<kbd>Zero Dependencies</kbd>
-<kbd>Checksums</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **檢查 JSON、跨檔 references、coordinates、timeline rows、checksums 及敏感資料。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-在任何 release 或 push 前提供 deterministic quality gate。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Command | `node verify.mjs` |
-| Runtime | Node.js 20+ |
-| Output | `verification.json` |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [verify.mjs](verify.mjs) |
+| 檔案 | [verify.mjs](verify.mjs) |
 | Root type | ES module |
 | Primary key | process exit code |
+| Rows | — |
+
+**用途：** 驗證 JSON、references、coordinates、timelines、checksums、README coverage 及敏感資料。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
-| Route checks | validation | IDs, directions, stops, geometries |
-| LRT checks | validation | Lines, stations, station timetable files |
-| Timetable checks | validation | Extended clock and unique rows |
-| Documentation checks | validation | Directory READMEs, companion READMEs, and local links |
-| Sensitive scan | validation | Active secret patterns outside .git |
-| Manifest checks | validation | SHA-256 and byte sizes |
+| Route checks | validation | Routes、stops 及 geometry |
+| LRT checks | validation | Lines、stations 及 station files |
+| Documentation checks | validation | READMEs 及 local links |
+| Sensitive scan | validation | Active secret patterns |
 
+**來源：** 無 external dependencies 的本資料集專用 verifier。
 
+**修正／覆蓋：** 排除 .git metadata 及 SVG XML namespace，避免 false positives。
 
-<a id="source"></a>
-
-## 🗂️ 來源與修正
-
-針對本資料集 schema 編寫，無 external dependencies。
-
-Git metadata 已排除，避免正常 clone 的 .git 記錄造成 false positive。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
+**使用方式：**
 
 ```bash
 node verify.mjs
 ```
 
-<a id="verification"></a>
 
-## ✅ 驗證與安全
+**驗證：** Exit code 0 代表 passed；非零代表 failed。
 
-Exit code 0 代表 passed；非零代表 verification failed。
+<a id="en-gb"></a>
 
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](verification.json)。
+## English (UK)
 
-<a id="license"></a>
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
 
-## 📄 License
+| Item | Value |
+| --- | --- |
+| File | [verify.mjs](verify.mjs) |
+| Root type | ES module |
+| Primary key | process exit code |
+| Rows | — |
 
-Apache-2.0，詳見 [LICENSE](LICENSE).
+**Purpose:** Validates JSON, references, coordinates, timetables, checksums, README coverage, and sensitive data.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| Route checks | validation | Routes, stops, and geometry |
+| LRT checks | validation | Lines, stations, and station files |
+| Documentation checks | validation | READMEs and local links |
+| Sensitive scan | validation | Active secret patterns |
+
+**Source:** A dataset-specific verifier with no external dependencies.
+
+**Corrections / overrides:** Excludes .git metadata and the standard SVG XML namespace to avoid false positives.
+
+**Usage:**
+
+```bash
+node verify.mjs
+```
+
+
+**Verification:** Exit code 0 means passed; any non-zero exit code means failed.
+
+## 📄 Licence
+
+Apache-2.0. See [LICENSE](LICENSE).
 
 ---
 

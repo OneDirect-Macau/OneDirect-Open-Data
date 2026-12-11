@@ -1,87 +1,68 @@
-# 🖼️ LRT Data Banner
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../../README.md">專案首頁</a> · <a href="README.md">README assets</a></p>
+# 🖼️ LRT Data Banner | LRT Data Banner
 
-<p><kbd>SVG</kbd>
-<kbd>1600 px</kbd>
-<kbd>Offline</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **LRT README 使用的 line、station 及 timetable banner。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-提供 inline、offline 的 README visual identity，不依賴第三方圖片服務。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Format | SVG |
-| Width | 1600 px |
-| External dependencies | 0 |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [lrt-data-banner.svg](lrt-data-banner.svg) |
+| 檔案 | [lrt-data-banner.svg](lrt-data-banner.svg) |
 | Root type | SVG document |
 | Primary key | file name |
+| Rows | — |
+
+**用途：** 提供 offline、original 的 README visual identity，不依賴第三方圖片服務。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
-| viewBox | attribute | Responsive 1600-wide artwork |
-| title / desc | SVG metadata | Accessible title and description |
-| paths / circles | SVG shapes | Route and station illustration |
-| text | SVG text | Bilingual project identity |
+| Width | string | 1600 px |
+| Format | string | SVG |
+| External dependencies | integer | 0 |
+
+**來源：** 為本 repository 製作的 original vector artwork。
+
+**修正／覆蓋：** 不含 remote tracking、外部 font 或敏感 metadata。
 
 
 
-<a id="source"></a>
+**驗證：** 納入 asset inventory、README companion 及 sensitive-data scan。
 
-## 🗂️ 來源與修正
+<a id="en-gb"></a>
 
-為本 repository 設計的 original vector artwork。
+## English (UK)
 
-不包含 remote URL、外部 font、tracking 或敏感 metadata。
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
 
-<a id="usage"></a>
+| Item | Value |
+| --- | --- |
+| File | [lrt-data-banner.svg](lrt-data-banner.svg) |
+| Root type | SVG document |
+| Primary key | file name |
+| Rows | — |
 
-## 🚀 使用方式
+**Purpose:** Provides an offline, original README visual identity without third-party image services.
 
-```html
-<img src="./lrt-data-banner.svg" alt="LRT Data Banner" width="100%" />
-```
+| Field | Type | Description |
+| --- | --- | --- |
+| Width | string | 1600 px |
+| Format | string | SVG |
+| External dependencies | integer | 0 |
 
-<a id="verification"></a>
+**Source:** Original vector artwork created for this repository.
 
-## ✅ 驗證與安全
+**Corrections / overrides:** Contains no remote tracking, external font dependency, or sensitive metadata.
 
-SVG 可被 XML parser 讀取，沒有 external asset references。
 
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../../verification.json)。
 
-<a id="license"></a>
+**Verification:** Included in the asset inventory, README companion checks, and sensitive-data scan.
 
-## 📄 License
+## 📄 Licence
 
-Apache-2.0，詳見 [LICENSE](../../LICENSE).
+Apache-2.0. See [LICENSE](../../LICENSE).
 
 ---
 

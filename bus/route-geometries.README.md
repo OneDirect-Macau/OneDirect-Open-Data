@@ -1,95 +1,68 @@
-# 🗺️ Bus Route Geometries
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">Bus Data</a></p>
+# 🗺️ 巴士路線線形 | Bus Route Geometries
 
-<p><kbd>JSON</kbd>
-<kbd>112 LineStrings</kbd>
-<kbd>GeoJSON</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **每個現行巴士 route-direction 的 GeoJSON LineString。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-在地圖繪製貼合道路、橋樑及行車方向的路線線形。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 112 |
-| Geometry | LineString |
-| Coordinate order | longitude, latitude |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [route-geometries.json](route-geometries.json) |
+| 檔案 | [route-geometries.json](route-geometries.json) |
 | Root type | Array of geometry records |
 | Primary key | `routeId + directionIndex` |
+| Rows | 112 |
+
+**用途：** 提供每個現行 route-direction 的 GeoJSON LineString。
 
 | 欄位 | 類型 | 說明 |
+| --- | --- | --- |
+| routeId | string | 路線 ID |
+| directionIndex | integer | 方向索引 |
+| geometry | GeoJSON LineString | 路線線形 |
+
+**來源：** 使用現行 public route geometry catalogue。
+
+**修正／覆蓋：** 只保留有效 route-direction pair；25AX stale reverse 及 route 36 已排除。
+
+
+
+**驗證：** 驗證 pair coverage、GeoJSON type、coordinate order 及 WGS 84 ranges。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [route-geometries.json](route-geometries.json) |
+| Root type | Array of geometry records |
+| Primary key | `routeId + directionIndex` |
+| Rows | 112 |
+
+**Purpose:** Provides a GeoJSON LineString for every current route direction.
+
+| Field | Type | Description |
 | --- | --- | --- |
 | routeId | string | Route ID |
 | directionIndex | integer | Direction index |
 | geometry | GeoJSON LineString | Route path |
 
-<a id="relationships"></a>
+**Source:** Uses the current public route-geometry catalogue.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| routeId + directionIndex | routes and route-stops |
+**Corrections / overrides:** Only valid route-direction pairs remain; stale 25AX reverse geometry and route 36 were excluded.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies pair coverage, GeoJSON type, coordinate order, and WGS 84 ranges.
 
-使用現行 public route geometry catalog。
+## 📄 Licence
 
-只保留修正後 route-direction pairs；25AX stale reverse 及 route 36 已排除。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const geometry = geometries.find(
-  (item) => item.routeId === "1" && item.directionIndex === 0,
-);
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-112 個 pairs 與 route directions 完全一致，所有 coordinates 有效。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

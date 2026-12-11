@@ -1,3 +1,14 @@
+<p align="right"><a href="./README.md"><strong>繁體中文</strong></a> · <a href="./README.en.md">English (UK)</a></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/onedirect-logo-dark.png" />
+    <img src="./assets/readme/onedirect-logo-light.png" alt="OneDirect logo" width="132" />
+  </picture>
+</p>
+
+> **語言原則：** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules.
+
 # 🚍 OneDirect Open Data
 
 <p align="center">
@@ -197,8 +208,8 @@ node verify.mjs
 | LRT station files | 15 |
 | LRT timetable rows | 14220 |
 | Missing or duplicate timetable rows | 0 |
-| Companion README files | 33 |
-| Local documentation links | 274 |
+| Companion README files | 35 |
+| Local documentation links | 319 |
 | Sensitive-data matches | 0 |
 
 <a id="structure"></a>

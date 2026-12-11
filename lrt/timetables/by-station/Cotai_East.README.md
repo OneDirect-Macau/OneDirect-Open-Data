@@ -1,115 +1,86 @@
-# 🚉 路氹東 Station Timetable
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../../../README.md">專案首頁</a> · <a href="README.md">Station timetable index</a></p>
+# 🚉 路氹東 輕軌班次 | Cotai East LRT Timetable
 
-<p><kbd>Cotai_East</kbd>
-<kbd>Cotai East</kbd>
-<kbd>1024 Departures</kbd>
-<kbd>Edition 2026-09</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **Cotai East（路氹東）全部 LRT departures，服務 taipa。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-只載入 路氹東 的班次，供 station detail、next departure 及 service-day lookup。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Station ID | `Cotai_East` |
-| Chinese name | 路氹東 |
-| English name | Cotai East |
-| Lines | taipa |
-| Rows | 1024 |
-| Edition | 2026-09 |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [Cotai_East.json](Cotai_East.json) |
+| 檔案 | [Cotai_East.json](Cotai_East.json) |
 | Root type | Station timetable object |
 | Primary key | `lineId + directionIndex + serviceType + departureSeconds` |
+| Rows | 1024 |
+
+**用途：** 只載入 路氹東 的班次，服務 taipa。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
-| stationId | string | Owning station ID |
-| nameZh / nameEn | string | Station names |
-| edition | string | Published timetable edition |
-| serviceTypes | string[] | Available service types |
-| timeConvention | string | Service-day time convention |
-| lineIds | string[] | Lines represented in this file |
-| rowCount | integer | Number of departures |
+| stationId | string | 所屬 station ID |
+| nameZh / nameEn | string | 車站名稱 |
+| edition | string | 班次表版本 |
+| lineIds | string[] | 此檔包含的 LRT lines |
+| rowCount | integer | 班次筆數 |
 | rows | array | Departure rows |
-| lineId | string | LRT line ID |
-| stationId | string | Station ID |
-| directionIndex | integer | Direction 0 or 1 |
-| serviceType | string | mon_thu, friday, or sat_sun |
-| departureSeconds | integer | Seconds from the service-day start |
-| departureTime | string | Extended clock, including 24:xx values |
-| serviceDayOffset | integer | Whole days beyond the nominal service date |
-| secondsAfterMidnight | integer | Seconds after the most recent midnight |
 
-<a id="relationships"></a>
+**來源：** 由 2026-09 LRT timetable edition 分拆，車站資料對應公開 station catalogue。
 
-## 🔗 關聯
+**修正／覆蓋：** 只保留 1024 筆有效班次；移除 sourceImage 並補齊 extended-clock fields。
 
-| 關聯 | Key |
-| --- | --- |
-| stationId | LRT stations |
-| lineIds | LRT lines |
-| file | timetables index |
-
-
-<a id="source"></a>
-
-## 🗂️ 來源與修正
-
-由 2026-09 LRT timetable edition 分拆，station identity 對應公共 station catalog。
-
-只保留 1024 筆有效的 Cotai_East departures；移除 sourceImage；computed time fields 已補齊。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
+**使用方式：**
 
 ```js
 import timetable from "./Cotai_East.json" with { type: "json" };
-const mondayToThursday = timetable.rows.filter(
-  (row) => row.serviceType === "mon_thu",
-);
+const departures = timetable.rows.filter((row) => row.serviceType === "mon_thu");
 ```
 
-<a id="verification"></a>
 
-## ✅ 驗證與安全
+**驗證：** 驗證 1024 rows、station ID、line membership、extended clock 及 unique row keys。
 
-此檔必須有 1024 rows；station ID、line membership、service type、extended clock 及 unique row key 均納入檢查。
+<a id="en-gb"></a>
 
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../../../verification.json)。
+## English (UK)
 
-<a id="license"></a>
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
 
-## 📄 License
+| Item | Value |
+| --- | --- |
+| File | [Cotai_East.json](Cotai_East.json) |
+| Root type | Station timetable object |
+| Primary key | `lineId + directionIndex + serviceType + departureSeconds` |
+| Rows | 1024 |
 
-Apache-2.0，詳見 [LICENSE](../../../LICENSE).
+**Purpose:** Provides only the Cotai East departures for taipa.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| stationId | string | Owning station ID |
+| nameZh / nameEn | string | Station names |
+| edition | string | Timetable edition |
+| lineIds | string[] | LRT lines represented in this file |
+| rowCount | integer | Departure count |
+| rows | array | Departure rows |
+
+**Source:** Split from the 2026-09 LRT timetable edition; station identity follows the public station catalogue.
+
+**Corrections / overrides:** Only the 1024 valid departures are retained; source-image metadata was removed and extended-clock fields were completed.
+
+**Usage:**
+
+```js
+import timetable from "./Cotai_East.json" with { type: "json" };
+const departures = timetable.rows.filter((row) => row.serviceType === "mon_thu");
+```
+
+
+**Verification:** Verifies 1024 rows, station ID, line membership, extended clock values, and unique row keys.
+
+## 📄 Licence
+
+Apache-2.0. See [LICENSE](../../../LICENSE).
 
 ---
 

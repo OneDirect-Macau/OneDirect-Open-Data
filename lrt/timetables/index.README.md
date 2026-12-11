@@ -1,98 +1,70 @@
-# 🗂️ LRT Timetable Index
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../../README.md">專案首頁</a> · <a href="../README.md">LRT Data</a></p>
+# 🗂️ 輕軌班次索引 | LRT Timetable Index
 
-<p><kbd>JSON</kbd>
-<kbd>15 Station Files</kbd>
-<kbd>14220 Rows</kbd>
-<kbd>Edition 2026-09</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **索引 15 個 station timetable JSON、筆數、line membership 及檔案位置。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-避免載入全部班次；先讀 index，再按需載入單一 station。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Stations | 15 |
-| Rows | 14220 |
-| Edition | 2026-09 |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [index.json](index.json) |
+| 檔案 | [index.json](index.json) |
 | Root type | Index object |
 | Primary key | `stations[].stationId` |
+| Rows | 15 |
+
+**用途：** 索引 15 個 station timetable、筆數、line membership 及檔案位置。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
 | edition | string | Timetable edition |
-| serviceTypes | string[] | Available service types |
-| timeConvention | string | Service-day time definition |
-| stationCount / rowCount | integer | Aggregate counts |
-| stations | array | Station metadata and relative file path |
+| serviceTypes | string[] | Service-day types |
+| stationCount / rowCount | integer | 合計筆數 |
+| stations | array | Station metadata 及 relative file path |
 
-<a id="relationships"></a>
+**來源：** 由 2026-09 LRT timetable 分拆後建立。
 
-## 🔗 關聯
+**修正／覆蓋：** 移除 sourceImage，保留 14,220 筆班次並加入 computed time fields。
 
-| 關聯 | Key |
+
+
+**驗證：** 驗證 station entries、row totals 及 file references。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
 | --- | --- |
-| stations[].file | by-station JSON files |
-| stationId | LRT stations |
+| File | [index.json](index.json) |
+| Root type | Index object |
+| Primary key | `stations[].stationId` |
+| Rows | 15 |
+
+**Purpose:** Indexes the 15 station timetables, row counts, line membership, and file paths.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| edition | string | Timetable edition |
+| serviceTypes | string[] | Service-day types |
+| stationCount / rowCount | integer | Aggregate counts |
+| stations | array | Station metadata and relative file paths |
+
+**Source:** Created after splitting the September 2026 LRT timetable by station.
+
+**Corrections / overrides:** Source-image metadata was removed; all 14,220 departures and computed time fields were retained.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies station entries, row totals, and file references.
 
-由完整 2026-09 LRT timetable 分拆後建立。
+## 📄 Licence
 
-移除 sourceImage；加入 computed departureTime 及 extended-clock fields。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const station = index.stations.find((item) => item.stationId === "Lotus");
-const timetable = await import(`./${station.file}`, { with: { type: "json" } });
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-15 個 station entries 全部存在，rowCount 合計 14220。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../../LICENSE).
+Apache-2.0. See [LICENSE](../../LICENSE).
 
 ---
 

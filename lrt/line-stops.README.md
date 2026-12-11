@@ -1,96 +1,68 @@
-# ➡️ LRT Line Stops
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">LRT Data</a></p>
+# ➡️ 輕軌路線站序 | LRT Line Stops
 
-<p><kbd>JSON</kbd>
-<kbd>17 Rows</kbd>
-<kbd>Source Order</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **按 source order 排列的 LRT line-to-station sequence。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-建立 line detail、station order 及下一個站查詢。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 17 |
-| Lines | 3 |
-| Sequence | 1-based |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [line-stops.json](line-stops.json) |
+| 檔案 | [line-stops.json](line-stops.json) |
 | Root type | Array of line-stop rows |
 | Primary key | `lineId + sequence` |
+| Rows | 17 |
+
+**用途：** 提供依來源順序排列的 line-to-station sequence。
 
 | 欄位 | 類型 | 說明 |
+| --- | --- | --- |
+| lineId | string | LRT line ID |
+| sequence | integer | 來源站序 |
+| stopId | string | LRT station ID |
+
+**來源：** 保留來源 line stations array order。
+
+**修正／覆蓋：** 沒有自行加入反向方向。
+
+
+
+**驗證：** 驗證 line／station references 及連續 sequence。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [line-stops.json](line-stops.json) |
+| Root type | Array of line-stop rows |
+| Primary key | `lineId + sequence` |
+| Rows | 17 |
+
+**Purpose:** Provides line-to-station sequences in source order.
+
+| Field | Type | Description |
 | --- | --- | --- |
 | lineId | string | LRT line ID |
 | sequence | integer | Source station order |
 | stopId | string | LRT station ID |
 
-<a id="relationships"></a>
+**Source:** Retains the source line-stations array order.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| lineId | lines |
-| stopId | stations |
+**Corrections / overrides:** No reverse direction was inferred.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies line and station references and contiguous sequences.
 
-保留 source line stations array order。
+## 📄 Licence
 
-沒有自行加入 reverse direction。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const taipaStops = lineStops
-  .filter((row) => row.lineId === "taipa")
-  .sort((left, right) => left.sequence - right.sequence);
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-驗證 line、station references 及每條 line 的連續 sequence。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

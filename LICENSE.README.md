@@ -1,84 +1,68 @@
-# 📄 Apache License 2.0
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="README.md">專案首頁</a> · <a href="README.md">undefined</a></p>
+# 📄 Apache License 2.0 | Apache License 2.0
 
-<p><kbd>Apache-2.0</kbd>
-<kbd>SPDX</kbd>
-<kbd>Copyright 2026</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **Compiled dataset 的開源授權條款。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-說明 reproduction、distribution、attribution、warranty 及 liability terms。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| License | Apache License 2.0 |
-| Copyright | OneDirect contributors |
-| Updated | 2026-12-11 |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [LICENSE](LICENSE) |
-| Root type | License text |
+| 檔案 | [LICENSE](LICENSE) |
+| Root type | Licence text |
 | Primary key | SPDX-License-Identifier |
+| Rows | — |
+
+**用途：** 定義 compiled dataset 的重製、分發、署名、保證及責任條款。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
 | SPDX identifier | string | Apache-2.0 |
 | Copyright | string | 2026 OneDirect contributors |
-| Terms | text | Standard Apache License 2.0 |
+| Terms | text | Apache License 2.0 標準條款 |
+
+**來源：** 標準 Apache License 2.0 文本。
+
+**修正／覆蓋：** 保留 copyright 及 SPDX header。
 
 
 
-<a id="source"></a>
+**驗證：** README 及 manifest 均聲明 Apache-2.0。
 
-## 🗂️ 來源與修正
+<a id="en-gb"></a>
 
-標準 Apache License 2.0 text。
+## English (UK)
 
-保留 copyright 與 SPDX header。
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
 
-<a id="usage"></a>
+| Item | Value |
+| --- | --- |
+| File | [LICENSE](LICENSE) |
+| Root type | Licence text |
+| Primary key | SPDX-License-Identifier |
+| Rows | — |
 
-## 🚀 使用方式
+**Purpose:** Defines reproduction, distribution, attribution, warranty, and liability terms for the compiled dataset.
 
-Redistribution 時保留 LICENSE 及 attribution notices。
+| Field | Type | Description |
+| --- | --- | --- |
+| SPDX identifier | string | Apache-2.0 |
+| Copyright | string | 2026 OneDirect contributors |
+| Terms | text | Standard Apache License 2.0 terms |
 
-<a id="verification"></a>
+**Source:** The standard Apache License 2.0 text.
 
-## ✅ 驗證與安全
+**Corrections / overrides:** The copyright notice and SPDX header are retained.
 
-README 與 manifest 均聲明 Apache-2.0。
 
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](verification.json)。
 
-<a id="license"></a>
+**Verification:** The README and manifest both declare Apache-2.0.
 
-## 📄 License
+## 📄 Licence
 
-Apache-2.0，詳見 [LICENSE](LICENSE).
+Apache-2.0. See [LICENSE](LICENSE).
 
 ---
 

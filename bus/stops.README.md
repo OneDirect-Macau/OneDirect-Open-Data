@@ -1,98 +1,74 @@
-# 📍 Bus Stops
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">Bus Data</a></p>
+# 📍 巴士站點 | Bus Stops
 
-<p><kbd>JSON</kbd>
-<kbd>597 Stops</kbd>
-<kbd>WGS 84</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **平台／月台級巴士站、parent station、座標及 route membership。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-站點搜尋、地圖 marker、附近站點及 parent／platform 關聯。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 597 |
-| Coordinate system | WGS 84 |
-| Key | `stopId` |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [stops.json](stops.json) |
+| 檔案 | [stops.json](stops.json) |
 | Root type | Array of stop objects |
 | Primary key | `stopId` |
+| Rows | 597 |
+
+**用途：** 提供平台／月台站點、parent station、座標及 route membership。
 
 | 欄位 | 類型 | 說明 |
 | --- | --- | --- |
+| stopId | string | 平台或月台 ID |
+| parentStopId | string | 共用 parent station ID |
+| nameZh | string | 中文站名 |
+| mode | string | 固定為 bus |
+| coordinates | object | 緯度及經度 |
+| routeIds | string[] | 服務此站的路線 |
+
+**來源：** 由修正後的 platform-level bus stop catalogue 產生。
+
+**修正／覆蓋：** 共用 parent ID 已解析至實際 platform／berth；route membership 已對齊現行路線。
+
+
+
+**驗證：** 驗證 unique stop IDs、parent relationships、WGS 84 ranges 及 route references。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [stops.json](stops.json) |
+| Root type | Array of stop objects |
+| Primary key | `stopId` |
+| Rows | 597 |
+
+**Purpose:** Provides platform or berth stops, parent-station relationships, coordinates, and route membership.
+
+| Field | Type | Description |
+| --- | --- | --- |
 | stopId | string | Platform or berth ID |
-| parentStopId | string | Shared station ID |
+| parentStopId | string | Shared parent-station ID |
 | nameZh | string | Chinese stop name |
 | mode | string | Fixed value bus |
-| coordinates | object | latitude and longitude |
-| routeIds | string[] | Serving route IDs |
+| coordinates | object | Latitude and longitude |
+| routeIds | string[] | Routes serving this platform |
 
-<a id="relationships"></a>
+**Source:** Generated from the corrected platform-level bus-stop catalogue.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| stopId | route-stops |
-| parentStopId | Groups platforms |
+**Corrections / overrides:** Shared parent IDs were resolved to the actual platform or berth; route membership was aligned with the current route list.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies unique stop IDs, parent relationships, WGS 84 ranges, and route references.
 
-由修正後 platform-level bus stop catalog 產生。
+## 📄 Licence
 
-共用 parent IDs 已解析到實際 platform／berth；route membership 已對齊現行 route list。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-import stops from "./stops.json" with { type: "json" };
-const stopsById = new Map(stops.map((stop) => [stop.stopId, stop]));
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-驗證 597 個 unique stop IDs、parent relationship、WGS 84 range 及 route references。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

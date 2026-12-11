@@ -1,96 +1,72 @@
-# 🚉 LRT Stations
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">LRT Data</a></p>
+# 🚉 輕軌車站 | LRT Stations
 
-<p><kbd>JSON</kbd>
-<kbd>15 Stations</kbd>
-<kbd>WGS 84</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **LRT station 名稱、座標及 line membership。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-地圖 station marker、line stop lookup 及 station timetable lookup。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 15 |
-| Shared stations | Lotus, Union Hospital |
-| Key | `stopId` |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [stations.json](stations.json) |
+| 檔案 | [stations.json](stations.json) |
 | Root type | Array of station objects |
 | Primary key | `stopId` |
+| Rows | 15 |
+
+**用途：** 提供車站名稱、座標及 line membership。
 
 | 欄位 | 類型 | 說明 |
+| --- | --- | --- |
+| stopId | string | 車站 ID |
+| nameZh / nameEn / namePt | string | 車站名稱 |
+| mode | string | 固定為 lrt |
+| coordinates | object | 緯度及經度 |
+| lineIds | string[] | 服務此站的 LRT lines |
+
+**來源：** 由現行 LRT station catalogue 產生。
+
+**修正／覆蓋：** 保留來源名稱、葡文名稱及座標，沒有推測合併。
+
+
+
+**驗證：** 驗證 unique station IDs、line references 及 WGS 84 ranges。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [stations.json](stations.json) |
+| Root type | Array of station objects |
+| Primary key | `stopId` |
+| Rows | 15 |
+
+**Purpose:** Provides station names, coordinates, and line membership.
+
+| Field | Type | Description |
 | --- | --- | --- |
 | stopId | string | Station ID |
 | nameZh / nameEn / namePt | string | Station names |
 | mode | string | Fixed value lrt |
-| coordinates | object | latitude and longitude |
-| lineIds | string[] | Serving lines |
+| coordinates | object | Latitude and longitude |
+| lineIds | string[] | LRT lines serving the station |
 
-<a id="relationships"></a>
+**Source:** Generated from the current LRT station catalogue.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| stopId | line-stops, station timetables |
-| lineIds | lines |
+**Corrections / overrides:** Source names, Portuguese names, and coordinates were retained without inferred merges.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies unique station IDs, line references, and WGS 84 ranges.
 
-由現行 LRT station catalog 產生。
+## 📄 Licence
 
-保留 source 名稱、葡文名稱及座標，沒有推測合併 station。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const airport = stations.find((station) => station.stopId === "Airport");
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-驗證 unique station IDs、line references 及 WGS 84 coordinate ranges。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 

@@ -102,6 +102,8 @@ const companionTargets = [
   "assets/readme/open-data-banner.svg",
   "assets/readme/bus-data-banner.svg",
   "assets/readme/lrt-data-banner.svg",
+  "assets/readme/onedirect-logo-light.png",
+  "assets/readme/onedirect-logo-dark.png",
 ];
 for (const relativePath of companionTargets) {
   const companionPath = companionReadme(relativePath);
@@ -114,10 +116,15 @@ checks.companionReadmes = companionTargets.length;
 
 const requiredDirectoryReadmes = [
   "README.md",
+  "README.en.md",
   "bus/README.md",
+  "bus/README.en.md",
   "lrt/README.md",
+  "lrt/README.en.md",
   "lrt/timetables/README.md",
+  "lrt/timetables/README.en.md",
   "lrt/timetables/by-station/README.md",
+  "lrt/timetables/by-station/README.en.md",
   "assets/readme/README.md",
 ];
 for (const relativePath of requiredDirectoryReadmes) {
@@ -134,8 +141,43 @@ const documentationFiles = fs
   .filter((entry) => !path.relative(ROOT, entry).split(path.sep).includes(".git"));
 
 let documentationLinkCount = 0;
+const majorReadmeFiles = new Set([
+  "README.md",
+  "README.en.md",
+  "bus/README.md",
+  "bus/README.en.md",
+  "lrt/README.md",
+  "lrt/README.en.md",
+  "lrt/timetables/README.md",
+  "lrt/timetables/README.en.md",
+  "lrt/timetables/by-station/README.md",
+  "lrt/timetables/by-station/README.en.md",
+]);
 for (const filePath of documentationFiles) {
   const text = fs.readFileSync(filePath, "utf8");
+  const relativePath = path.relative(ROOT, filePath);
+  const firstLine = text.split(/\r?\n/).find((line) => line.trim());
+  if (!firstLine?.startsWith('<p align="right">')) {
+    addError(errors, `missing top language switch: ${relativePath}`);
+  }
+  if (
+    majorReadmeFiles.has(relativePath) &&
+    (!firstLine?.includes('href="./README.md"') ||
+      !firstLine?.includes('href="./README.en.md"'))
+  ) {
+    addError(errors, `invalid major README language switch: ${relativePath}`);
+  }
+  const isBilingualSmallDocument = relativePath.endsWith(".README.md");
+  if (
+    isBilingualSmallDocument &&
+    (!text.includes('id="zh-hant"') ||
+      !text.includes('id="en-gb"') ||
+      !text.includes("is authoritative") ||
+      !firstLine?.includes('href="#zh-hant"') ||
+      !firstLine?.includes('href="#en-gb"'))
+  ) {
+    addError(errors, `incomplete bilingual companion README: ${relativePath}`);
+  }
   const references = [
     ...[...text.matchAll(/\[[^\]]+\]\(([^)#]+)(?:#[^)]+)?\)/g)].map(
       (match) => match[1],
@@ -161,6 +203,37 @@ for (const filePath of documentationFiles) {
 }
 checks.documentationFiles = documentationFiles.length;
 checks.documentationLinks = documentationLinkCount;
+checks.bilingualCompanionReadmes = companionTargets.length;
+
+const majorReadmePairs = [
+  ["README.md", "README.en.md"],
+  ["bus/README.md", "bus/README.en.md"],
+  ["lrt/README.md", "lrt/README.en.md"],
+  ["lrt/timetables/README.md", "lrt/timetables/README.en.md"],
+  [
+    "lrt/timetables/by-station/README.md",
+    "lrt/timetables/by-station/README.en.md",
+  ],
+];
+for (const [chinesePath, englishPath] of majorReadmePairs) {
+  const anchors = (relativePath) => [
+    ...fs
+      .readFileSync(path.join(ROOT, relativePath), "utf8")
+      .matchAll(/<a id="([^"]+)"/g),
+  ]
+    .map((match) => match[1])
+    .sort();
+  if (
+    JSON.stringify(anchors(chinesePath)) !==
+    JSON.stringify(anchors(englishPath))
+  ) {
+    addError(
+      errors,
+      `major README section mismatch: ${chinesePath} / ${englishPath}`,
+    );
+  }
+}
+checks.majorReadmePairs = majorReadmePairs.length;
 
 const routeIds = assertUnique(errors, routes.map((route) => route.routeId), "bus route ID");
 const stopIds = assertUnique(errors, stops.map((stop) => stop.stopId), "bus stop ID");

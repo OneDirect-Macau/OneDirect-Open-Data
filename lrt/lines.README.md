@@ -1,95 +1,72 @@
-# 🚈 LRT Lines
+<p align="right"><a href="#zh-hant"><strong>繁體中文</strong></a> · <a href="#en-gb">English (UK)</a></p>
 
-<p align="right"><strong>繁體中文</strong> · <a href="../README.md">專案首頁</a> · <a href="README.md">LRT Data</a></p>
+# 🚈 輕軌路線 | LRT Lines
 
-<p><kbd>JSON</kbd>
-<kbd>3 Lines</kbd>
-<kbd>Public IDs</kbd></p>
+> **語言原則／Language policy:** English (UK) is the authoritative version. The Traditional Chinese translation is maintained to the same scope, values, corrections, and safety rules. 英文（UK）為權威版本；繁中版本須保持相同範圍、數值、修正與安全規則。
 
-> **LRT line identity、名稱、顏色及站數。**
+<a id="zh-hant"></a>
 
-## 🧭 目錄
-
-- [用途](#purpose)
-- [資料一覽](#glance)
-- [檔案結構](#structure)
-- [來源與修正](#source)
-- [使用方式](#usage)
-- [驗證與安全](#verification)
-- [License](#license)
-
-<a id="purpose"></a>
-
-## 🌐 用途
-
-建立 line selector、line header 及 station membership summary。
-
-<a id="glance"></a>
-
-## 📊 資料一覽
+## 繁體中文
 
 | 項目 | 值 |
 | --- | --- |
-| Rows | 3 |
-| Mode | lrt |
-| Key | `lineId` |
-
-<a id="structure"></a>
-
-## 🧩 檔案結構
-
-| 屬性 | 值 |
-| --- | --- |
-| JSON file | [lines.json](lines.json) |
+| 檔案 | [lines.json](lines.json) |
 | Root type | Array of line objects |
 | Primary key | `lineId` |
+| Rows | 3 |
+
+**用途：** 提供 line identity、中英文名稱、顏色及站數。
 
 | 欄位 | 類型 | 說明 |
+| --- | --- | --- |
+| lineId | string | 穩定 line ID |
+| nameZh / nameEn | string | 路線名稱 |
+| mode | string | 固定為 lrt |
+| color | string | 公開路線顏色 |
+| stationCount | integer | 來源站數 |
+
+**來源：** 由現行 LRT line catalogue 產生。
+
+**修正／覆蓋：** 沒有加入推測方向或額外路線。
+
+
+
+**驗證：** 驗證 unique line IDs 及 station count consistency。
+
+<a id="en-gb"></a>
+
+## English (UK)
+
+> **Canonical version:** This English (UK) section is authoritative. The Traditional Chinese section must remain materially aligned.
+
+| Item | Value |
+| --- | --- |
+| File | [lines.json](lines.json) |
+| Root type | Array of line objects |
+| Primary key | `lineId` |
+| Rows | 3 |
+
+**Purpose:** Provides line identity, names, colour, and station counts.
+
+| Field | Type | Description |
 | --- | --- | --- |
 | lineId | string | Stable line ID |
 | nameZh / nameEn | string | Line names |
 | mode | string | Fixed value lrt |
-| color | string | Published line color |
+| color | string | Published line colour |
 | stationCount | integer | Source station count |
 
-<a id="relationships"></a>
+**Source:** Generated from the current LRT line catalogue.
 
-## 🔗 關聯
-
-| 關聯 | Key |
-| --- | --- |
-| lineId | line-stops, line-geometries, timetables |
+**Corrections / overrides:** No inferred directions or additional lines were introduced.
 
 
-<a id="source"></a>
 
-## 🗂️ 來源與修正
+**Verification:** Verifies unique line IDs and station-count consistency.
 
-由現行 LRT line catalog 產生。
+## 📄 Licence
 
-未加入推測方向或額外路線。
-
-<a id="usage"></a>
-
-## 🚀 使用方式
-
-```js
-const taipa = lines.find((line) => line.lineId === "taipa");
-```
-
-<a id="verification"></a>
-
-## ✅ 驗證與安全
-
-驗證 3 個 unique line IDs 及 station count consistency。
-
-此檔案由 `verify.mjs` 納入 JSON parse、reference、coordinate、checksum 及敏感資料驗證。完整結果見 [verification.json](../verification.json)。
-
-<a id="license"></a>
-
-## 📄 License
-
-Apache-2.0，詳見 [LICENSE](../LICENSE).
+Apache-2.0. See [LICENSE](../LICENSE).
 
 ---
 
